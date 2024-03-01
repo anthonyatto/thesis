@@ -6,8 +6,8 @@ on:
   pull_request:
     branches: [main, master]
   schedule:
-    # run every day at 11:05 PM Pacific
-    - cron: '5 7 * * *'
+    # every sunday at 8p central
+    - cron: '0 20 * * 0'
   workflow_dispatch:
 
 name: bookdown
