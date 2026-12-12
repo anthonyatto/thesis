@@ -1,0 +1,195 @@
+# Background {#ch2}
+
+This chapter very briefly introduces key topics and concepts relevant to this thesis.
+
+## Production Process {#ch2-background_production}
+
+A somewhat older description is that the function of labor is to use their skills to
+produce quality goods and services and the function of management is to direct, monitor,
+and discipline labor in the production process
+[@international_labour_office_employment_2006]. Implicit is also a management function
+to dictate what the process looks like. A simplified version of the production process
+is shown in figure [2.1](chap2.qmd#fig-production_process).
+
+[]{#fig-production_process}
+
+![](assets/images/production_process.png){fig-alt="A simplified view of the production
+process."}
+
+*Figure 2.1: A simplified view of the production process.*
+
+Historically, the dynamics between labor and technology in production are examined
+through factor aggregation[^1]. Labor inputs ($jobs \times wage\ rate$) and technology
+inputs ($utilization \times cost\ rate$) are aggregated and compared to total output.
+This method of analysis is formalized in the [Cobb-Douglas Production
+Function](https://en.wikipedia.org/wiki/Cobb-Douglas_production_function),
+
+[]{#eq-cobb_douglas}
+
+$$\begin{equation}
+\label{eq:cobb_douglas}
+    Y = AL^\alpha K^\beta
+\end{equation}$$
+
+where
+
+$Y$
+
+: Total Output (Goods & Services)
+
+$A$
+
+: [Total factor productivity](glossary.qmd#gls-total_factor_productivity)
+
+$L$
+
+: Labor Input
+
+$K$
+
+: Technology Input
+
+$\alpha$
+
+: output elasticity of labor
+
+$\beta$
+
+: output elasticity of technology
+
+Factor-based production processes are presented as a reference, but this thesis aims to
+demonstrate that the influence of digital technologies on the production process
+warrants a new task-based model of the production process (Chapter [3](chap3.qmd#ch3)).
+
+[]{#fig-production_process_decomp}
+
+![](assets/images/production_process_decomp.png){fig-alt="A simplified diagram of two
+different production process models. While some economists may include energy or other
+factors of production, this thesis primarily focuses on labor and technology inputs.
+Thus, other factors are omitted."}
+
+*Figure 2.2: A simplified diagram of two different production process models. While some
+economists may include energy or other factors of production, this thesis primarily
+focuses on labor and technology inputs. Thus, other factors are omitted.*
+
+## Production Performance {#ch2-background_performance}
+
+Economists and managers often use these input factors and outputs to report firm,
+industry, or economy-wide performance in the form of *productivity*.
+[Productivity](glossary.qmd#gls-productivity) is simply the ratio of the total output of
+the production process over one (e.g., labor, technology) or all (total) factors of
+input. Labor productivity is still the dominant measure of performance used in the
+academic and business literature.
+
+The conventional wisdom of classical economists, like Smith and Marx, states that the
+introduction of technology into the production process makes labor more productive.
+Labor productivity is *dependent* on technology [@ashford_technology_2011].
+
+[Binary economics](glossary.qmd#gls-binary_economics) challenges this wisdom. A
+fundamental assumption in binary economics is that labor and capital are *independently*
+productive. This is best demonstrated with an example:
+
+> Assume that in a pre-tool age, a person could dig a hole in four hours by hand. After
+> the invention of a shovel, she can dig the same hole in one hour. In traditional
+> economic terms, she has four times the productivity because she can perform four times
+> as much work in the same time period. In binary economic terms, the productiveness has
+> changed from 100% labor before the invention of the shovel, to 25% labor and 75%
+> capital after the employment of the shovel. 75% of the worker's former productiveness
+> has been replaced by an equal amount of capital productiveness (Robert Ashford via
+> @ashford_technology_2011).
+
+A key aspect of this thesis asserts that both labor productivity and productiveness
+misinterpret the dynamic between labor and technology. While it is relatively
+straightforward to estimate task costs (Chapter [4](chap4.qmd#ch4)), apportioning and
+quantifying value when labor and technology work together within a task (the shovel
+cannot dig a hole by itself!) or between complementary tasks is subjective and thus
+ought to be resolved through collective bargaining (Chapter [5](chap5.qmd#ch5)).
+
+## Collective Bargaining {#ch2-background_collective_bargaining}
+
+Senator Robert F. Wagner was cognizant of the unequal power (Chapter [6](chap6.qmd#ch6))
+in the labor-management relationship. In 1932, he appealed to his colleagues in the
+[US](glossary.qmd#gls-us) Senate:
+
+> By permitting labor to organize freely and effectively we can convert the relation of
+> master and servant into an equal and cooperative partnership, shouldering alike the
+> responsibilities of management and sharing alike in the rewards of increasing
+> production [@wagner_congressional_1932].
+
+Just a few years later, the [National Labor Relations Act (NLRA)](glossary.qmd#gls-nlra)
+of 1935 (sometimes referred to as the 'Wagner Act') was passed and set the legal
+framework for labor-management relations in the [US](glossary.qmd#gls-us).
+@ashford_changes_1987 explain the rationale and scope of the framework:
+
+> The duty to bargain collectively underlies the American labor relations system.
+> Congress predicated the [NLRA](glossary.qmd#gls-nlra) on the expectation that private
+> negotiations will reconcile the divergent interests of management and labor while
+> protecting the freedom of choice and efficiency of the marketplace. \[\...\] The
+> legislative history provides evidence that Congress intended collective bargaining to
+> have a dynamic and expansive scope designed to meet changing problems arising from
+> labor-management relations.
+
+Congress' intent for a 'dynamic and expansive scope' is evidenced by their inclusion of
+language in Section 8(d) of the [NLRA](glossary.qmd#gls-nlra). Added as part of the
+Taft-Hartley Amendments in 1947, Section 8(d) requires employers and employees to
+bargain 'with respect to wages, hours, and other terms and conditions of employment'
+[@noauthor_national_1935].
+
+## Technology Bargaining {#ch2-background_technology_bargaining}
+
+Smith and Marx realized that technology can have major effects on workers and their
+working conditions [@anderson_private_2019]. This having been understood, workers may be
+keen to have some role in its adoption in the workplace.
+
+### Definition
+
+Technology bargaining is a policy that would make explicit the duty to bargain over the
+*introduction of technological change* in the workplace [@ashford_changes_1987].
+Technological change is broadly defined. It could encompass physical technology (e.g.,
+new machinery, robotics, tools) and/or digital technology (e.g., computers, information
+systems, algorithms, etc.). Definitions of digital technologies are provided in Chapter
+[3](chap3.qmd#ch3).
+
+### Scope
+
+The deliberately ambiguous language used in 8(d) that *was intended* to broaden the
+scope of bargaining has had the *opposite effect*. In [Changes and Opportunities in the
+Environment for Technology Bargaining](references.qmd#ref-ashford_changes_1987),
+@ashford_changes_1987 show that Congress' intent has been diminished through Federal and
+Supreme Court rulings, as well as rulings by the [National Labor Relations Board
+(NLRB)](glossary.qmd#gls-nlrb). The Courts and Board have narrowed the scope of
+bargaining by defining, often to the benefit of management, two key dimensions of
+bargaining -- *subject matter* and *timing* [@ashford_changes_1987]. These two
+dimensions of bargaining are essential in achieving the 'equal and cooperative
+partnership' envisioned by Wagner.
+
+subject matter
+
+: -- what subjects *may* employers and employees bargain over? What subjects *must*
+  employers and employees bargain over? These questions may be distilled into the
+  concept of mandatory vs. permissive subjects of bargaining.
+
+timing
+
+: -- when do employers and employees bargain over a subject? Must employers engage
+  employees on a subject before making a decision or before implementation of the
+  decision? A shorthand for these questions is captured in the concept of decision
+  vs. effects bargaining.
+
+@ashford_changes_1987 show that the technology is a permissive subject and that most
+times, excluding instances involving the health and safety of workers, only effects
+bargaining is required.
+
+A full discussion of the judicial history that has shaped the definitions of what is
+considered a mandatory (vs. permissive) subject and what determines whether decision
+(vs. effects) bargaining is required is beyond the scope of this brief history[^2]. What
+is important to recognize is this: superior bargaining power is afforded to management
+if the subject is permissive, but not mandatory, and the bargaining is over effects
+(such as displacement or changes in required skills).
+
+[^1]: Technology is used instead of the more traditional economic term -- capital -- to
+    describe the second key factor of production. When referring to factors of
+    production, capital and technology are used interchangeably.
+
+[^2]: For historical court case and board decision analysis, see @ashford_changes_1987.
+    More recently, see @rosenfeld_future_2018.

@@ -1,0 +1,233 @@
+# Labor's Perspective {#ch7}
+
+Since the passage of the [NLRA](glossary.qmd#gls-nlra), technology bargaining has not
+been a particularly popular or common policy intervention. This is evidenced by sparse
+academic research[^1], limited union advocacy, and a dearth of congressional bills on
+the topic (let alone industrial relations in general).
+
+The influence of digital technologies on the production process (Chapter
+[3](chap3.qmd#ch3)) and their effects (Chapters [4](chap4.qmd#ch4), [5](chap5.qmd#ch5),
+& [6](chap6.qmd#ch6)) have not forced a change in *law*, but there has been a change in
+*practice*.
+
+Recent events demonstrate this. In 2018, Marriott Hotel workers bargained for and won
+provisions in their contract around technology. In 2022, Amazon workers won union
+recognition by organizing around, among other things, the digital warehousing software
+that directs, monitors, and even disciplines workers without human manager intervention
+[@lecher_how_2019][^2]. The Teamsters are preparing for a contract renegotiation with
+[UPS](glossary.qmd#gls-ups) in 2023 and have a strategy to negotiate over digital
+technology in their workplace [@rosenfeld_future_2018].
+
+It then seems appropriate and timely to address the [second research
+question](chap1.qmd#Q2): What is labor's current perspective on technology bargaining in
+the information age? Perspectives from various labor organizations and informants were
+generally aligned and can be summarised as follows:
+
+1.  **Legislation** is a long shot. It is very unlikely that technology bargaining will
+    be strengthened through legislative or administrative means.
+
+2.  **Education** is lacking. Workers and managers do not adequately understand digital
+    technologies. Both require significant education on the topic, especially in the
+    context of the workplace.
+
+3.  **Bargaining** is still possible.
+
+    - A lack of understanding presents both challenges and opportunities in contract
+      negotiations.
+
+    - Unions are prioritizing technology as a topic for bargaining, despite their
+      relatively weaker legal position afforded by effects bargaining. Just because
+      management is not required to bargain over the decision to adopt new technology
+      does not mean that the decisions can not be brought into collective bargaining in
+      practice.
+
+4.  **Data** is a source of power. Access to various forms of production process data
+    can be used in a number of contexts of interest to labor.
+
+Each subsequent section in this chapter will detail these perspectives. Because this
+chapter is intended to highlight labor's *current* perspective, recent informant
+discussions and labor organization literature will take prominence in the discussion,
+but older research will be mentioned when warranted. When aspects of the discussion were
+already public, informant names are included. Otherwise, they are simply referred to as
+'informants.'
+
+## Legislation {#ch7-legislation}
+
+Every informant favored stronger technology bargaining while simultaneously expressing
+little hope that technology bargaining would be strengthened as a matter of law in
+today's political climate.
+
+Despite the perceived impossibility, some scholars and organizers (but no unions[^3])
+still advocate for technology bargaining. Members of the [University of California
+(UC)](glossary.qmd#gls-uc) Berkeley Labor Center champion technology bargaining in their
+[Data and Algorithms at Work: The Case for Worker Technology
+Rights](references.qmd#ref-berhnhardt_data_2021) Report [@berhnhardt_data_2021].
+Referencing this research, they make a case for worker data rights (including technology
+bargaining) in an open letter and public comment to the [Office of Science and
+Technology Policy (OSTP)](glossary.qmd#gls-ostp) [@ajunwa_recommendations_2021;
+@bernhardt_general_2022].
+
+While not expressly advocating for legislative change, two legal scholars have recently
+made compelling cases for technology bargaining versus other policy interventions
+[@rogers_law_2020; @de_stefano_algorithmic_2021; @de_stefano_master_2020;
+@de_stefano_negotiating_2018]. Both cite the dynamic and democratic nature of bargaining
+as preferable to plenary managerial authority or centralized governmental rule-making.
+
+When asked about ways to use digital technology to strengthen labor, the
+[US](glossary.qmd#gls-us) [Department of Labor (DOL)](glossary.qmd#gls-dol) Deputy
+Secretary, Julie Su, made no mention of changes to policy. Rather, she highlighted that
+digital technologies could be used to enhance organizing and reiterated that it is
+mandatory to bargain over technology with regards to health and safety.
+
+Only relatively dated legal journal articles mention how Federal Courts and the
+[NLRB](glossary.qmd#gls-nlrb) could be used to strengthen technology bargaining
+[@ashford_changes_1987; @abraham_new_1997; @english_updating_1992].
+
+## Education {#ch7-education}
+
+Like most new technologies in the workplace, educating the workforce is usually a
+prerequisite before the technology can be adopted and used effectively. Informants
+discussed education from three perspectives -- workers, managers, and unions.
+
+### Workers {#ch7-education_workers}
+
+Three informants focused discussions on worker education. Their justification for
+educating workers was simple: workers need to understand the benefits, costs, and risks
+of using digital technology in the workplace so that i) they can have an informed
+opinion on what, whether, and how digital technology should be used in their workplace
+and ii) are able to determine their own 'trades.' For example, workers might
+collectively agree to a digital monitoring system that they deem intrusive in exchange
+for other benefits. One informant felt that workers (and the public in general) did not
+perceive any negative effects of digital technologies until as late as 2015, when the
+Cambridge Analytica scandal unfolded during the 2016 [US](glossary.qmd#gls-us)
+presidential election [@confessore_cambridge_2018].
+
+A 2018 survey on 'Worker Voice' shows that 52% of workers believe they ought to have
+more say on the 'Effects of New Technology' [@kochan_us_2022]. While the survey did not
+include questions on 'Decisions about New Technology' -- it is notable that besides
+bread and butter issues like pay, benefits, and job security -- new technology was the
+third highest topic that workers wanted more say on.
+
+### Managers {#ch7-education_managers}
+
+Three informants included discussion on managerial education. Their rationale centered
+around legal aspects -- namely liability and compliance. The modular and reusable nature
+of digital technologies enables and encourages firms to purchase digital technologies
+from third parties. Understanding how third-party products work is crucial for managers
+to understand the impacts and liability. One informant advocated that *risk* assessments
+were not sufficient and suggested that labor could demand a *rights* assessment in order
+to learn more about the products being used in the workplace.
+
+### Unions {#ch7-education_unions}
+
+Three informants believe that unions, more so than workers and managers, would benefit
+from education on digital technologies. Unions could benefit in two ways. First, they
+could leverage digital technologies as a means to organize workers. Second, union
+representatives responsible for contract negotiations could garner a superior bargaining
+position with a better understanding of digital technologies than their counter party
+(which is discussed further in the next section).
+
+Dr. Christina J. Colclough, founder of [The Why Not Lab](https://www.thewhynotlab.com),
+has developed a number of app-based tools and guides to organize workers.
+
+Thomas A. Kochan, Professor of Management at the [MIT](glossary.qmd#gls-mit) [Institute
+for Work and Employment Research (IWER)](glossary.qmd#gls-iwer), is working with the
+[AFL-CIO](glossary.qmd#gls-aflcio), the largest federation of unions in the
+[US](glossary.qmd#gls-us), to develop an online course titled 'Bringing Workers' Voice
+into Technology and Employment Strategies'
+[@institute_for_work__employment_research_afl-cio_2021].
+
+A number of unions are developing courses and reference guides to assist in i) educating
+their members in general and ii) preparing representatives for contract negotiations
+[@prospect_future_nodate; @trades_union_congress_when_2021;
+@united_electrical_radio__machine_workers_of_america_dealing_nodate;
+@stanford_bargaining_2021].
+
+Notably, two informants mentioned that educating union representatives was insufficient
+for negotiations. One mentioned that their union was considering hiring a full-time
+'Digital Representative' to advise the union generally and support contract negotiations
+specifically. Another retained an external 'Digital Advisor' throughout contract
+negotiations.
+
+Their rationale for such roles is twofold. First, the workload of existing union
+representatives leaves little time for them to become sufficiently 'fluent' in digital
+technologies. Second, the pace of change and complexities of digital technologies
+warrant having a true subject matter expert.
+
+## Bargaining {#ch7-bargaining}
+
+Informants would prefer that all aspects of technology bargaining be mandatory. Despite
+the weaker bargaining position afforded by effects bargaining, unions have shown success
+in winning clauses around decisions and effects of technology in the workplace.
+
+@kresge_union_2020 has catalogued and highlighted a number of successful collective
+bargaining agreements that involve clauses around the introduction of new technology.
+Some unions have been successful in winning 'preemptive and decision making' rights, via
+labor-management cooperation clauses or joint labor-management committees. Others have
+negotiated clauses to limit the adverse effects of new technology through protection and
+transfer clauses, wage and benefit protections, and retraining programs. In Canada,
+@stanford_bargaining_2021 have also generated stock language to be used in collective
+bargaining agreements.
+
+Carlos Aramayo pointed to an important clause in the 2018 UNITE HERE bargaining
+agreement that established a 'Technology Working Group' comprised of employer and union
+representatives. Before any new technology can be introduced, a 165 day notice must be
+provided, allowing the union time to review and assess the technology
+[@winslow_marriott_2018].
+
+A bargaining strategy document written for the Teamster's by an '[offensive,
+aggressive](http://www.unioncounsel.net/attorneys/D_Rosenfeld.html)' labor lawyer, cites
+a number of ways that effects bargaining can be enhanced. One notable example was
+exploiting events such as data breaches as a means to decision bargain over technology
+used in the workplace [@rosenfeld_future_2018].
+
+## Data {#ch7-data}
+
+The topic of data was raised in all informant discussions and can primarily be described
+along two axis.
+
+### Worker Detriment {#ch7-data_detriment}
+
+Using data for worker surveillance was raised in nearly all informant discussions. The
+challenge to negotiating over worker surveillance is that of 'purpose.'
+
+An example was shared by an informant regarding cameras in worker vehicles. The union
+feared that cameras would be used as a means to monitor and discipline drivers.
+Management argued that the cameras were for safety (to ensure the driver was alert) and
+security purposes (e.g., if there was a theft or accident, footage could be used).
+Negotiating not just *whether* cameras can be used but *for what purpose* is possible,
+but difficult to enforce or prove.
+
+### Worker Benefit {#ch7-data_benefit}
+
+Two informants raised the possibility of using data to benefit workers.
+
+Hotel workers are concerned about safety from abusive guests. Rather than using
+historical complaint/incident data on guests to either i) ban guests entirely (which may
+reduce revenue) or ii) notify workers that guests have had previous reports of abuse (no
+reduction in revenue), the hotel operator opted to instead institute a new technology
+(panic buttons, which increased operational costs) as a means to increase worker safety.
+
+In another discussion, an informant advocated that equal access to certain data may be
+used as an 'equalizer.' For example, schedule data (clock in and clock out times for
+employees) might be run through an algorithm to determine compliance with contract terms
+and employment laws. A [recent
+interview](https://www.levernews.com/chris-smalls-is-having-a-hotlaborsummer/) with the
+president of the Amazon Labor Union revealed that one of their demands (when bargaining
+begins) is transparent access to productivity data in the [WMS](glossary.qmd#gls-wms).
+This logic is echoed by @harari_why_2018: equal access to data can reduce information
+asymmetry and thus power asymmetry.
+
+Lastly, it was noted that even with access to data, it cannot be assumed that unions
+have the ability to analyze or use data in beneficial ways.
+
+[^1]: @rosenfeld_future_2018 agrees with this assessment.
+
+[^2]: Discontent in [IT](glossary.qmd#gls-it) companies has become so common that
+    [IT](glossary.qmd#gls-it) workers developed an action tracker:
+    <https://collectiveaction.tech/>
+
+[^3]: The [The American Federation of Labor and Congress of Industrial Organizations
+    (AFL-CIO)](glossary.qmd#gls-aflcio), despite setting up a [Technology
+    Institute](https://aflcio.org/press/releases/afl-cio-launches-technology-institute)
+    in 2021, have no documented stance on technology bargaining.

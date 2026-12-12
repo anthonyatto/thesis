@@ -1,0 +1,84 @@
+# Taxi Example {#app-taxi}
+
+This Appendix offers additional detail relevant to the Taxi Example used throughout this
+thesis.
+
+## Decomposition {#app-taxi_decomposition}
+
+### Level 1 -- Jobs
+
+1.  Dispatcher
+
+2.  Driver
+
+### Level 2 -- Roles
+
+1.  Dispatcher
+
+    1.  Accept Passenger Request
+
+    2.  Match Passenger & Driver
+
+2.  Driver
+
+    1.  Pick up Passenger
+
+    2.  Drop off Passenger
+
+### Level 3 -- High Level Tasks
+
+1.  Dispatcher
+
+    1.  Accept Passenger Request
+
+        1.  Record time of request, passenger name, passenger pick up location, and
+            passenger pick up time.
+
+        2.  Add Ride Request to Passenger Queue.
+
+    2.  Match Passenger & Driver
+
+        1.  Review Passenger Queue
+
+        2.  Review Driver Availability
+
+        3.  Select Best Match
+
+        4.  Notify Driver
+
+2.  Driver
+
+    1.  Pick up Passenger
+
+        1.  Determine Best Route to Passenger
+
+        2.  Drive to Passenger
+
+    2.  Drop off Passenger
+
+        1.  Determine Best Route to Destination
+
+        2.  Drive to Destination
+
+### Level 4 -- Lower Level Tasks
+
+Only a subset of Level 3 tasks are decomposed further. In reality, decomposition can
+continue.
+
+1.  Determine Best Route \[to Passenger/Destination\]
+
+    1.  Retrieve Starting Point
+
+    2.  Retrieve Ending Point
+
+    3.  Retrieve Map area
+
+    4.  Retrieve Traffic data
+
+    5.  Identify 3 Alternative Routes
+
+    6.  Rank 3 Alternative Routes by estimated Duration
+
+    7.  Select Shortest Duration Route
+
+    8.  Send Shortest Duration Route to Driver

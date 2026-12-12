@@ -1,0 +1,39 @@
+# Conclusions {#ch8}
+
+## Findings {#ch8-findings}
+
+1.  Digital technologies are influencing the nature of the production process; the
+    production process is being 'taskified and digitized' (Chapter [3](chap3.qmd#ch3)).
+
+2.  The negative effect of substitution -- displacement -- has been and will continue to
+    be a prominent aspect of production process decisions and labor-management
+    relations. The opportunity to, and bias towards, substitution in increasing in the
+    [information age](glossary.qmd#gls-information_age) (Chapter [4](chap4.qmd#ch4)).
+
+3.  There can be positive effects of substitution, namely through productivity and
+    reinstatement effects, but they are difficult to forecast and influence. Labor has
+    traditionally resisted substitution, but may be served by focusing on enhancing
+    complementarity to strengthen these positive effects when bargaining. Apportioning
+    value to the factors of production that create output is subjective and will become
+    more complicated, relevant, and debatable in the information age. Apportioning
+    value, in the form of wages and compensatory benefits, is a mandatory subject of
+    bargaining (Chapter [5](chap5.qmd#ch5)).
+
+4.  The assumption that labor and management have comparable bargaining power when
+    negotiating is wrong. Digital technologies exacerbate the existing power imbalance
+    (Chapter [6](chap6.qmd#ch6)).
+
+5.  Labor is beginning to recognize that *'this time is different.'* That technology is
+    being included in bargaining agreements and education on digital technologies is
+    being prioritized is encouraging (Chapter [7](chap7.qmd#ch7)).
+
+## Summary {#ch8-summary}
+
+Taken together, the continued drive towards substitution and increased bargaining power
+afforded to management by digital technologies may outweigh any positive effects seen in
+the labor market.
+
+In order to achieve Wagner's original vision of the [NLRA](glossary.qmd#gls-nlra) --
+*'an equal and cooperative partnership, shouldering alike the responsibilities of
+management, and sharing alike in the rewards of increasing production'* -- it may be
+appropriate to consider making technology subject to decision bargaining.

@@ -1,0 +1,336 @@
+# Glossary {.unnumbered}
+
+## Terms
+
+### binary economics {#gls-binary_economics}
+
+binary economics can be distinguished from conventional economic theory through three
+fundamental and related assumptions:
+
+1. Labor and capital are *independently productive*.
+2. Technological innovation makes capital much more productive than labor.
+3. Capital has a strong, positive *distributive* relationship to growth, such that the
+   more broadly capital is acquired, the more its [productiveness](#gls-productiveness)
+   increases output.
+
+[@ashford_technology_2011]
+
+### codetermination {#gls-codetermination}
+
+a firm’s shareholders and workers share control over major strategic decisions, and
+managers and workers share control over day-to-day decision-making
+[@jager_codetermination_2022]. Whereas technology bargaining is a legal construct,
+codetermination a power construct
+
+### economic rent {#gls-rent}
+
+the amount paid to a factor (e.g., labor or technology) that exceeds the minimum payment
+necessary to keep that factor in use or employed
+[@oxford_english_dictionary_economic_2022]
+
+### employment law {#gls-employment_law}
+
+laws concerning the relationship between an employer and an *individual employee*
+
+### information age {#gls-information_age}
+
+see [industrial revolution](#gls-industrial_revolution)
+
+### industrial revolution {#gls-industrial_revolution}
+
+there is no definitive or widely accepted definition of an industrial revolution, so
+this paper generally follows the eras defined in [The Fourth Industrial
+Revolution](references.qmd#ref-schwab_fourth_2017) [@schwab_fourth_2017]. The first
+industrial revolution occurred from roughly 1760 to 1840 and is defined by the steam
+engine and mechanization. The second industrial revolution spanned from the late 1800s
+to the early 1900s and is defined by electrification and the assembly line. The third
+industrial revolution begins in the 1960s and is defined by semiconductors, computers,
+and the internet. This is often referred to as the 'Information Age.' The fourth
+industrial revolution, beginning roughly at the turn of the millennium, is defined by
+[Schwab](references.qmd#ref-schwab_fourth_2017) as 'more sophisticated and integrated'
+digital technologies. This thesis does not distinguish the Information Age from the
+fourth industrial revolution
+
+### labor law {#gls-labor_law}
+
+is law concerning the relationship between an employer and a *group of employees*, which
+may be represented by a union
+
+### labor share {#gls-labor_share}
+
+is the fraction of economic output that accrues to workers as compensation in exchange
+for their labor, $\frac{total\ compensation}{value-added\ output}$. Total compensation
+includes wages and benefits and value-added output is defined as 'gross output minus
+intermediate inputs, less the output of sectors in which output data are derived from
+input data' [@giandrea_estimating_2017]
+
+### productiveness {#gls-productiveness}
+
+can be understood retrospectively to mean work done by each factor, and prospectively to
+mean productive capacity (Robert Ashford via @ashford_technology_2011). See also [binary
+economics](#gls-binary_economics) and [productivity](#gls-productivity)
+
+### productivity {#gls-productivity}
+
+is the ratio of the total output of all factors of production divided by a single factor
+of input (e.g., labor, technology) or all (total) factors of input. Total output can be
+gross output or value-added output. If the denominator is a single factor of production,
+it is often specified (e.g., labor productivity). See also [binary
+economics](#gls-binary_economics), [productiveness](#gls-productiveness), and [total
+factor productivity](#gls-total_factor_productivity)
+
+### technology bargaining {#gls-technology_bargaining}
+
+is a policy that would make explicit the duty to bargain over the *introduction of
+technological change* in the workplace [@ashford_changes_1987]
+
+### total factor productivity {#gls-total_factor_productivity}
+
+is the ratio of aggregate outputs to aggregate inputs. Total factor productivity
+*growth* is the component of overall output growth that cannot be explained by
+accounting for changes in observable labor and capital inputs. It has been called a
+'measure of our ignorance' (Abramovitz via @brynjolfsson_what_2018)
+
+## Acronyms
+
+### TFP {#gls-tfp}
+
+Total Factor Productivity. See [total factor
+productivity](#gls-total_factor_productivity).
+
+
+### AC {#gls-ac}
+
+Alternating Current.
+
+### AFL-CIO {#gls-aflcio}
+
+The American Federation of Labor and Congress of Industrial Organizations.
+
+### AI {#gls-ai}
+
+Artificial Intelligence.
+
+### AEI {#gls-aei}
+
+American Enterprise Institute.
+
+### API {#gls-api}
+
+Application Program Interface.
+
+### ATM {#gls-atm}
+
+Automated Teller Machine.
+
+### BLS {#gls-bls}
+
+Bureau of Labor Statistics.
+
+### CKPU {#gls-ckpu}
+
+Coalition of Kaiser Permanente Unions.
+
+### CNC {#gls-cnc}
+
+Computer Numerical Control.
+
+### CPI {#gls-cpi}
+
+Consumer Price Index.
+
+### DBMS {#gls-dbms}
+
+Database Management System.
+
+### DC {#gls-dc}
+
+Direct Current.
+
+### DOL {#gls-dol}
+
+Department of Labor.
+
+### DOT {#gls-dot}
+
+Dictionary of Occupational Titles.
+
+### DRY {#gls-dry}
+
+Don't Repeat Yourself.
+
+### EPI {#gls-epi}
+
+Economic Policy Institute.
+
+### ESOP {#gls-esop}
+
+Employee Stock Ownership Plan.
+
+### EU {#gls-eu}
+
+European Union.
+
+### ETUC {#gls-etuc}
+
+European Trade Union Confederation.
+
+### ETUI {#gls-etui}
+
+European Trade Union Institute.
+
+### FDR {#gls-fdr}
+
+Franklin Delano Roosevelt.
+
+### GDP {#gls-gdp}
+
+Gross Domestic Product.
+
+### GDPR {#gls-gdpr}
+
+General Data Protection Regulation.
+
+### GPS {#gls-gps}
+
+Global Positioning System.
+
+### GPT {#gls-gpt}
+
+General Purpose Technology.
+
+### GM {#gls-gm}
+
+General Motors.
+
+### ICT {#gls-ict}
+
+Information & Communication Technology.
+
+### ILO {#gls-ilo}
+
+International Labor Organisation.
+
+### ILR {#gls-ilr}
+
+School of Industrial and Labor Relations.
+
+### IoT {#gls-iot}
+
+Internet of Things.
+
+### ISP {#gls-isp}
+
+Interface Segregation Principle.
+
+### IT {#gls-it}
+
+Information Technology.
+
+### IWER {#gls-iwer}
+
+Institute for Work and Employment Research.
+
+### KP {#gls-kp}
+
+Kaiser Permanente.
+
+### LMP {#gls-lmp}
+
+Labor Management Partnership.
+
+### MIT {#gls-mit}
+
+Massachusetts Institute of Technology.
+
+### ML {#gls-ml}
+
+Machine Learning.
+
+### NBER {#gls-nber}
+
+National Bureau of Economic Research.
+
+### NLRA {#gls-nlra}
+
+National Labor Relations Act.
+
+### NLRB {#gls-nlrb}
+
+National Labor Relations Board.
+
+### OED {#gls-oed}
+
+Oxford English Dictionary.
+
+### O\*NET {#gls-onet}
+
+Occupational Information Network.
+
+### OSTP {#gls-ostp}
+
+Office of Science and Technology Policy.
+
+### OS {#gls-os}
+
+Operating System.
+
+### PRO {#gls-pro}
+
+Protecting the Right to Organize Act.
+
+### SaaS {#gls-saas}
+
+Software as a Service.
+
+### SDK {#gls-sdk}
+
+Software Development Kit.
+
+### SEC {#gls-sec}
+
+Securities and Exchange Commission.
+
+### SRP {#gls-srp}
+
+Single Responsibility Principle.
+
+### TCP/IP {#gls-tcpip}
+
+Transport Control Protocol / Internet Protocol.
+
+### TPS {#gls-tps}
+
+Toyota Production System.
+
+### UBT {#gls-ubt}
+
+Unit Based Team.
+
+### UAW {#gls-uaw}
+
+United Auto Workers.
+
+### UC {#gls-uc}
+
+University of California.
+
+### UE {#gls-ue}
+
+United Electric.
+
+### UN {#gls-un}
+
+United Nations.
+
+### UPS {#gls-ups}
+
+United Parcel Service.
+
+### US {#gls-us}
+
+United States.
+
+### WMS {#gls-wms}
+
+Work Managment System.
