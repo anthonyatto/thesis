@@ -1,0 +1,144 @@
+\chapter{Digital Technologies}\label{app:digital}
+
+This Appendix provides more detail on the four individual digital technologies and compares them with technology from previous industrial revolutions.
+
+\section{Digital vs. Physical}\label{app:digital_physical}
+
+\subsection{Computers}
+
+The steam engine powered the first industrial revolution. It turned thermal energy into mechanical energy, a form of physical work. 
+
+Computers power the digital revolution. Comprised of semiconductors, transistors, and integrated circuits, computers manage the flow of electrons \parencite{strickland_how_2009}. Despite existing in the physical world, the technologies associated with the digital revolution are associated with mathematical and logical work.
+
+Both the steam engine and the computer are hardware machines that provide a general form of `work.' It is this `general purpose' nature that makes these machines so important. \cite{bresnahan_general_1995} define a \gls{gpt} as a technology that is i) pervasive, ii) improves over time, and iii) leads to complementary innovations. \nocite{schweikl_lessons_2020}
+
+Despite the `speed, control, power, and flexibility of this ... relatively small and light' general purpose machine, \cite{leveson_safeware_nodate} suggests that it is the `complementary innovation' of software that takes full advantage of the general purpose computer.
+
+\subsection{Software}
+
+\begin{center}
+\begin{math}
+    general\ purpose\ machine + customization = special\ purpose\ machine
+\end{math}
+\end{center}
+
+The steam engine was augmented with train tracks and carriages to make locomotives. Workshop looms and mills were augmented with coal powered steam engines, precursors to the modern factory. Likewise, computers are complimented with software to make a variety of special purpose machines -- such as games, business applications, or websites with myriad functions. What differentiates these customizations is their \textit{form}. The steam engine is associated with physical work. As such, it's customizations -- train tracks and looms -- are also physical. Software -- a set of instruction -- is \textit{abstract}. It's form fits the mathematical and logical nature of it's complementary general purpose machine. \cite{leveson_safeware_nodate} explains:
+
+\begin{quote}
+    Software is loaded into the computer, which, while executing the instructions, in effect becomes the special purpose machine. If changes are needed, the software instructions can be changed rather than building a different physical machine from scratch. Machines that previously were physically impossible or impractical to build become feasible. In addition, the design of a machine can be changed quickly without going through an entire retooling and manufacturing process. In essence, the manufacturing phase is eliminated from the lifecycle for these machines: The physical parts of the machine (namely the computer hardware) can be reused, leaving only the software design phase.
+\end{quote}
+
+Whereas the customizations in the physical world are governed by the laws of physics, the abstract nature of software has no such governing principles. This nearly limitless scope of applications offered by the abstract nature of software has spurned much research and development in software. \citeauthor{crafts_artificial_2021} argues that algorithmic advances -- such as \gls{ml} and \gls{ai} -- will turn software into a \gls{gpt}. \cite{schwab_fourth_2017} believes that the `sophistication and integration' of \gls{ai} and existing digital technologies will usher in what he calls the fourth \gls{industrial_revolution}.
+
+\section{Digital vs. Analog}\label{app:digital_analog}
+
+\subsection{Internet}
+
+The second industrial revolution is defined by electrification. Electrical generators transform mechanical work into electricity -- a carrier of energy \parencite{tester_sustainable_2012}. Rather than co-locate the general purpose machine with the customization, electricity carried through the electrical grid enabled the physical separation of the two. The electrical grid required major development of physical infrastructure to enable the transmission of electricity and standards to enable the use of electricity in a relatively uniform manner.
+
+In many ways, the internet is similar to the electrical grid. It is a carrier of data. It required a tremendous build out of physical infrastructure (that looks very similar to electricity transmission infrastructure). It enables the physical separation of the things that it connects. Two aspects, though, differentiate these two networks. 
+
+\begin{compactdesc}
+    \item[machine-machine connections] -- whereas the electrical grid connects a general purpose machine with a customization to make a single special purpose machine, the internet connects a special purpose machines with one or more special purpose machines.
+    
+    \item[bi-directional connections] -- the transmission of electricity is uni-directional in the electricity grid. Electricity flows from the general purpose machine to the customization. The transmission of data is bi-directional via the internet. Data can be transmitted from any machine to any machine and vice versa.
+    
+\end{compactdesc}
+
+The similarities and differences between the electrical grid and the internet diverge further when the things they distribute -- electricity and data -- are compared.
+
+\subsection{Data}
+
+Signals are a means of conveying information from one place to another \nocite{oxford_english_dictionary_signal_2011}. Generally, signals can be analog or digital\footnote{Up until this point, the term `digital' has been used as a familiar, business-friendly shorthand for the more verbose and academic \glspl{ict}. Only in this section is `digital' used in it's proper technical context.}.
+
+\begin{center}
+\begin{math}
+    analog:continuous::digital:discrete
+\end{math}
+\end{center}
+
+An electrical signal such as voltage can be described as analog because it can take any real value within a range. Even with bounds, for example between -12V to 12V, there are an infinite number of real values that can describe voltage. Conversely, a digital signal can only be represented by $N$ discrete values, where very often $N=2$. 
+
+Computers convert analog electrical signals into a digital (discretized) signal. The conversion should be viewed as a simplification and standardisation of the signal. A continuous wave of real values (e.g., \texttt{4.57392944466890477}) is converted into a discrete number of binary values (\texttt{0}'s and \texttt{1}'s). While this does introduce some undesirable effects \parencite{leveson_safeware_nodate}, this conversion has many benefits -- namely that the digital signal can be easily stored as (digital) data.
+
+In \citetitle{laney_infonomics_2018}, \cite{laney_infonomics_2018} identifies a number of desirable properties of data. \nocite{iansiti_digital_2014}
+
+\begin{compactdesc}
+    \item[storage] -- data is easily stored without error or degradation. 
+    \item[replication] -- data is easily replicated without error or degradation.
+    \item[reusable] -- when used, data is `non-depletable.'
+    \item[processing] -- the binary nature of data complements the mathematical and logical `work' of computers.
+    \item[context] -- data alone has no context. Software can be flexibly designed to complement data in a variety of contexts.
+    \item[transferable] -- via the internet, data can be transferred easily, instantly, securely, and without error or degradation.
+\end{compactdesc}
+
+Contrast data with electricity. Electricity can be used by a growing number of products and is transferable via an electric grid. But electricity is expensive to store, cannot be replicated, and is not reusable. This is why data is best thought of not as a technology, but as an asset. This is why \citeauthor{the_economist_data_2017} calls it `the world's most valuable resource.'
+
+\section{Digital Adoption}\label{app:digital_adoption}
+
+The opening salvo of \cite{rosenfeld_future_2018} states `There is nothing new about the obvious proposition that technology is changing the workplace \ldots The real difference between then and now is the speed and breadth of change.'
+
+The emergent properties outlined in Chapter \ref{ch3} are certainly desirable, but the dramatic drop in the price of computing power further catalyzed adoption\footnote{Total costs of computation in 2006 dollars per million units of
+computer power fell from 25.7 in 1940–9, to 0.000592 in 1970–9, and 0.000000000137
+in 2000–6 \parencite{crafts_artificial_2021}.}.
+
+This speedy nature of adoption makes it more difficult for labor to assess and respond to the potential negative effects. The ubiquitous nature of adoptions makes digital technologies unavoidable. Both of these sentiments were echoed by multiple informants. 
+
+\subsection{Speed}
+
+\citeauthor{crafts_artificial_2021} compares the adoption of digital technologies to other \acrshortpl{gpt} via growth in labor productivity. A simplified version of the equation that underpins the accounting is described in equation \ref{eq:adoption_simple}.
+
+\begin{center}\label{eq:adoption_simple}
+\begin{math}
+     \Delta\ Labor\ Productivity_{GPT} = \Delta\ Capital\ Deepening_{GPT} + \Delta\ TFP\ Growth_{GPT}
+\end{math}
+\end{center}
+
+Capital Deepening can be viewed as a proxy for investment in the \acrshort{gpt} and is used as here as a measure of adoption. \gls{tfp} Growth can be seen as the efficiency of that investment. 
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{ l c c c c}
+ \hline
+ & Capital Deepening & TFP & Total & \% Whole Economy \\ 
+ \hline
+ \textbf{Steam (UK)} & & & & \\ 
+ 1760-1830 & 0.011 & .003 & 0.014 & 5.6 \\
+ 1830-1870 & 0.18 & 0.12 & 0.30 & 19.0 \\
+ 1870-1910 & 0.15 & 0.16 & 0.31 & 29.2 \\
+ \textbf{Electricity (USA)} & & & & \\
+ 1899-1919 & 0.04 & 0.06 & 0.10 & 5.6 \\
+ 1919-1929\tablefootnote{Estimate does not take account of TFP spillovers.} & 0.07 & 0.07 & 0.14 & 3.6 \\
+ 1919-1929\tablefootnote{Estimate does take account of TFP spillovers.}  & 0.07 & 0.30 & 0.37 & 9.5 \\
+ 1929-1941 & 0.04 & 0.16 & 0.20 & 8.0 \\
+ \textbf{ICT (USA)} & & & & \\
+ 1974-1995 & 0.41 & 0.36 & 0.77 & 49.4 \\
+ 1995-2004 & 0.78 & 0.72 & 1.50 & 49.0 \\
+ 2004-2012 & 0.36 & 0.28 & 0.64 & 41.0 \\
+ \hline
+\end{tabular}
+\caption[GPT Contribution to Labor Productivity Growth]{GPT Contribution to Labor Productivity Growth (\% per year). Reproduced from \protect\cite{schweikl_lessons_2020}.}
+\label{tbl:adoption}
+\end{center}
+\end{table}
+
+While it is an imperfect proxy, the speed of \acrfullpl{ict}\footnote{Digital Technologies should be understood to be synonymous with what \citeauthor{crafts_artificial_2021} calls \acrshortpl{ict}.} adoption far outpaced that of technologies that defined previous \glspl{industrial_revolution}. It should be noted that the capital investment for steam and electricity is not only much smaller as a percentage of productivity, but the time span for which investment occurred was far greater; 150 years for steam, 140 years for electricity, and only 40 years for \acrshortpl{ict}.
+
+\subsection{Ubiquity}
+
+It is hard to imagine any company that has not adopted digital technologies in the workplace. A chapter title of \citetitle{brynjolfsson_second_2014} describes it succinctly: `The Digitization of Just About Everything' \parencite{brynjolfsson_second_2014}.
+
+A brief selection of papers that demonstrate this ubiquity are highlighted here. Additionally, some statistics regarding digital technology growth are highlighted to demonstrate that, despite achieving ubiquity \textit{across} firms and industries, the \textit{depth} of digital technologies will continue to grow.
+
+\begin{compactitem}
+    \item In their article \citetitle{iansiti_digital_2014}, \cite{iansiti_digital_2014} note that traditional industries -- such as agriculture, manufacturing, telecommunications, and banking -- have been completely transformed by digital technologies. Further, what they call `digital born' companies -- such as Google (internet) and Microsoft (software) -- have also been completely transformed.
+    
+    \item In a recent report titled \citetitle{berhnhardt_data_2021}, \cite{berhnhardt_data_2021} provide rich and detailed examples of how digital technologies have affected call centers, warehouses, distribution centers, home health care, traditional health care, retail and grocery stores, janitorial and security services, the transportation sector, the hospitality industry, construction sites, and various aspects of the public sector.
+    
+    \item The entire cloud computing industry was created by the novel idea of `renting someone else's computer' via the internet. \citeauthor{bcc_research_cloud_2022} estimates that cloud computing generated \$395B in revenue and will nearly double to \$776B by 2026.
+    
+    \item There are roughly 10 billion active internet connected computers (phones, tablets, PC's, laptops, and fixed line phones) today. This is expected to remain constant through 2025. But the number of other devices, referred to as the \acrfull{iot} devices, is expected to grow rapidly from 13.8 to 30.9 billion in 2025 (see Figure \ref{fig:connected_devices}).
+
+    \item A different report from \citeauthor{statista_big_2021} forecasts that volume of data created, captured, copied, and consumed worldwide will also continue to grow at an increasing rate, from 97 zetabytes today to 181 zetabytes in 2025 (see Figure \ref{fig:data_growth}).
+    
+\end{compactitem}

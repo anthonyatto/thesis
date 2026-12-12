@@ -1,0 +1,84 @@
+%% This thesis was written using the following overleaf template
+%% https://www.overleaf.com/latex/templates/mit-thesis-template/ytphktgwpktc
+
+\documentclass[12pt,vi,twoside]{mitthesis}
+
+% command to create equation conditions environment
+\newenvironment{conditions}
+  {\par\vspace{\abovedisplayskip}\noindent
+   \tabularx{\columnwidth}{>{$}l<{$} @{${}={}$} >{\raggedright\arraybackslash}X}}
+  {\endtabularx\par\vspace{\belowdisplayskip}}
+
+% added at the request of MIT Libraries
+\usepackage{lgrind}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+
+% utilities - lists, captions, math
+\usepackage{subcaption}
+\usepackage{tablefootnote}
+\usepackage{amsmath}
+\usepackage{paralist}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\setlist[description]{style=unboxed}
+\usepackage[autostyle=true]{csquotes}
+
+% images
+\usepackage{graphicx}
+\graphicspath{ {./images/} }
+
+% bibliography
+\usepackage[
+    backend=biber,
+    citestyle=ext-authoryear-comp, 
+    sorting=ynt,
+    hyperref=true]{biblatex}
+\addbibresource{references.bib}
+
+% tables
+\usepackage{multirow}
+\usepackage{tabularx}
+
+% hyperlinks
+\usepackage{nameref}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    % filecolor=magenta,      
+    % urlcolor=cyan,
+    % pdftitle={Overleaf Example},
+    citecolor=blue,
+    breaklinks=true,
+    pdfpagemode=FullScreen}
+
+% glossary
+\usepackage[acronym,toc]{glossaries}
+\makenoidxglossaries
+\input{glossary}
+
+\pagestyle{plain}
+\setcounter{tocdepth}{1}
+
+\begin{document}
+\include{cover}
+\pagestyle{plain}
+\include{contents}
+\include{chap1}
+\include{chap2}
+\include{chap3}
+\include{chap4}
+\include{chap5}
+\include{chap6}
+\include{chap7}
+\include{chap8}
+\appendix
+\include{app-orgs-informants}
+\include{app-digital}
+\include{app-history}
+\include{app-taxi}
+\include{biblio}
+\end{document}
+

@@ -1,0 +1,171 @@
+\chapter{Digital Technologies and the Production Process}\label{ch3}
+
+Nicholas Negroponte, founder of the Media Lab at the \gls{mit}, famously described a shift in technological focus `from atoms to bits' \parencite{negroponte_being_1996}. \cite{brynjolfsson_second_2014} further the distinction between the \gls{information_age} and previous \glspl{industrial_revolution}; the \gls{information_age} favors `mind over matter, brains over brawn, and ideas over things.'
+
+This first section of this chapter defines digital technologies and the emergent properties that differentiate them from physical or analog technologies. The next section will assert that the emergent properties of digital technologies have influenced the production process in two ways: 
+
+\begin{compactdesc}
+    \item[taskified] -- factors in the production process have been decomposed and modularized into tasks. 
+    \item[digitized] -- tasks, whether done by labor or technology, have been digitized.
+\end{compactdesc}
+
+This assertion lays the foundation to answer the \hyperlink{Q1}{first research question}: {Why are digital technologies \textit{more} relevant to the labor-management relationship than other technologies?} 
+
+\section{Digital Technologies}\label{ch3:digital}
+
+Digital technologies, as defined for the purposes of this thesis, encompass a broad suite of interrelated and interdependent technologies. They are independently defined in Table \ref{tbl:technology}\footnote{Digital technologies are juxtaposed with technologies that defined previous \glspl{industrial_revolution} in Appendix \ref{app:digital}.}.
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{| p{0.13\linewidth} | p{0.55\linewidth} | p{0.23\linewidth} |}
+ \hline
+ technology & definition & primary function\\ 
+ \hline
+ \textbf{computer} & hardware that runs software. & \textit{executes software}\\ 
+ \textbf{software} & instructions that tells a computer what to do. & \textit{defines instructions}\\
+ \textbf{internet} & electronic communication network that connects computers and transmits data. & \textit{connects computers}\\
+ \textbf{data}\tablefootnote{While data are not a \textit{technology}, it is arguably what \textit{defines} the Information Age. For convenience, data is included in the term `digital technologies' used throughout this paper.} & information in a computer readable form. & \textit{stores information}\\
+ \hline
+\end{tabular}
+\caption[Digital Technologies]{Digital Technologies.}
+\label{tbl:technology}
+\end{center}
+\end{table}
+
+Broadly and simply defined, digital technologies include all of the devices that can gather, process, store, and transmit data in the workplace\footnote{While others believe \gls{ml} and \gls{ai} ought to be defined as \glspl{gpt} \parencite{crafts_artificial_2021, brynjolfsson_turing_2022}, this thesis does not focus on where specific forms of technology can compete with labor and simply considers them another form of software.}. 
+
+\subsection{Emergent Properties}\label{ch2:digital_properties}
+
+Six key properties emerge when examining digital technologies together as a \textit{system}\footnote{Further defined in Section \ref{ch3:influence_systems}}. These properties are highlighted with examples or facts that reinforce their validity\footnote{These properties highlight the potential for greater efficiency and scope in the production process, but it must also be noted that the declining cost of computing power also contributed to their attractiveness. `Total costs of computation in 2006 dollars per million units of computer power fell from 25.7 in 1940–9, to 0.000592 in 1970–9, and 0.000000000137 in 2000–6' (Nordhaus via \cite{crafts_artificial_2021}).}.  
+
+\begin{compactdesc}
+    \item[general] -- the `general purpose' nature of computers and data has been profound. The number of personal computers, remote servers, and the `computerization' of everything from telephones to toothbrushes is proof that computers truly are `general purpose machines' (Figure \ref{fig:connected_devices}). Similarly, single data sets are being used in a variety of contexts. Weather data are reported for individuals to plan their day, used in commodity training, incorporated into agricultural operation decisions, and leveraged in climate change models (Figure \ref{fig:data_growth}).
+    
+    \item[abstract] -- the abstract nature of software has led to an expansion of the scope of what technology has traditionally been able to do. Technology was previously only used as a means to augment human muscle. Software is now expanding into the realm of human cognition, and taking over tasks such as decision making, forecasting, recommendations, and others \parencite{brynjolfsson_second_2014}.
+    
+    \item[modular] -- the deliberate modular design and interface standardization between digital technologies has enabled an explosion of hardware and software innovation, further supercharged by the next three emergent properties \parencite{schwab_fourth_2017}\footnote{\texttt{computer::computer} via \acrshort{tcpip}; \texttt{computer::software} via dominant chip architectures and \acrshortpl{os}; \texttt{software::software} via \acrshortpl{sdk} and \acrshortpl{api}; \texttt{software::data} via \acrshortpl{dbms} and \acrshortpl{api}.}.
+    
+    \item[replicable] -- the ability to easily replicate software and data makes the marginal cost of reproduction (what \cite{leveson_safeware_nodate} calls `manufacturing') essentially zero. 
+    
+    \item[reusable] -- the ability to easily reuse software and data makes them extremely valuable. Neither is a consumable, depletable, or rivalrous. While software is often developed using the \gls{srp}, data are more general purpose and can be used in a `wide variety of contexts,' making it exceptionally valuable \parencite{laney_infonomics_2018}.
+    
+    \item[instantaneous] -- atomic mass can move far faster than Newtonian mass. This simple physical property has enabled data and software to proliferate (via the internet) at tremendous speeds.
+    
+\end{compactdesc}
+
+\begin{figure}
+     \centering
+     \begin{subfigure}[b]{1\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{devices_gg}
+         \caption[Active Internet Connected Devices, Worldwide]{Active internet connected devices. Reproduced from \cite{statista_internet_2021}.}
+         \label{fig:connected_devices}
+     \end{subfigure}
+     \begin{subfigure}[b]{1\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{data_gg}
+         \caption[Volume of Data, Worldwide]{Volume of worldwide data. Reproduced from \cite{statista_big_2021}.}
+         \label{fig:data_growth}
+     \end{subfigure}
+     
+     \caption[Growth of Devices \& Data]{Growth of worldwide internet connected devices \& data.}
+     \label{fig:digital_growth}
+\end{figure}
+
+\section{Influence on the Production Process}\label{ch3:influence}
+
+The production process required modification in order to take advantage of the desirable properties of digital technologies. Two emergent properties in particular -- reusablility and modularity -- influenced the nature of the production process in two ways: 
+
+\begin{compactdesc}
+    \item[taskified] -- factors in the production process have been decomposed and modularized into tasks. 
+    \item[digitized] -- tasks, whether done by labor or technology, have been `digitized.'
+\end{compactdesc}
+
+The intuition is simple: an element that is small, well defined, and compatible with adjacent elements is easier to trade, incorporate, and/or assess\footnote{These words reflect the language of Systems Design, which is introduced next. In subsequent chapters, these words will reflect the language of economics; substitution (Chapter \ref{ch4}), complementarity (Chapter \ref{ch5}), and monitoring (Chapter \ref{ch6}).}. The subsequent sections of this chapter will support the assertion that digital technologies have influenced the production process.
+
+\subsection{System Design}\label{ch3:influence_systems}
+
+The concepts of decomposition and modularization are system design principles. A system i) has elements ii) that interact with each other iii) to serve a purpose or objective \parencite{crawley_system_2016}. A common refrain in System Design is: \textit{the whole is greater than the sum of its parts.}
+
+Decomposition is the act of separating something (e.g., a product, service, organization, or production process) into smaller constituent elements. Modularization relates to the standardisation of elements, particularly with respect to i) repeatable production of elements and ii) interfaces between elements \parencite{oxford_english_dictionary_decompose_2019, oxford_english_dictionary_module_2022}. \nocite{oxford_english_dictionary_decomposition_2019}
+
+In \citetitle{crawley_system_2016}, \cite{crawley_system_2016} define the Principle of Decomposition: 
+
+\begin{quote}
+    Decomposition is an \textit{active choice} made by the architect. The decomposition affects how \textit{performance is measured}, how the \textit{organization should be set up}, the potential for \textit{supplier value capture}, and how the \textit{product can evolve}, among many other things [emphasis added].
+\end{quote}
+
+In the context of the production process, the `active choice' of how to decompose the process into tasks is often made by management\footnote{Recall from Chapter \ref{ch2} that unless there are issues involving health and safety, management is afforded the decision to change the production process. Appendix \ref{app:history_employment} offers A Brief History of Employment Law, which is the source of this power, and is further discussed in Chapter \ref{ch6}.} and has major implications for value capture (who captures rents), evolution (how the firm and production process evolve), and performance (how it is defined and measured). Ominously, the authors summarize their principle with a roman quote: \textit{Divide et Impera}; `Divide and Conquer.'
+
+\subsubsection{Systems Influence on Digital Technologies}
+
+The field of System Design was born during World War II in the 1940's \parencite{leveson_safeware_nodate}. The size, complexity, and interaction between elements of technology overwhelmed traditional analytical methods. A means of designing and analyzing elements \textit{together as a whole} necessitated the field of Systems Design. The development of computers and software occurred shortly after. Innovators in these fields both adopted from and contributed to the field of Systems Engineering \parencite{leveson_safeware_nodate}.
+
+There are no canonical digital design principles that directly use the terms decomposition and modularity, but there are some oft-repeated \href{https://www.callicoder.com/software-development-principles/}{software design principles} that promote the two concepts. Some examples:
+
+\begin{compactdesc}
+    \item[\acrfull{dry}] -- extols consistency and reusability (promotes modularity).
+    \item[\acrfull{srp}] -- every function, class, module, or service should have a single, clearly defined responsibility (promotes both modularity and decomposition).
+    \item[\acrfull{isp}] -- software modules should be designed such that interfaces don't require unnecessary software modules (promotes decomposition).
+\end{compactdesc}
+
+\subsection{Novel Evidence}\label{ch3:influence_novel}
+
+Novel evidence demonstrates that the production process is in fact being taskified and digitized. 
+
+\subsubsection{in Governmental Data}
+
+The \gls{us} Government first published the \gls{dot} in 1938. It provided useful occupational information (e.g., job titles, job descriptions) for many jobs within the \gls{us} but `its usefulness waned as the economy shifted toward information and services and away from heavy industry' \parencite{mariani_replace_1999}. In 1999, \gls{onet} -- a modern, flexible, database of occupational information -- succeeded the \gls{dot}. Beyond titles and descriptions, \gls{onet} includes thousands of tasks and task descriptions that are tied to jobs. \gls{onet} is often used as the canonical source for job tasks in economic research.
+
+\subsubsection{in Economic Analysis}
+
+In a then groundbreaking paper, \cite{autor_skill_2003} presented this simple insight: jobs are simply a collection of tasks. Other economists have adopted this insight into their models and analysis.
+
+In a pair of related papers, \cite{acemoglu_artificial_2018, acemoglu_automation_2019} propose a new framework for examining the relationship between labor and capital in production processes. They move away from the simple factor-based production model and propose their own task-based production model. Tasks are declared `the fundamental unit of production' \parencite{acemoglu_automation_2019}. Their model and analysis of task-based production is introduced in Chapter \ref{ch4}.
+
+Other influential research papers use tasks as the basis for their analysis. \cite{frey_future_2017} use a task-based approach to estimate that 47\% of \acrshort{us} jobs are at high risk ($P>0.7$) of being `computerised' in the next 10-20 years. \cite{brynjolfsson_what_2018} have similar findings. Both use \gls{onet} in their research. \cite{mckinsey__company_jobs_2017} also uses a task-based analysis (but not \gls{onet}).
+
+\subsubsection{in the Production Process}
+
+While `Roles \& Responsibilities' are still used to define jobs in the workplace, tasks are more evident in actual production processes. 
+
+\paragraph{Labor}
+
+Amazon workers are constantly `reminded' if they have spent too much `time off task' by their \href{https://aws.amazon.com/solutions/case-studies/amazon-fulfillment-aurora}{Warehouse Management System} \parencite{kantor_amazon_2021}. \href{https://www.amadeus-hospitality.com/education-training/hotsos/}{HotSOS}, a \gls{wms} used in the hospitality industry, also uses tasks as the basis of defining work. In \glspl{wms} such as Scrum -- a task is the lowest level of work that can be defined \parencite{schwaber_2020_2020}.
+
+Companies are even using the term in their naming and branding (e.g., \href{http://www.taskr.in/}{taskr} and \href{https://www.taskrabbit.com/}{Task Rabbit})
+
+\paragraph{Technology}
+
+Software automation products use the term often, too. In \href{https://docs.microsoft.com/en-us/azure/devops/pipelines/process/tasks?view=azure-devops&tabs=yaml}{Azure Pipelines}, tasks are described as the `building block for defining automation.' In \href{https://docs.ansible.com/ansible-core/devel/getting_started/basic_concepts.html#tasks}{Ansible} they are at the bottom of an activity hierarchy, meaning that there is nothing smaller than the task (i.e., they are the fundamental unit of an Ansible Playbook).
+
+No other product exemplifies the tasikification and digitization of the production process better than Amazon's \href{https://mturk.com/}{Mechanical Turk Service}. It is described as a means for firms to `outsource their processes and jobs to a distributed workforce who can perform these tasks virtually.' It enables a task in a production process to be defined in computer code, sent to an available worker anywhere in the world, and have their task results/outputs returned to the digitized production process \parencite{newman_i_2019}.
+
+\subsection{Tasks, Digitized}\label{ch3:influence_digitized}
+
+A task -- whether done by technology or labor -- is considered `digitized' if:
+
+\begin{compactitem}
+    \item The task is controlled or executed by digital technologies.
+    \item Some aspect of the task execution is recorded as digital data.
+\end{compactitem}
+
+Decomposition and modularity lead to `small, well defined (and reusable) elements.' Digitization is what makes them `compatible with adjacent elements' in the production process.
+
+Recording some aspect of a task -- who executed the task, when it was completed, how long it took -- does not actually increase the productivity of that task; output and inputs remain the same\footnote{Some examples of manual labor tasks being digitized would be completing a ride (e.g., Uber), picking a package (e.g., Amazon), or writing a line of code (e.g., Scrum). Often, tasks completed by technology are already digitized because much of today's analog technology has a digital component (e.g., computer, sensor).}. This data can be used to enhance productivity of the overall production process, among other things (e.g., monitoring. Chapter \ref{ch6}).
+
+\section{Taxi Example}\label{ch3:taxi_example}
+
+A simplified but familiar example of a production process -- taxi services -- is presented in order to show how a production process can be taskified and digitized. In this section, just the decomposition is presented. A more detailed outline of Figure \ref{fig:taxi_1}, showing how tasks could continue to be further decomposed, modularized, and digitized is available in Appendix \ref{app:taxi}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{taxi_1}
+    \caption[Taxi Example: Decomposition]{A simplified view of taxi service decomposition.}
+    \label{fig:taxi_1}
+\end{figure}
+
+This examples begins with no digital technologies involved in the production process. Passengers still use telephones to request a ride from dispatchers. Dispatchers still use radio to communicate with drivers. 
+
+In subsequent chapters, additional aspects will be introduced to this example. How the changed nature of the production process affects labor demand, the labor-management relationship, and collective bargaining is examined in Chapter \ref{ch4} (Substitution), Chapter \ref{ch5} (Complementarity), and Chapter \ref{ch6} (Unequal Power).
+

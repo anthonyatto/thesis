@@ -1,0 +1,228 @@
+\chapter{Substitution}\label{ch4}
+
+This chapter will show that the changed nature of the production process increases the \textit{opportunity to} and \textit{bias towards} labor task substitution. The chapter is organized as follows:
+
+\begin{compactenum}
+    \item Section \ref{ch4:comparative_advantage} introduces the concept of comparative advantage.
+    
+    \item Section \ref{ch4:task_based_production} defines and interprets the task-based model of production offered by \cite{acemoglu_artificial_2018}.
+
+    \item Section \ref{ch4:bias} explains why there are more opportunities for and bias towards labor task substitution.
+    
+    \item Sections \ref{ch4:negative_effects} describes the main negative effect of substitution -- displacement. Subsequent decisions and positive effects are described in the Chapter \ref{ch5}.
+    
+    \item Section \ref{ch4:taxi_example} demonstrates the displacement effect by continuing to build on the Taxi Example introduced in the Chapter \ref{ch3}.
+    
+    \item Section \ref{ch4:implications} concludes with a discussion on the implications for collective bargaining.
+    
+\end{compactenum}
+
+This chapter is not intended to be forward looking at where digital technologies can substitute or complement labor (for that research, see \cite{frey_future_2017, brynjolfsson_what_2018, brynjolfsson_second_2014}). Nonetheless, Table \ref{tbl:tasks} should give the reader a simple and intuitive framework to describe the \textit{form of work} and \textit{type of tasks} where digital technologies can complement or substitute labor \parencite{autor_skill_2003}.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{ c c | p{0.4\linewidth} | p{0.3\linewidth}}
+                            &  & \multicolumn{1}{c|}{Routine} & 
+                            \multicolumn{1}{c}{Non-Routine} \\ \hline
+\multirow[c]{6}{*}{\rotatebox[origin=c]{90}{Manual}}     & \multirow[c]{4}{*}{Examples}
+                            & -Picking and sorting engineered objects on an assembly line. & -Janitorial services.\\
+                            & & -Re-configuring production lines to enable short runs. 
+                            & -Truck driving. \\ \cline{2-4}
+                            & \multirow[c]{2}{*}{Impact}  & \multirow[c]{2}{*}{Substitution feasible} 
+                            & Limited substitution or complementarity \\ \hline 
+\multirow[c]{6}{*}{\rotatebox[origin=c]{90}{Cognitive}}  & 
+\multirow[c]{4}{*}{Examples}
+                            & -Bookkeeping & -Medical diagnosis\\
+                            && -Filing/retrieving textual data &  -Legal writing\\
+                            && -Processing procedural interactions/transactions & -Persuading/selling
+                             \\ \cline{2-4} 
+                            & \multirow[c]{2}{*}{Impact}   &    \multirow[c]{2}{*}{Substantial substitution}
+                            & \multirow[c]{2}{*}{Strong complementarities}            
+\end{tabular}
+\caption[Potential Impact of Computerization on Workplace Tasks]{Potential Impact of Computerization on Four Categories of Workplace Tasks. Adapted from \cite{autor_skill_2003}. The impacts of digital technologies may be different today. Advances in \acrshort{ml} and \acrshort{ai} have made many non-routine tasks ripe for automation. A number of widely used commercially-available tools that make automation feasible for non-routine cognitive tasks demonstrate this. For medical diagnosis, see: \cite{esteva_dermatologist-level_2017}. For legal writing, see Bloomberg's \href{https://pro.bloomberglaw.com/brief-analyzer/}{Brief Analyzer}. For persuading/selling, see \href{https://www.copy.ai/}{Copy.ai}. Separately, the same advances have enabled some non-routine manual tasks to seem feasible in the near future (see Tesla's \href{https://www.tesla.com/autopilot}{Autopilot}).}
+\label{tbl:tasks}
+\end{table}
+
+\section{Comparative Advantage}\label{ch4:comparative_advantage}
+
+Comparative advantage is the economic rationale used to explain when a factor of production should be substituted with another. A factor has comparative advantage over others in producing a good if it can produce that good at a \textit{lower marginal cost} prior to trade \parencite{thomas_comparative_2005}. The same principle applies to tasks in a production process as goods in a market.
+
+Using this rationale, it is easy to understand that when two factors (e.g., labor and technology) are able to do the same task, the one with the lower marginal cost is preferred (assuming equivalent volatility in both factors). The term `automation' is used in the economic and business literature as a shorthand for when technology substitutes labor in a task\footnote{Automation is a specific form of substitution. As will be shown, labor can be substituted by other inputs. Given, this thesis will primarily use the broader term substitution. If the term automation is used, it is often to maintain consistency with the works referenced. The reader should understand it as a form of substitution.}.
+
+\section{Task Based Production}\label{ch4:task_based_production}
+
+\subsection{Definition}\label{ch4:task_based_production_definition}
+
+Recall the Cobb-Douglas production function from Section \ref{ch2:background_production}, where output $Y=f(A,K,L)$. \cite{acemoglu_artificial_2018} update it to define output
+
+\begin{equation}\label{eq:tb1}
+    Y=\left(\int_{N-1}^{N} Y(z)^{\frac{\sigma-1}{\sigma}} dz\right)^{\frac{\sigma}{\sigma-1}}    
+\end{equation}
+
+\begin{equation}\label{eq:tb2}
+    Y(z)= \begin{cases}A^{L} \gamma^{L}(z) l(z)+A^{K} \gamma^{K}(z) k(z) & \text { if } z \in[N-1, I] \\ A^{L} \gamma^{L}(z) l(z) & \text { if } z \in(I, N]\end{cases}
+\end{equation}
+
+\begin{conditions}
+ Y              & Total Output (Goods \& Services)\\
+ N              & Number of Tasks, normalised between $N-1$ and $N$, indexed by $z$\\
+ \sigma         & Elasticity of substitution between tasks, where $\sigma \geq 0$\\
+ A^{L,K}        & Factor-augmenting terms, which increase productivity of the factor uniformly in all tasks\\
+ \gamma^{L,K}(z)& Increase in productivity of a factor in a single task $z$\\
+ l,k(z)         & Total factor (labor and capital) allocated to producing task $z$\\
+ I              & Threshold of tasks that are feasible to automate, given current level of technology
+\end{conditions}
+
+Finally, the model assumes that $\frac{\gamma^{L}(z)}{\gamma^{K}(z)}$ is increasing with $z$, such that labor has a comparative advantage in higher-indexed tasks.
+
+\subsection{Interpretation}\label{ch4:task_based_interpretation}
+
+As technology increases in ability or falls in cost (across tasks, $A^{K}$, or within a task, $\gamma^{K}(z)$), labor tasks will be automated ($I \rightarrow I'$). As new tasks are created, labor will have a comparative advantage and capture these new tasks ($N \rightarrow N'$). These shifts are graphically depicted in Figure \ref{fig:task_content}. The addition or subtraction of tasks to or from labor implies nothing about labor demand (Chapter \ref{ch5}) but necessarily implies a change in the \textit{labor task content of production}.
+
+The labor task content of production `represents the share of tasks performed by labor relative to capital (adjusted for differences in labor and capital productivity across these tasks)' \parencite{acemoglu_automation_2019}.
+
+\begin{equation}\label{eq:labor_task_content_of_production}
+    \Gamma(N, I)=\frac{\int_{I}^{N} \gamma^{L}(z)^{\sigma-1} d z}{\int_{N-1}^{I} \gamma^{K}(z)^{\sigma-1} d z+\int_{I}^{N} \gamma^{L}(z)^{\sigma-1} d z}
+\end{equation}
+
+Mathematically, this is represented in Equation \ref{eq:labor_task_content_of_production}. Graphically, this is represented in Figure \ref{fig:task_content} as `the length of $Labor$ divided by the length of $Labor + Capital$.'
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=.9\textwidth]{task_content_gg}
+    \caption[Task Content of Production]{Changes in task content of production. Adapted from \cite{acemoglu_automation_2019}.}
+    \label{fig:task_content}
+\end{figure}
+
+\section{Bias Towards Substitution}\label{ch4:bias}
+
+The arithmetic is simple. By breaking the production process into smaller tasks, the number of tasks increases. Every new task presents management another \textit{opportunity to} decide to substitute. While the decision may not always be taken, a number of factors bias management towards the decision.
+
+\subsection{Divergence from Comparative Advantage}\label{ch4:bias_comparative}
+
+In the context of the labor-management relationship, \cite{ashford_technology_2011} note additional considerations beyond lower marginal cost that bias management towards the decision to substitute:
+
+\begin{compactdesc}
+    \item[cost stability] -- the marginal costs of labor and technology are variable. Management may choose to substitute technology for labor even at a higher marginal cost to have more predictable costs. 
+    
+    \item[factor ownership] -- management prefers to own the factor of production doing the task (see \gls{binary_economics}) and consequently may pay more to employ technology, despite higher marginal costs.
+\end{compactdesc}
+
+\subsection{Technology}\label{ch4:bias_technology}
+
+\cite{acemoglu_harms_2021} highlights a number of reasons technology is favored over labor:
+
+\begin{compactdesc}
+    \item[labor market imperfections] -- firms make decisions based on the wage rate. A firm will substitute labor for technology even if that does not increase outputs or reduce input costs. A utilitarian social planner maximizing net surplus would recognize that the marginal cost of labor is zero and would retain workers.
+    
+    \item[business models] -- many firm's business models are centered around automation.
+    
+    \item[managerial preference] -- managers have a preference for reducing input costs over increasing quantity or quality of output.
+    
+    \item[tax code] -- the \gls{us} tax code gives preferential treatment to capital over labor.
+    
+    \item[academic research] -- present academic research focuses on `human parity' in `narrow tasks' (a sentiment echoed in \cite{brynjolfsson_turing_2022}). 
+\end{compactdesc}
+
+\subsection{Other Input Factors}\label{ch4:bias_other}
+
+Technology is not the only factor that can substitute labor. The digitization and taskification of the production process has also enabled management to substitute labor tasks with \textit{customers and contractors}.
+
+\begin{compactdesc}
+    \item[customers] -- a prime example of this would be self-checkout kiosks at retail and grocery stores. The marginal cost of a customer doing a task is zero. If tasks are small, well-defined, and can be done with little or no training\footnote{And customers do not complain.}, digital technologies can enable additional substitutes for certain labor tasks in the production process.
+    
+    \item[contractors] -- `fissuring' is used to separate work from employment (\cite{weil_fissured_2017} via \cite{rogers_law_2020}). While this strategy is legitimate and can benefit workers (flexibility is most often cited), it can also be used to undermine employment standards and avoid labor law \parencite{rosenblat_algorithmic_2016}. Fissuring occurs in two ways: tasks are outsourced to independent contractors or subcontracted to third party agents. The Theory of the Firm\footnote{This theory is discussed further in Chapter \ref{ch6}.} states that `firms have greater incentive to produce goods in-house and to control production tightly when it is difficult to specify outputs with precision or to monitor outside parties' performance' \parencite{rogers_law_2020, coase_nature_1937}. Taskification leads to precise definitions while digitization affords them the opportunity to monitor. The result is that firms can avoid paying some of the cost of employment (e.g., health benefits, workers compensation insurance, etc.) and sometimes avoid the costs associated with owning and maintaining physical capital (e.g., cars, tools, etc.).
+
+\end{compactdesc}
+
+\subsection{Relative Objectivity}\label{ch4:bias_objectivity}
+
+\cite{acemoglu_artificial_2018} understand the issue with the classical economic interpretation of labor productivity mentioned in Chapter \ref{ch2:background_performance}.
+
+\begin{quote}
+    It is clear that automation does not directly augment labor; on the contrary, it transforms the production process in a way that allows more tasks to be performed by machines.
+\end{quote}
+
+Estimating and comparing marginal costs of a factor in order to make a substitution decision is relatively straightforward. As tasks become more defined, it becomes easier to assess individual task costs in a relatively objective manner. Labor costs can be easily calculated or estimated as $wage\ rate \times duration$. Technology cost estimation is also becoming easier\footnote{Whereas firms may have bought technology and would subjectively appropriate a fraction of the capital and operating cost to tasks, many digital technologies today are sold `as a service' (e.g., \gls{saas} and are best embodied by \href{https://azure.microsoft.com/}{Microsoft Azure} and \href{https://aws.amazon.com/}{Amazon Web Services}). Depending on the technology, firms are even \textit{billed} on a `per use' basis, making it even easier to explicitly and objectively know granular technology costs.}. 
+
+Supreme Court interpretations of the \gls{nlra} favor this relatively objective, `purely economic' justification\footnote{`Harm likely to be done to an employer’s need to operate freely in deciding whether to shut down part of its business \textit{purely for economic reasons} outweighs the incremental benefit that might be gained through the union’s participation in making the decision' \parencite{noauthor_first_1981}.}. This relative objectivity strengthens \textit{managerial prerogative} to make substitution decisions\footnote{Managerial prerogative is a concept discussed further in Chapter \ref{ch6}.}.
+
+\section{Negative Effects}\label{ch4:negative_effects}
+
+As technology increases in ability or falls in cost (across tasks, $A^{K}$, or within a task, $\gamma^{K}(z)$), technology may complete tasks at a lower marginal cost than labor. When this occurs and the decision to substitute labor with technology is made, the effect is labor displacement. \cite{acemoglu_artificial_2018} call this the \textit{displacement effect}\footnote{Although extremely tightly coupled, this thesis distinguishes the \textit{decision} to substitute from it's direct \textit{effect}: displacement.}.
+
+To demonstrate this (without any other subsequent decisions or effects, which are introduced in the Chapter \ref{ch5}), the Taxi Example from Chapter \ref{ch3} is continued.
+
+\section{Taxi Example}\label{ch4:taxi_example}
+
+Figure \ref{fig:taxi_2} depicts the cost of each task in the sequence which they occur. The cost per task is calculated as the labor rate \textit{for each task} times the duration of the task.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{taxi_2}
+    \caption[Taxi Example: Labor Costs]{Labor Costs per Task and per Job.}
+    \label{fig:taxi_2}
+\end{figure}
+
+Task 2 requires valuable skills. A Dispatcher must know a great deal of information -- the area and it's relevant attributes (e.g., traffic patterns, weather conditions, ongoing construction, accidents, etc.), the location and operating status of Drivers, and the location and time of Passenger Requests -- in order to efficiently match a Driver with a Passenger. Likewise, the Driver must have similar information in order to determine the best route in Tasks 3 and 5.
+
+Tasks 1, 4, and 6 require less skill. Many people would be able to record a passenger request (e.g., name, phone number, location, pick up time) in a log. Given a route, many people are able to drive a vehicle.
+
+Many jobs, though, do not pay on a per task basis. Given, the average wage of each job is also depicted.
+
+\textit{Before digital technologies, it was difficult to decouple these tasks from these jobs.} The Dispatcher and Driver were able to command higher wages because of this. Any task cost \textit{above} the wage line would be considered an \gls{rent} going to the employer. Any difference below the wage line but above the task cost would be a rent captured by the worker\footnote{The wage rates were arbitrarily chosen. They are a function of the labor market for those skills.}.
+
+\begin{figure}
+     \centering
+     \begin{subfigure}[b]{.75\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{taxi_3}
+         \caption[Marginal Cost of Labor Task]{Marginal cost of each labor task, reordered according to their comparative advantage against technology.}
+         \label{fig:taxi_3}
+     \end{subfigure}
+     
+     \begin{subfigure}[b]{1\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{taxi_4}
+         \caption[Change in Task Ownership after Substitution]{Change in Task Ownership after Substitution.}
+         \label{fig:taxi_4}
+     \end{subfigure}
+     
+     \caption[Taxi Example: Digital Technologies]{Introducing digital technologies into the production process.}
+     \label{fig:taxi_digital}
+\end{figure}
+
+Now, let us introduce digital technologies. Figure \ref{fig:taxi_3} simply reorders the six tasks according to their comparative advantage with technology. Task 1, Accepting Passenger Request is the easiest to automate. Tasks 4 and 6, Driving The Passenger, are not possible to automate with the current level of technology. To use the terminology of the task-based model defined in Section \ref{ch4:task_based_interpretation}, $I$ would be between Tasks 2 and 4 in Figure \ref{fig:taxi_3}. Figure \ref{fig:taxi_4} shows the displacement effects to each worker after each task is automated.
+
+\begin{compactenum}
+    \item After Task 1 is automated, both the Dispatcher and Driver are likely making the same wages as before. The only difference is that the Dispatcher is no longer capturing any rents. They only do tasks requiring their valuable skill set.
+    
+    \item After Tasks 3 and 5 are automated\footnote{They are automated together because they are very similar tasks. The reader might intuit that the digital navigation technology used was designed in a \textit{modular} fashion so that it could be easily implemented in both tasks.}, the Driver's wage is likely to decrease. They are not able to command a higher wage without Tasks 3 and 5; the remaining tasks can be done by less skilled drivers. The need for drivers remains, but the job has been \textit{deskilled}\footnote{See Appendix \ref{app:history_deskilling} for A Brief History of Deskilling.}.
+    
+    \item After Task 2 is automated, the Dispatcher is no longer required in the production process.
+    
+\end{compactenum}
+
+This simplified example demonstrates the negative effects of displacement. For the Dispatcher, their entire job (as defined by Tasks 1 and 2) was automated away. The tasks that enabled the Driver to capture higher wages were automated, reducing their bargaining power and wage.
+
+\section{Implications for Bargaining}\label{ch4:implications}
+
+There are three main implications for bargaining that should be gleaned from this Chapter:
+
+\begin{compactenum}
+    \item The changed nature of the production process has created more opportunities for management to be able to substitute labor tasks. Rather than major, visible changes to the production process, management can make many incremental changes to the production process.
+    
+    \item There are known biases towards the decision to substitute. Substitution has dominated industrial relations in the past, and this is not likely to change in the \gls{information_age}. 
+    
+    \item The changed nature of the production process has made it easier to justify the decision to substitute in relatively objective economic terms. 
+    
+\end{compactenum}
+
+\cite{packer_ethics_2019} captures the essence of how dynamics in the production process may differ in the information age\footnote{Translations into terminology aligned with this thesis are in parentheses.}:
+
+\begin{quote}
+    Rather than labor annihilation, machine-human hybridization (labor-technology complementarity) appears to be \glspl{ai} most likely medium-term outcome \ldots Fragmented workflows don't simply alter the labor economics of the firm -- they transform the labor experience. The devastation of past technological revolutions was a blunt, destructive force that shredded labor demand and re-allocated the human capital of entire industries. That sledgehammer is being replaced by a scalpel: \gls{ai} displacement of human knowledge work is selected, affecting only feasible sub-responsibilities (tasks) in certain jobs, and constitutes only a \textit{partial} disruption.
+    
+    % This has potentially more insidious repercussions on labor. As knowledge work is finally directly undermined, its destruction is only incomplete, and therefore muted \ldots its effect on labor relations, managerial ethics, and psychology is potentially overlooked. 
+\end{quote}
+

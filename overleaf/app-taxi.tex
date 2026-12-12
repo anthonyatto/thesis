@@ -1,0 +1,80 @@
+\chapter{Taxi Example}\label{app:taxi}
+
+This Appendix offers additional detail relevant to the Taxi Example used throughout this thesis.
+
+\section{Decomposition}\label{app:taxi_decomposition}
+
+\subsection{Level 1 -- Jobs}
+
+\begin{compactenum}
+    \item Dispatcher
+    \item Driver
+\end{compactenum}
+
+\subsection{Level 2 -- Roles}
+
+\begin{compactenum}
+    \item Dispatcher
+    \begin{compactenum}
+        \item Accept Passenger Request
+        \item Match Passenger \& Driver
+    \end{compactenum}
+    \item Driver
+    \begin{compactenum}
+        \item Pick up Passenger
+        \item Drop off Passenger
+    \end{compactenum}
+\end{compactenum}
+
+\subsection{Level 3 -- High Level Tasks}
+
+\begin{compactenum}
+    \item Dispatcher
+    \begin{compactenum}
+        \item Accept Passenger Request
+        \begin{compactenum}
+            \item Record time of request, passenger name, passenger pick up location, and passenger pick up time.
+            \item Add Ride Request to Passenger Queue.
+        \end{compactenum}
+        \item Match Passenger \& Driver
+        \begin{compactenum}
+            \item Review Passenger Queue
+            \item Review Driver Availability
+            \item Select Best Match
+            \item Notify Driver
+        \end{compactenum}
+    \end{compactenum}
+    \item Driver
+    \begin{compactenum}
+        \item Pick up Passenger
+        \begin{compactenum}
+            \item Determine Best Route to Passenger
+            \item Drive to Passenger
+        \end{compactenum}
+        \item Drop off Passenger
+        \begin{compactenum}
+            \item Determine Best Route to Destination
+            \item Drive to Destination
+        \end{compactenum}
+    \end{compactenum}
+\end{compactenum}
+
+\subsection{Level 4 -- Lower Level Tasks}
+
+Only a subset of Level 3 tasks are decomposed further. In reality, decomposition can continue.
+
+\begin{compactenum}
+    \item Determine Best Route [to Passenger/Destination]
+    \begin{compactenum}
+        \item Retrieve Starting Point
+        \item Retrieve Ending Point
+        \item Retrieve Map area
+        \item Retrieve Traffic data
+        \item Identify 3 Alternative Routes
+        \item Rank 3 Alternative Routes by estimated Duration
+        \item Select Shortest Duration Route
+        \item Send Shortest Duration Route to Driver
+    \end{compactenum}
+\end{compactenum}
+
+
