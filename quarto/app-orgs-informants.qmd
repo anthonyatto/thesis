@@ -1,0 +1,94 @@
+# Labor Related Organizations {#app-organizations}
+
+## University Research Centers
+
+[School of Industrial and Labor Relations (ILR)](glossary.qmd#gls-ilr)
+
+: -- Cornell University\
+  <https://www.ilr.cornell.edu/about-ilr>
+
+[Institute for Work and Employment Research (IWER)](glossary.qmd#gls-iwer)
+
+: -- [Massachusetts Institute of Technology (MIT)](glossary.qmd#gls-mit)\
+  <https://iwer.mit.edu/>
+
+Labor Center
+
+: -- [University of California (UC)](glossary.qmd#gls-uc) Berkeley\
+  <https://laborcenter.berkeley.edu/>
+
+Data Justice Lab
+
+: -- Cardiff University\
+  <https://datajusticelab.org/>
+
+## Non Governmental Organizations {#app-ngo}
+
+[American Enterprise Institute (AEI)](glossary.qmd#gls-aei)
+
+: \
+  <https://aei.org/>
+
+[Economic Policy Institute (EPI)](glossary.qmd#gls-epi)
+
+: \
+  <https://epi.org/>
+
+[National Bureau of Economic Research (NBER)](glossary.qmd#gls-nber)
+
+: \
+  <https://nber.org/>
+
+Ada Lovelace Institute
+
+: \
+  <https://www.adalovelaceinstitute.org/>
+
+## Governmental Labor Organizations {#app-gov}
+
+[Department of Labor (DOL)](glossary.qmd#gls-dol)
+
+: -- [United States (US)](glossary.qmd#gls-us)\
+  <https://www.dol.gov/>
+
+[International Labor Organisation (ILO)](glossary.qmd#gls-ilo)
+
+: -- [United Nations (UN)](glossary.qmd#gls-un)\
+  <https://www.ilo.org/global/lang--en/index.htm>
+
+## Trade Unions {#app-unions}
+
+[The American Federation of Labor and Congress of Industrial Organizations (AFL-CIO)](glossary.qmd#gls-aflcio)
+
+: \
+  <https://aflcio.org/>
+
+Community Trade Union
+
+: \
+  <https://community-tu.org/>
+
+[European Trade Union Institute (ETUI)](glossary.qmd#gls-etui)
+
+: \
+  <https://etui.org/>
+
+[European Trade Union Confederation (ETUC)](glossary.qmd#gls-etuc)
+
+: \
+  <https://www.etuc.org/en>
+
+Prospect Trade Union
+
+: \
+  <https://prospect.org.uk/>
+
+[United Auto Workers (UAW)](glossary.qmd#gls-uaw)
+
+: \
+  <https://uaw.org>
+
+[United Electric (UE)](glossary.qmd#gls-ue) Union
+
+: \
+  <https://ueunion.org/>

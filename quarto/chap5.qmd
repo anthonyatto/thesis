@@ -1,0 +1,270 @@
+# Complementarity {#ch5}
+
+This chapter focuses on the potential positive effects of substitution.
+
+Section [5.1](chap5.qmd#ch5-sources) briefly introduces four additional positive effects
+defined by @acemoglu_artificial_2018. The positive and negative effects are examined
+collectively as sources of changes in labor demand caused by automation. Section
+[5.2](chap5.qmd#ch5-complementarity) focuses on one positive effect -- reinstatement.
+This thesis will suggest that focusing bargaining around complementary tasks and skills
+in the production process will be the best way to capture positive reinstatement
+effects. Section [5.3](chap5.qmd#ch5-apportion) focuses on another positive effect --
+productivity. While it is relatively straightforward to estimate task costs (Chapter
+[4](chap4.qmd#ch4)), apportioning and quantifying value when labor and technology work
+together on complementary tasks is more subjective and thus ought to be resolved through
+collective bargaining. Section [5.4](chap5.qmd#ch5-implications) summarizes the
+implications for bargaining.
+
+## Sources of Change in Labor Demand {#ch5-sources}
+
+The previous chapter stated that the substitution of labor tasks implies nothing about
+labor demand but *necessarily* implies a decline in the labor task content of
+production. This section will introduce four positive effects highlighted in the
+task-based model presented by [Acemoglu and
+Restrepo](references.qmd#ref-acemoglu_artificial_2018) in order to examine the net
+effects of automation on labor demand.
+
+### Positive Effects {#ch5-sources_positive}
+
+While the displacement effect negatively affects workers, @acemoglu_automation_2019
+define four countervailing positive effects of automation that soften the negative
+effect of displacement:
+
+productivity effect
+
+: -- as the cost of automation decreases, the economy will expand and increase the
+  demand for labor in non-automated tasks.
+
+capital accumulation
+
+: -- automation requires capital. As the cost of capital increases, this may also
+  increase the demand for labor.
+
+deepening of automation
+
+: -- automation does not just replace labor. It can replace existing capital in use,
+  too. This creates a productivity effect but does not displace workers. This would thus
+  increase the demand for labor.
+
+reinstatement effect
+
+: -- the creation of new tasks in which labor has a comparative advantage relative to
+  machines would increase labor demand.
+
+### Net Effects {#ch5-sources_net}
+
+There have been tremendous amounts of automation in the past, yet the creation of new
+labor tasks continued to create demand for labor. If labor is displaced due to
+automation but fully reinstated in new tasks, the labor task content of production would
+remain constant.
+
+[]{#fig-sources_of_change}
+
+[]{#fig-sources_of_change_1}
+
+![](assets/images/wage_bill_1_gg.png){fig-alt="Sources of change in labor demand,
+1947--1987."}
+
+![](assets/images/task_content_1_gg.png){fig-alt="Sources of change in labor demand,
+1947--1987."}
+
+*Figure 5.1a: Sources of change in labor demand, 1947--1987.*
+
+[]{#fig-sources_of_change_2}
+
+![](assets/images/wage_bill_2_gg.png){fig-alt="Sources of change in labor demand,
+1987--2017."}
+
+![](assets/images/task_content_2_gg.png){fig-alt="Sources of change in labor demand,
+1987--2017."}
+
+*Figure 5.1b: Sources of change in labor demand, 1987--2017.*
+
+*Figure 5.1: Sources of change in labor demand, 1947--2017. Reproduced from
+@acemoglu_automation_2019 using [PlotDigitizer](https://plotdigitizer.com).*
+
+Figure [5.1](chap5.qmd#fig-sources_of_change) demonstrates that this was the case in the
+second half of the twentieth century and is graphically depicted by the orange line
+hovering around zero. At the turn of the century, the labor task content of production
+began to decline.
+
+### Analysis {#ch5-sources_analysis}
+
+The results can roughly be described by Equation
+[5.1](chap5.qmd#eq-sources_of_change)[^1].
+
+[]{#eq-sources_of_change}
+
+$$\begin{equation}
+\label{eq:sources_of_change}
+\begin{split}
+    \Delta \text{ wage\ bill} = \text{productivity effect} + \Delta \text{ labor task content} \\
+    \Delta \text{ labor task content} = \text{reinstatement} - \text{displacement}
+\end{split}
+\end{equation}$$
+
+Increases in value add (shown by the productivity effect) are captured by labor (shown
+by the observed wage bill) when $\Delta \text{ labor task content}=0$. When the labor
+task content of production went negative around 2000, the wage bill began to separate
+from productivity. This accurately reflects the change in [labor
+share](glossary.qmd#gls-labor_share) depicted in Figure [1.1](chap1.qmd#fig-context).
+
+*What explains this increase in displacement relative to reinstatement?*
+
+@acemoglu_artificial_2018 [@acemoglu_automation_2019; @acemoglu_harms_2021] believe
+*excessive automation* is to blame and note that this can be especially pernicious for
+labor.
+
+> In contrast to the popular emphasis on the negative labor market consequences of
+> "brilliant" and highly productive new technologies set to replace labor (e.g.,
+> @brynjolfsson_second_2014, @ford_rise_2015), the real danger for labor may come not
+> from highly productive but from 'so-so' automation technologies that are just
+> productive enough to be adopted and cause displacement, but not sufficiently
+> productive to bring about powerful productivity effects.
+
+*What explains the slowdown in productivity growth?*
+
+@brynjolfsson_artificial_2018 examines a wide body of research to rationalize the
+optimistic and pessimistic views. Four explanations are proposed:
+
+false hopes
+
+: -- the optimists are wrong.
+
+mismeasurement
+
+: -- the past data is wrong.
+
+concentrated distribution
+
+: -- strong productivity growth occurred, but only for a select few. Both optimists and
+  pessimists are right and wrong to some degree.
+
+implementation and restructuring lags
+
+: -- the time it takes to implement new technology and restructure the production
+  process delays productivity growth. Both optimists and pessimists are right and wrong
+  in a sense.
+
+The authors favor the fourth explanation and argue lags in productivity occur because i)
+it takes time for a sufficient capital stock to accrue and show an aggregate effect and
+ii) *complementary investments* are needed to obtain the full benefit of the new
+technology [@brynjolfsson_artificial_2018][^2].
+
+## Complementarity {#ch5-complementarity}
+
+@brynjolfsson_second_2014 do forecast that highly productive new technologies are on the
+horizon. But earlier work from
+[Brynjolfsson](references.qmd#ref-brynjolfsson_turing_2022) also points to reasons
+beyond technology itself that strengthen productivity effects: complementary skills and
+complementary tasks.
+
+@bresnahan_information_1999 demonstrates that it often requires complementary
+investments (beyond the direct cost of digital technologies) to capture the full
+potential of a technology's productivity effects after it's introduced into the
+production process. These investments are often needed in the form of new skills for
+labor (reskilling) and new tasks in the production process (subsequent changes to tasks
+that interact with and complement the task being automated).
+
+@brynjolfsson_beyond_2000 highlights the positive business performance earned by firms
+that make these complementary investments versus firms that only purchase technology.
+
+While this research (and others from @acemoglu_skills_2010 [@autor_skill_2003]) suggests
+that the introduction of digital technologies into the production process will increase
+demand for skilled labor, little literature is specific about which combinations were
+implemented:
+
+- existing workers with new skills
+
+- fewer existing workers with new skills
+
+- existing workers plus new workers with new skills
+
+Neither management nor labor can claim to know what will increase productivity effects
+more. The 'subsequent decision' -- whether and how to reinstate labor -- is not as
+straightforward as the decision to substitute labor.
+
+In the Taxi Example from Chapter [4.5](chap4.qmd#ch4-taxi_example), there were no new
+tasks mentioned, though it is quite easy to imagine that a number of new tasks were
+created and skills needed. New tasks are needed to implement and monitor the technology
+used. New tasks would be needed to recruit drivers and market the new offering to
+customers. To do this, skills in software development and marketing (particularly in
+local markets) would be in demand.
+
+Labor needs to recognize that complementary skills and complementary tasks are
+meaningful avenues to reallocate workers in the production process. Despite not being
+afforded the power to make or share in this decision by law, unions are not powerless in
+affecting the subsequent decision of whether and how labor is reinstated. Rather than
+resisting substitution, labor should aim to enhance complementarity in the production
+process.
+
+## Apportioning Value {#ch5-apportion}
+
+[Productivity](glossary.qmd#gls-productivity) -- a simple ratio -- misinterprets the
+dynamic between labor and technology. While it is relatively straightforward to estimate
+task costs (Chapter [4](chap4.qmd#ch4)), apportioning and quantifying value when labor
+and technology work together in complementary tasks is more subjective and thus ought to
+be resolved through collective bargaining.
+
+In classical economics, any new value created through the introduction of technology is
+apportioned to labor. In binary economics, any new value created through the
+introduction of technology is apportioned to capital. Neither is able to recognize a
+'joint' productivity or productiveness because it is subjective.
+
+As the production process becomes more taskified (i.e., decomposed into smaller and
+smaller parts), the value of *individual* tasks will approach zero. Individually, and
+without any complementary tasks, they may have little or no value. Value is generated
+when they interact with other tasks in the production process. Referring back to a
+common refrain in Systems Design: *the whole is greater than the sum of the parts*. The
+value created in these interactions is not easily or objectively attributable to any
+factor. As a result, value is not directly proportional to factor costs.
+
+While this argument is not new to labor or management, apportioning value will be more
+complicated, relevant, and debatable as the production process becomes further taskified
+and digitized. Given, labor needs to consider this when bargaining. Whether and how the
+spoils of increased output are allotted (via wages or compensatory benefits) is a
+mandatory subject of collective bargaining.
+
+## Implications for Bargaining {#ch5-implications}
+
+The implications for bargaining in this chapter are summarized as follows:
+
+1.  New technology has both displaced and reinstated labor throughout history. A focus
+    on complementary skills and tasks may strengthen positive reinstatement effects.
+
+2.  Apportioning value created to a factor in the production process is not objective
+    nor directly proportional to factor or task costs. While this is not a new insight,
+    it will be especially complicated, relevant, and debatable when bargaining in the
+    information age.
+
+Taken together, the implications of complementarity and substitution for workers is
+captured by a passage from [The Turing Trap: The Promise & Peril of Human-Like
+Artificial Intelligence](references.qmd#ref-brynjolfsson_turing_2022)
+[@brynjolfsson_turing_2022]:
+
+> The distributive effects of AI depend on whether it is primarily used to augment human
+> labor or automate and replace it. When AI augments human capabilities, enabling people
+> to do things they never could before, then humans and machines are complements.
+> Complementarity implies that people remain indispensable for value creation and retain
+> bargaining power in labor markets and in political decision-making. In contrast, when
+> AI replicates and automates existing human capabilities, machines become better
+> substitutes for human labor and workers lose economic and political bargaining power.
+> Entrepreneurs and executives who have access to machines with capabilities that
+> replicate those of human for a given task can and often will replace humans in those
+> tasks.
+
+The passage continues with a prelude to the topic of Chapter [6](chap6.qmd#ch6): Power.
+
+> A fully automated economy could, in principle, be structured to redistribute the
+> benefits from production widely, even to those who are no longer strictly necessary
+> for value creation. However, the beneficiaries would be in a weak bargaining position
+> to prevent a change in the distribution that left them with little or nothing. They
+> would depend precariously on the decisions of those in control of the technology. This
+> opens the door to increased concentration of wealth and power.
+
+[^1]: The substitution effect represents the factor augmenting productivity across the
+    economy. The composition effect represents changes in employment between sectors.
+    Neither have much of an effect and are thus not discussed.
+
+[^2]: More recent empirical research using firm (not industry) level data favors the
+    concentrated distribution argument [@autor_fall_2020].

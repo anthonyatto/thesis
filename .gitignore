@@ -2,4 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
-_book
+_book/
+.quarto/
+*_cache/
+**/*.quarto_ipynb
+.github/**/*.html
+
+/.quarto/

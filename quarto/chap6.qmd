@@ -1,0 +1,251 @@
+# Unequal Power {#ch6}
+
+The [Economic Policy Institute's (EPIs)](glossary.qmd#gls-epi) [Unequal Power
+Project](https://www.epi.org/unequalpower/) is unequivocal:
+
+> There is an inherent imbalance of bargaining power between employers and employees.
+> There is, however, a pervasive assumption in economics, political science, law, and
+> philosophy that this is a relationship of equal power. This wrong assumption
+> diminishes freedoms in and out of the workplace and undermines legal protections in
+> the workplace. It generates wage stagnation and inequality. And it undercuts civic
+> engagement and representative democracy.
+
+This chapter will first define power ([6.1](chap6.qmd#ch6-power_definition)) and
+highlight the existing power imbalances between labor and management
+([6.2](chap6.qmd#ch6-existing)). Then, two ways in which digital technologies exacerbate
+this imbalance are examined ([6.3](chap6.qmd#ch6-exacerbate)):
+
+1.  Digital technologies centralize previously-distributed institutional knowledge about
+    the production process. This centralized knowledge strengthens management's ability
+    to **direct and control** the production process.
+
+2.  Digital technologies enhance the ability to **monitor and discipline** workers.
+
+Chapter [7](chap7.qmd#ch7) explores how labor is responding to these imbalances as well
+as to the negative and positive effects of substitution outlined in Chapters
+[4](chap4.qmd#ch4) and [5](chap5.qmd#ch5).
+
+## Defining Power {#ch6-power_definition}
+
+The [OED](glossary.qmd#gls-oed) defines [Power,
+n.](references.qmd#ref-oxford_english_dictionary_power_2022) as 'control or authority
+over others' or 'the capacity to direct or influence the behaviour of others.' In
+adhering to the terminology used in the academic literature of political economy, this
+paper will adopt Weber's definition of power as one group's ability to 'realize their
+own will in a communal action against the resistance of others' [@rogers_law_2020].
+
+## Existing Imbalances {#ch6-existing}
+
+It is assumed that labor and management sit down at the bargaining table as
+'self-interested actors, operating in perfect markets, with perfect information, and no
+\[differences in\] power' [@benkler_power_2019]. This section will highlight these false
+assumptions to demonstrate that there is an existing imbalance of power.
+
+### Full Employment {#ch6-existing_full}
+
+Comparable bargaining power can only occur in the presence of full employment, which can
+be colloquially defined as 'anyone who wants a job can get one'
+[@cetty_understanding_2021]. This has likely never occurred and can't truly occur
+without a federal 'job guarantee.'
+
+@cetty_understanding_2021 summarizes the point nicely: 'If we do not in fact operate
+under full employment conditions, then maintaining an economic relationship with our
+employer may be dictated by necessity and is probably not consensual.'
+
+When labor negotiates contracts with management, power is not equal without full
+employment. Rather, it is dependent on the strength of the current and forecasted labor
+market.
+
+### The Theory of the Firm {#ch6-existing_firm}
+
+Avoiding the high cost of negotiating 'wages, hours, and other terms and conditions' is
+one of the main reasons firms exist [@coase_nature_1937]. Firms prefer to substitute
+contract negotiations with direct employment, and thus managerial prerogatives (refer to
+next section) in order to avoid going to market for every business task they require
+[@anderson_private_2019]. They replace transaction costs with the cost of
+coordination[^1].
+
+Until there are 'perfect markets' for jobs and tasks, firms will continue to resist any
+contract negotiation that inhibits their managerial prerogative.
+
+### Managerial Prerogative {#ch6-existing_prerogative}
+
+Management's power does not stem just from their position of strength in 'free markets.'
+Employment law also provides employers extensive powers to manage their workforce[^2].
+In common law countries like the [US](glossary.qmd#gls-us), longstanding legal statutes
+and norms enshrine these powers through the assumption of managerial prerogative
+[@de_stefano_negotiating_2018; @deakin_labour_2005].
+
+With regards to Section 8(d) in the [NLRA](glossary.qmd#gls-nlra),
+@tomasetti_powerful_2022 explains that
+
+> if the employer refuses to bargain over these subjects, or makes a unilateral change
+> regarding one of these subjects without bargaining, it breaches its duty under the
+> [NLRA](glossary.qmd#gls-nlra) ...Thus, the [NLRA](glossary.qmd#gls-nlra) expressly
+> subjects employer prerogative to negotiation with the employees' union ...The
+> [NLRB](glossary.qmd#gls-nlrb) has ruled that employers cannot rely on 'basic
+> management prerogative' to make unilateral changes.
+
+The Supreme Court had a different perspective. Much of the majority opinion in *First
+National Maintenance Corp. v. NLRB* [@noauthor_first_1981] revolves around *preserving*
+managerial prerogative.
+
+> 'In view of an employer's need for unencumbered decision making in the conduct of its
+> business,' employers must bargain where the 'benefit, for labor-management relations
+> and the collective bargaining process, outweighs the burden placed on the conduct of
+> the business.' The employer 'must be free from the constraints of the bargaining
+> process to the extent essential for the running of a profitable business'
+> [@tomasetti_powerful_2022].
+
+@ashford_changes_1987 identify many incongruities between this decision, the legislative
+intent of the [NLRA](glossary.qmd#gls-nlra), other Supreme Court decisions, and
+[NLRB](glossary.qmd#gls-nlrb) decisions. Recent research from
+@jager_codetermination_2022 [@jager_what_2021] on
+[codetermination](glossary.qmd#gls-codetermination) suggests that i) there is zero to
+modest positive impacts in firms that \[share decision rights\] and ii) the main benefit
+is \[not shared decision rights, but\] enhanced trust and information flows between
+labor and management.
+
+### Consequences of Non-Compliance {#ch6-existing_consequences}
+
+For employment and labor law to be effective, firms need incentives to comply. Penalties
+are one form of compelling firms to comply. But a purely profit (or power) maximizing
+firm may employ a familiar economic logic used in the decision to substitute: choose the
+lower marginal cost alternative. Comply if the expected costs of compliance are lower
+than the expected benefits (profit or power) of noncompliance.
+
+@stansbury_high_2022 finds that
+
+> a typical profit-maximizing firm, comparing the potential cost of paying back wages to
+> the potential benefit of averting unionization, would have a compelling financial
+> incentive to dismiss a worker for union activities -- even if the firm *knew with
+> certainty* that it would be caught and penalized by the [NLRB](glossary.qmd#gls-nlrb)
+> -- if this dismissal would reduce the likelihood of unionization at the firm by less
+> than 2 percent, and perhaps by as little as 0.15 percent.
+
+## Exacerbating Imbalances {#ch6-exacerbate}
+
+Recall the function of management defined by the [International Labor Organisation
+(ILO)](glossary.qmd#gls-ilo) -- to direct, monitor, and discipline workers. More and
+more, managerial tasks are also being substituted and complemented with digital
+technologies, too. Building on qualitative research of Uber from
+@rosenblat_algorithmic_2016, all three functions can be described with a real embodiment
+of the Taxi Example:
+
+> An algorithm is used to direct which driver should pick up which passenger. If there
+> are no passengers, a different algorithm directs drivers to areas it predicts will
+> have future passenger demand. After picking up a passenger, the driver's phone
+> transmits location and accelerometer data as a means to monitor driver performance
+> (e.g., adherence to route, driving within the speed limit, executing smooth braking
+> and turning). The passenger's rating and written feedback are also used as a means of
+> monitoring performance, but also as a means to discipline workers. Poor ratings,
+> complaints, or not accepting rides fast enough can trigger automatic consequences,
+> such as deactivation or suspension from driving.
+
+No technology since the telephone has likely made such an impact on 'management
+productivity.' Terms such as 'algorithmic management' [@de_stefano_master_2020] and
+'digital taylorism' [@rogers_law_2020] are apt descriptions for management in the
+[information age](glossary.qmd#gls-information_age). Two ways in which digital
+technologies exacerbate power imbalances between labor and management are:
+
+1.  Digital technologies centralize previously distributed institutional knowledge about
+    the production process. This centralized knowledge strengthens management's ability
+    to **direct and control** the production process.
+
+2.  Digital technologies enhance the ability to **monitor and discipline** workers.
+
+### Direction {#ch6-exacerbate_direction}
+
+'No human brain can contain even a small fraction of the useful knowledge needed to run
+even a medium-sized business, let alone a modern firm, so knowledge had to be
+distributed and decentralized[^3]' (Hayek, via @brynjolfsson_turing_2022). This
+institutional knowledge used to be a form of labor market power. When information about
+the entire production process becomes taskified and digitized, it can be 'owned,
+transferred, and concentrated very easily' [@brynjolfsson_turing_2022].
+
+In [The People's Republic of Walmart: How the World's Biggest Corporations Are Laying
+the Foundation for Socialism](references.qmd#ref-phillips_peoples_2019),
+@phillips_peoples_2019 make a compelling case that companies like Amazon and Walmart are
+successful in part because they know *so much* about their production and distribution
+processes. Their market share is often cited as a form of power over their suppliers,
+but their superior information about their suppliers (and their supplier's competition)
+enhance their bargaining and purchasing power.
+
+To summarize, centralized knowledge:
+
+1.  strengthens management's ability to make all of the substitution and subsequent
+    decisions highlighted in Chapters [4](chap4.qmd#ch4) and [5](chap5.qmd#ch5) (e.g.,
+    change nature, sequence, or assignment of tasks).
+
+2.  devalues labor's institutional knowledge on the production process that was once a
+    form of bargaining power.
+
+### Monitoring & Discipline {#ch6-exacerbate_monitoring}
+
+The need and desire to monitor workers predates digital technologies, but capturing and
+recording data about production process activity was infeasible or economically
+prohibitive. With a taskified and digitized production process, task data is available,
+if not abundant, with negligible marginal costs.
+
+#### Monitoring Productivity
+
+Arguably, management wants to capture task production data as a means to directly
+measure performance. When task production data directly impacts productivity (e.g.,
+doing tasks faster is directly measurable in output), both management and labor may have
+a desire to use it as a means to i) incentivize workers and ii) demand a share of
+increased performance [@anderson_private_2019].
+
+Whether and how the spoils of increased output are allotted (via wages or compensatory
+benefits) is a mandatory subject of collective bargaining. Yet this information is not
+always transparently shared with labor.
+
+#### Monitoring Effort
+
+Digital technologies can offer other means of monitoring workers that have nothing to do
+with productivity[^4]. A plethora of software tools to record and/or report keystrokes,
+phone conversations, browser history, webcam footage, and other worker information have
+been adopted, spurned by COVID-19 [@berhnhardt_data_2021; @rosenfeld_future_2018]. If it
+is not directly measuring or even improving productivity, why is it collected?
+
+In large firms where tasks do not directly impact output, it is difficult to calculate
+the contribution to output of a single worker. Instead of monitoring output, management
+monitors *effort*.
+
+@acemoglu_harms_2021 explains that 'at the margin, monitoring is a way of shifting rents
+away from workers towards employers.' This claim uses insight from the then
+groundbreaking paper [Equilibrium unemployment as a worker discipline
+device](references.qmd#ref-stiglitz_equilibrium_1984), which further reinforces that
+full employment is not a reasonable assumption (Section
+[6.2.1](chap6.qmd#ch6-existing_full)) [@stiglitz_equilibrium_1984].
+
+#### Algorithmic Discipline
+
+Uber is not the only company to automate the managerial task of 'providing discipline.'
+When hotel room attendants did not complete tasks assigned by an algorithm fast enough,
+the [HotSOS](https://www.amadeus-hospitality.com/education-training/hotsos/) App on
+their iPads would audibly 'bark' at hotel attendants as a reminder to hurry up and
+finish the task [@winslow_marriott_2018][^5].
+
+According to documents obtained by *The Verge*, a letter from an Amazon lawyer stated
+that 'Amazon's system tracks the rates of each individual associate's productivity and
+automatically generates any warnings or terminations regarding quality or productivity
+without input from supervisors' [@lecher_how_2019]. To paraphrase a quote in the
+article, workers feel like robots because they are being managed by robots
+[@lecher_how_2019].
+
+[^1]: See Appendix [D.1](app-history.qmd#app-history_managment) for A Brief History of
+    Management and the Modern Firm.
+
+[^2]: see Appendix [D.2](app-history.qmd#app-history_employment) for A Brief History of
+    Employment Law.
+
+[^3]: See Appendix [D.1](app-history.qmd#app-history_managment) for A Brief History of
+    Management and the Modern Firm.
+
+[^4]: A common example would be 'lines of code written' by a software engineer. A long,
+    custom developed piece of software that is used once is not equivalent to writing a
+    short package that is used multiple times. As such, 'lines of code written' is not a
+    direct measure of output or productivity.
+
+[^5]: This demeaning detail was shared during discussions with an informant (Appendix
+    [B](app-informants.qmd#app-informants)).

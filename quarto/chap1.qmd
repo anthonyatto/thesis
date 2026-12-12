@@ -1,0 +1,170 @@
+# Introduction {#ch1}
+
+## Prelude {#ch1-prelude}
+
+There has always been a tension between labor and technology. The tension is caused by a
+threat: the threat of labor being replaced or devalued by technology and thus labor
+losing the necessary for survival.
+
+The story of this tension usually starts with the Luddites. A simple recounting sounds
+like this: in the early nineteenth century, a group of textile workers known as the
+Luddites destroyed textile machinery which they believed was a threat to their
+livelihoods [@binfield_writings_2015]. The [Oxford English Dictionary
+(OED)](glossary.qmd#gls-oed) defines a [Luddite,
+n.](references.qmd#ref-oxford_english_dictionary_luddite_1989) as 'one who opposes the
+introduction of new technology, especially into a place of work.'
+
+A slightly deeper telling of the story reveals more. Many of the machines that Luddites
+targeted had been around for hundreds of years, yet there had been no previous attacks
+by labor [@conniff_what_2011]. [Binfield](references.qmd#ref-binfield_writings_2015)'s
+[Writings of the Luddites](references.qmd#ref-binfield_writings_2015) shows that attacks
+focused only on textile plants that skirted labor practices in a 'fraudulent and
+deceitful manner.' Further, Luddites 'just wanted machines that made high-quality goods'
+and for 'machines to be run by workers who had gone through an apprenticeship and got
+paid decent wages.'
+
+The Luddites did not oppose *technology*. Rather, they opposed *how technology was used
+in their workplace.*
+
+The parable of Luddites pits labor against technology. This is because the Luddite
+movement occurred before Karl Marx more astutely characterized the real target of
+Luddite ire: Management [@anderson_private_2019].
+
+## Context, Motivation, & Purpose {#ch1-cmp}
+
+### Context {#ch1-cmp_context}
+
+Today, it is *digital* technologies that are transforming the workplace. Computing power
+has followed Moore's Law for over 50 years (doubling computing capacity roughly every 18
+months), enabling mathematical analyses that a human alone could never do
+[@mack_fifty_2011]. Mobile devices and video conferencing, further enshrined into our
+workplace by COVID-19, enable us to 'stay connected' from anywhere at any time. Data are
+being collected at a rate of 4.4 zetabyes per day from customers, workers, sensors,
+operations, markets, and websites [@desjardins_how_2019]. Data are easily and cheaply
+stored in the cloud for a variety of purposes. [Artificial Intelligence
+(AI)](glossary.qmd#gls-ai) and [Machine Learning (ML)](glossary.qmd#gls-ml) are
+competing or exceeding in tasks that were once solely the realm of humans
+[@mozur_googles_2017]. Digital platforms (sometimes called the 'gig economy') seem to be
+transforming not just where the workplace can be, but the definition of workers
+[@noauthor_app-based_2020].
+
+While there may be contributing factors besides digital technologies, the fact that the
+[labor share](glossary.qmd#gls-labor_share) is declining and the wage gap is growing is
+worrisome for workers (Figure [1.1](chap1.qmd#fig-context)). @giandrea_estimating_2017
+explain why these metrics are important to workers and how they are related:
+
+[]{#fig-context}
+
+[]{#fig-labor_share}
+
+![](assets/images/labor_share_gg.png){fig-alt="Labor share of gross value added. Adapted
+from @giandrea_estimating_2017."}
+
+*Figure 1.1a: [Labor share](glossary.qmd#gls-labor_share) of gross value added. Adapted
+from @giandrea_estimating_2017.*
+
+[]{#fig-wage_gap}
+
+![](assets/images/wage_gap_gg.png){fig-alt="Labor productivity & wage growth. Reproduced
+from @economic_policy_institute_productivitypay_2021."}
+
+*Figure 1.1b: Labor productivity & wage growth. Reproduced from
+@economic_policy_institute_productivitypay_2021.*
+
+*Figure 1.1: Economic context for workers.*
+
+> \[The labor share\] is of interest to workers because it both describes the degree to
+> which they are compensated for their efforts on the job and directly compares the
+> output they helped produce with the compensation they received.
+>
+> Furthermore, changes in the labor share help explain the extent of the 'wage gap'
+> between growth in labor [productivity](glossary.qmd#gls-productivity) and growth in
+> real hourly compensation[^1].
+
+### Motivation {#ch1-cmp_motivation}
+
+Underpinning the dynamics between labor, technology, and management is a fundamental
+question that motivates this research: *Who decides what, whether, and how technology is
+used in the workplace?* Even more broadly, who decides where technological value
+accrues?
+
+This thesis examines a specific [United States (US)](glossary.qmd#gls-us) labor policy
+intervention, technology bargaining, *as a potential means to answer the question*: Who
+decides what, whether, and how technology is used in the workplace? More specifically,
+it examines technology bargaining between labor and management in today's [information
+age](glossary.qmd#gls-information_age) through two questions:
+
+1.  ::: {#Q1}
+    Why are digital technologies *more* relevant to the labor-management relationship
+    than other technologies?
+    :::
+
+2.  ::: {#Q2}
+    What is labor's current perspective on technology bargaining in the information age?
+    :::
+
+### Purpose {#ch1-cmp_purpose}
+
+The purpose in answering these two research questions is to identify potential means to
+improve the existing collective bargaining process.
+
+Other countries use alternative means to answer the fundamental question (*Who decides
+what, whether, and how technology is used in the workplace?*), such as
+[codetermination](glossary.qmd#gls-codetermination) or regulatory (i.e., labor) law.
+Even if the [US](glossary.qmd#gls-us) could 'start fresh,' the dynamism of collective
+bargaining may be best suited to match the emergent properties of digital technologies.
+
+## Research Approach {#ch1-approach}
+
+Information used to conduct this thesis was gathered from three primary sources.
+
+First, a literature review was conducted. Basic key word searches were done using a
+variety of academic databases and legal journals to identify relevant peer-reviewed
+literature. Literature recommended or written by informants was also included. The
+literature review returned a relatively limited set of results concerning the history
+and case law of technology bargaining. There is no shortage of literature on how digital
+technologies will affect workers and shape 'the future of work.'
+
+Next, a list of labor related organizations -- trade unions, governmental labor bodies,
+non-governmental organizations, and university departments focused on work, labor,
+and/or employment -- was compiled (Appendix
+[A](app-orgs-informants.qmd#app-organizations)). Their websites were explored to
+identify relevant policy proposals, policy analysis, position papers, presentations, or
+other publications that relate to technology bargaining in the [information
+age](glossary.qmd#gls-information_age). These sources returned a multitude of rich,
+varied, and relevant information that focused not just on technology bargaining, but
+also the related aspects of workers' rights and the impacts of digital technologies.
+
+Finally, unstructured discussions were conducted with key informants (Appendix
+[B](app-informants.qmd#app-informants)) regarding technology bargaining in the context
+of the [information age](glossary.qmd#gls-information_age). Naturally, the discussions
+on technology bargaining reflected the background, area of expertise, and vantage point
+of each informant (e.g., law, technology, political science, union strategy and
+negotiations). The intent of using unstructured discussions is to 'get a current
+perspective' on technology bargaining as it is perceived today.
+
+## Structure {#ch1-structure}
+
+Chapter [2](chap2.qmd#ch2) provides background on a number of topics relevant to this
+thesis. Chapter [3](chap3.qmd#ch3) defines digital technologies and makes the case that
+they have influenced the production process, which is becoming 'taskified' and
+'digitized.'
+
+Chapters [4](chap4.qmd#ch4), [5](chap5.qmd#ch5), & [6](chap6.qmd#ch6) highlight the
+effects of a taskifed and digitized production process on labor demand and the
+labor-management relationship. Chapter [4](chap4.qmd#ch4) revolves around the negative
+effects of substitution and suggests that it will remain a dominant aspect in collective
+bargaining. Chapter [5](chap5.qmd#ch5) is centered on the potential positive effects of
+substitution. A focus on complementary skills and tasks may strengthen the positive
+effects of substitution. How digital technologies exacerbate the existing imbalance of
+power in the labor-management relationship is the topic of Chapter [6](chap6.qmd#ch6).
+
+Labor's perspective and response to bargaining in the [information
+age](glossary.qmd#gls-information_age) is covered in Chapter [7](chap7.qmd#ch7). Chapter
+[8](chap8.qmd#ch8) concludes.
+
+[^1]: Besides labor share, changes in the wage gap can be caused by differences between
+    the output deflator and [Consumer Price Index (CPI)](glossary.qmd#gls-cpi) deflator.
+    Figure 5 in @giandrea_estimating_2017 shows that differences in price deflators
+    accounted for nearly all of the wage gap differences from 1973--2000. From
+    2000--2015, majority of the wage gap is driven by a decline in labor share.

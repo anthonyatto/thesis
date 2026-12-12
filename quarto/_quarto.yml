@@ -1,0 +1,58 @@
+project:
+  type: book
+  output-dir: _book
+  post-render: cp -R _book ../
+
+book:
+  title: "The Future of Technology Bargaining in the Information Age"
+  author: "Anthony R. Atto"
+  date: "2022-08-05"
+  cover-image: assets/cover.png
+  search: true
+  chapters:
+    - index.qmd
+    - glossary.qmd
+    - chap1.qmd
+    - chap2.qmd
+    - chap3.qmd
+    - chap4.qmd
+    - chap5.qmd
+    - chap6.qmd
+    - chap7.qmd
+    - chap8.qmd
+  appendices:
+    - app-orgs-informants.qmd
+    - app-informants.qmd
+    - app-digital.qmd
+    - app-history.qmd
+    - app-taxi.qmd
+    - references.qmd
+
+bibliography: references.bib
+csl: harvard-cite-them-right.csl
+link-citations: true
+nocite: |
+  @acemoglu_artificial_2018, @ashford_changes_1987,
+  @bcc_research_cloud_2022, @berhnhardt_data_2021,
+  @binfield_writings_2015, @braverman_labor_1974,
+  @brynjolfsson_second_2014, @brynjolfsson_turing_2022,
+  @chandler_jr_visible_1977, @crafts_artificial_2021,
+  @crawley_system_2016, @cypress_building_2022,
+  @de_stefano_negotiating_2018, @deakin_labour_2005,
+  @frey_future_2017, @iansiti_digital_2014, @laney_infonomics_2018,
+  @oxford_english_dictionary_decomposition_2019,
+  @oxford_english_dictionary_deskill_2018,
+  @oxford_english_dictionary_luddite_1989,
+  @oxford_english_dictionary_power_2022,
+  @oxford_english_dictionary_signal_2011, @phillips_peoples_2019,
+  @rubinstein_learning_2018, @schweikl_lessons_2020,
+  @statista_big_2021, @stiglitz_equilibrium_1984,
+  @tan_collective_2020, @taylor_principles_1911,
+  @the_economist_data_2017
+
+format:
+  html:
+    toc: true
+    lightbox: true
+    css: styles.css
+    tbl-cap-location: bottom
