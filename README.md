@@ -1,6 +1,6 @@
 # The Future of Technology Bargaining in the Information Age
 
-This repo is a collection of 'versions' of my master's thesis. The original, official, canonical, version is published via MIT's DSpace: <https://dspace.mit.edu/handle/1721.1/147381>. The web-based version is available at <https://thesis.anthonyatto.com>.
+This repo is a collection of 'versions' of my master's thesis. The original, official version is published via MIT's DSpace: <https://dspace.mit.edu/handle/1721.1/147381>. The web-based version is available at <https://thesis.anthonyatto.com>.
 
 - `overleaf` contains the LaTeX source used to write the original
 - `quarto` contains the lightly modified (spelling, grammar, interactive charts) web-based version

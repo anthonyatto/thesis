@@ -1,10 +1,11 @@
-# About this thesis {.unnumbered}
+# Abstract {.unnumbered}
 
 This is the digital edition of *The Future of Technology Bargaining in the Information
 Age*, a thesis submitted by Anthony R. Atto to the Massachusetts Institute of Technology
-in 2022 for the degree of Master of Science in Engineering and Management.
+in 2022 for the degree of Master of Science in Engineering and Management. It is
+lightly editied (spelling and grammar) and modified (interactive charts).
 
-[Read the original published thesis](https://hdl.handle.net/1721.1/147381).
+The original, official thesis is available via DSpace: <https://hdl.handle.net/1721.1/147381>
 
 ## Abstract
 

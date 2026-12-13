@@ -8,6 +8,10 @@ book:
   author: "Anthony R. Atto"
   date: "2022-08-05"
   cover-image: assets/cover.png
+  repo-url: https://github.com/anthonyatto/thesis
+  repo-branch: main
+  repo-subdir: quarto
+  repo-actions: [source]
   search: true
   chapters:
     - index.qmd
@@ -20,13 +24,14 @@ book:
     - chap6.qmd
     - chap7.qmd
     - chap8.qmd
+    - references.qmd
   appendices:
     - app-orgs-informants.qmd
     - app-informants.qmd
     - app-digital.qmd
     - app-history.qmd
     - app-taxi.qmd
-    - references.qmd
+    
 
 bibliography: references.bib
 csl: harvard-cite-them-right.csl
