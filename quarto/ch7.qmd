@@ -6,8 +6,8 @@ academic research[^1], limited union advocacy, and a dearth of congressional bil
 the topic (let alone industrial relations in general).
 
 The influence of digital technologies on the production process (Chapter
-[3](chap3.qmd#ch3)) and their effects (Chapters [4](chap4.qmd#ch4), [5](chap5.qmd#ch5),
-& [6](chap6.qmd#ch6)) have not forced a change in *law*, but there has been a change in
+[3](ch3.qmd#ch3)) and their effects (Chapters [4](ch4.qmd#ch4), [5](ch5.qmd#ch5),
+& [6](ch6.qmd#ch6)) have not forced a change in *law*, but there has been a change in
 *practice*.
 
 Recent events demonstrate this. In 2018, Marriott Hotel workers bargained for and won
@@ -19,7 +19,7 @@ that directs, monitors, and even disciplines workers without human manager inter
 technology in their workplace [@rosenfeld_future_2018].
 
 It then seems appropriate and timely to address the [second research
-question](chap1.qmd#Q2): What is labor's current perspective on technology bargaining in
+question](ch1.qmd#Q2): What is labor's current perspective on technology bargaining in
 the information age? Perspectives from various labor organizations and informants were
 generally aligned and can be summarised as follows:
 

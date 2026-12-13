@@ -2,17 +2,17 @@
 
 This chapter focuses on the potential positive effects of substitution.
 
-Section [5.1](chap5.qmd#ch5-sources) briefly introduces four additional positive effects
+Section [5.1](ch5.qmd#ch5-sources) briefly introduces four additional positive effects
 defined by @acemoglu_artificial_2018. The positive and negative effects are examined
 collectively as sources of changes in labor demand caused by automation. Section
-[5.2](chap5.qmd#ch5-complementarity) focuses on one positive effect -- reinstatement.
+[5.2](ch5.qmd#ch5-complementarity) focuses on one positive effect -- reinstatement.
 This thesis will suggest that focusing bargaining around complementary tasks and skills
 in the production process will be the best way to capture positive reinstatement
-effects. Section [5.3](chap5.qmd#ch5-apportion) focuses on another positive effect --
+effects. Section [5.3](ch5.qmd#ch5-apportion) focuses on another positive effect --
 productivity. While it is relatively straightforward to estimate task costs (Chapter
-[4](chap4.qmd#ch4)), apportioning and quantifying value when labor and technology work
+[4](ch4.qmd#ch4)), apportioning and quantifying value when labor and technology work
 together on complementary tasks is more subjective and thus ought to be resolved through
-collective bargaining. Section [5.4](chap5.qmd#ch5-implications) summarizes the
+collective bargaining. Section [5.4](ch5.qmd#ch5-implications) summarizes the
 implications for bargaining.
 
 ## Sources of Change in Labor Demand {#ch5-sources}
@@ -83,7 +83,7 @@ remain constant.
 *Figure 5.1: Sources of change in labor demand, 1947--2017. Reproduced from
 @acemoglu_automation_2019 using [PlotDigitizer](https://plotdigitizer.com).*
 
-Figure [5.1](chap5.qmd#fig-sources_of_change) demonstrates that this was the case in the
+Figure [5.1](ch5.qmd#fig-sources_of_change) demonstrates that this was the case in the
 second half of the twentieth century and is graphically depicted by the orange line
 hovering around zero. At the turn of the century, the labor task content of production
 began to decline.
@@ -91,7 +91,7 @@ began to decline.
 ### Analysis {#ch5-sources_analysis}
 
 The results can roughly be described by Equation
-[5.1](chap5.qmd#eq-sources_of_change)[^1].
+[5.1](ch5.qmd#eq-sources_of_change)[^1].
 
 []{#eq-sources_of_change}
 
@@ -107,7 +107,7 @@ Increases in value add (shown by the productivity effect) are captured by labor 
 by the observed wage bill) when $\Delta \text{ labor task content}=0$. When the labor
 task content of production went negative around 2000, the wage bill began to separate
 from productivity. This accurately reflects the change in [labor
-share](glossary.qmd#gls-labor_share) depicted in Figure [1.1](chap1.qmd#fig-context).
+share](glossary.qmd#gls-labor_share) depicted in Figure [1.1](ch1.qmd#fig-context).
 
 *What explains this increase in displacement relative to reinstatement?*
 
@@ -184,7 +184,7 @@ Neither management nor labor can claim to know what will increase productivity e
 more. The 'subsequent decision' -- whether and how to reinstate labor -- is not as
 straightforward as the decision to substitute labor.
 
-In the Taxi Example from Chapter [4.5](chap4.qmd#ch4-taxi_example), there were no new
+In the Taxi Example from Chapter [4.5](ch4.qmd#ch4-taxi_example), there were no new
 tasks mentioned, though it is quite easy to imagine that a number of new tasks were
 created and skills needed. New tasks are needed to implement and monitor the technology
 used. New tasks would be needed to recruit drivers and market the new offering to
@@ -202,7 +202,7 @@ process.
 
 [Productivity](glossary.qmd#gls-productivity) -- a simple ratio -- misinterprets the
 dynamic between labor and technology. While it is relatively straightforward to estimate
-task costs (Chapter [4](chap4.qmd#ch4)), apportioning and quantifying value when labor
+task costs (Chapter [4](ch4.qmd#ch4)), apportioning and quantifying value when labor
 and technology work together in complementary tasks is more subjective and thus ought to
 be resolved through collective bargaining.
 
@@ -253,7 +253,7 @@ Artificial Intelligence](references.qmd#ref-brynjolfsson_turing_2022)
 > replicate those of human for a given task can and often will replace humans in those
 > tasks.
 
-The passage continues with a prelude to the topic of Chapter [6](chap6.qmd#ch6): Power.
+The passage continues with a prelude to the topic of Chapter [6](ch6.qmd#ch6): Power.
 
 > A fully automated economy could, in principle, be structured to redistribute the
 > benefits from production widely, even to those who are no longer strictly necessary

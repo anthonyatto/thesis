@@ -16,14 +16,14 @@ book:
   chapters:
     - index.qmd
     - glossary.qmd
-    - chap1.qmd
-    - chap2.qmd
-    - chap3.qmd
-    - chap4.qmd
-    - chap5.qmd
-    - chap6.qmd
-    - chap7.qmd
-    - chap8.qmd
+    - ch1.qmd
+    - ch2.qmd
+    - ch3.qmd
+    - ch4.qmd
+    - ch5.qmd
+    - ch6.qmd
+    - ch7.qmd
+    - ch8.qmd
     - references.qmd
   appendices:
     - app-orgs-informants.qmd

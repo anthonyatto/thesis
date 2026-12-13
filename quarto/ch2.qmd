@@ -9,7 +9,7 @@ produce quality goods and services and the function of management is to direct, 
 and discipline labor in the production process
 [@international_labour_office_employment_2006]. Implicit is also a management function
 to dictate what the process looks like. A simplified version of the production process
-is shown in figure [2.1](chap2.qmd#fig-production_process).
+is shown in figure [2.1](ch2.qmd#fig-production_process).
 
 []{#fig-production_process}
 
@@ -59,7 +59,7 @@ $\beta$
 
 Factor-based production processes are presented as a reference, but this thesis aims to
 demonstrate that the influence of digital technologies on the production process
-warrants a new task-based model of the production process (Chapter [3](chap3.qmd#ch3)).
+warrants a new task-based model of the production process (Chapter [3](ch3.qmd#ch3)).
 
 []{#fig-production_process_decomp}
 
@@ -100,14 +100,14 @@ productive. This is best demonstrated with an example:
 
 A key aspect of this thesis asserts that both labor productivity and productiveness
 misinterpret the dynamic between labor and technology. While it is relatively
-straightforward to estimate task costs (Chapter [4](chap4.qmd#ch4)), apportioning and
+straightforward to estimate task costs (Chapter [4](ch4.qmd#ch4)), apportioning and
 quantifying value when labor and technology work together within a task (the shovel
 cannot dig a hole by itself!) or between complementary tasks is subjective and thus
-ought to be resolved through collective bargaining (Chapter [5](chap5.qmd#ch5)).
+ought to be resolved through collective bargaining (Chapter [5](ch5.qmd#ch5)).
 
 ## Collective Bargaining {#ch2-background_collective_bargaining}
 
-Senator Robert F. Wagner was cognizant of the unequal power (Chapter [6](chap6.qmd#ch6))
+Senator Robert F. Wagner was cognizant of the unequal power (Chapter [6](ch6.qmd#ch6))
 in the labor-management relationship. In 1932, he appealed to his colleagues in the
 [US](glossary.qmd#gls-us) Senate:
 
@@ -148,7 +148,7 @@ Technology bargaining is a policy that would make explicit the duty to bargain o
 Technological change is broadly defined. It could encompass physical technology (e.g.,
 new machinery, robotics, tools) and/or digital technology (e.g., computers, information
 systems, algorithms, etc.). Definitions of digital technologies are provided in Chapter
-[3](chap3.qmd#ch3).
+[3](ch3.qmd#ch3).
 
 ### Scope
 

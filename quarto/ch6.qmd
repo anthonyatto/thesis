@@ -10,10 +10,10 @@ Project](https://www.epi.org/unequalpower/) is unequivocal:
 > the workplace. It generates wage stagnation and inequality. And it undercuts civic
 > engagement and representative democracy.
 
-This chapter will first define power ([6.1](chap6.qmd#ch6-power_definition)) and
+This chapter will first define power ([6.1](ch6.qmd#ch6-power_definition)) and
 highlight the existing power imbalances between labor and management
-([6.2](chap6.qmd#ch6-existing)). Then, two ways in which digital technologies exacerbate
-this imbalance are examined ([6.3](chap6.qmd#ch6-exacerbate)):
+([6.2](ch6.qmd#ch6-existing)). Then, two ways in which digital technologies exacerbate
+this imbalance are examined ([6.3](ch6.qmd#ch6-exacerbate)):
 
 1.  Digital technologies centralize previously-distributed institutional knowledge about
     the production process. This centralized knowledge strengthens management's ability
@@ -21,9 +21,9 @@ this imbalance are examined ([6.3](chap6.qmd#ch6-exacerbate)):
 
 2.  Digital technologies enhance the ability to **monitor and discipline** workers.
 
-Chapter [7](chap7.qmd#ch7) explores how labor is responding to these imbalances as well
+Chapter [7](ch7.qmd#ch7) explores how labor is responding to these imbalances as well
 as to the negative and positive effects of substitution outlined in Chapters
-[4](chap4.qmd#ch4) and [5](chap5.qmd#ch5).
+[4](ch4.qmd#ch4) and [5](ch5.qmd#ch5).
 
 ## Defining Power {#ch6-power_definition}
 
@@ -174,7 +174,7 @@ enhance their bargaining and purchasing power.
 To summarize, centralized knowledge:
 
 1.  strengthens management's ability to make all of the substitution and subsequent
-    decisions highlighted in Chapters [4](chap4.qmd#ch4) and [5](chap5.qmd#ch5) (e.g.,
+    decisions highlighted in Chapters [4](ch4.qmd#ch4) and [5](ch5.qmd#ch5) (e.g.,
     change nature, sequence, or assignment of tasks).
 
 2.  devalues labor's institutional knowledge on the production process that was once a
@@ -216,7 +216,7 @@ away from workers towards employers.' This claim uses insight from the then
 groundbreaking paper [Equilibrium unemployment as a worker discipline
 device](references.qmd#ref-stiglitz_equilibrium_1984), which further reinforces that
 full employment is not a reasonable assumption (Section
-[6.2.1](chap6.qmd#ch6-existing_full)) [@stiglitz_equilibrium_1984].
+[6.2.1](ch6.qmd#ch6-existing_full)) [@stiglitz_equilibrium_1984].
 
 #### Algorithmic Discipline
 

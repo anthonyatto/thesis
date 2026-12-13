@@ -3,12 +3,12 @@
 ## Findings {#ch8-findings}
 
 1.  Digital technologies are influencing the nature of the production process; the
-    production process is being 'taskified and digitized' (Chapter [3](chap3.qmd#ch3)).
+    production process is being 'taskified and digitized' (Chapter [3](ch3.qmd#ch3)).
 
 2.  The negative effect of substitution -- displacement -- has been and will continue to
     be a prominent aspect of production process decisions and labor-management
     relations. The opportunity to, and bias towards, substitution in increasing in the
-    [information age](glossary.qmd#gls-information_age) (Chapter [4](chap4.qmd#ch4)).
+    [information age](glossary.qmd#gls-information_age) (Chapter [4](ch4.qmd#ch4)).
 
 3.  There can be positive effects of substitution, namely through productivity and
     reinstatement effects, but they are difficult to forecast and influence. Labor has
@@ -17,15 +17,15 @@
     value to the factors of production that create output is subjective and will become
     more complicated, relevant, and debatable in the information age. Apportioning
     value, in the form of wages and compensatory benefits, is a mandatory subject of
-    bargaining (Chapter [5](chap5.qmd#ch5)).
+    bargaining (Chapter [5](ch5.qmd#ch5)).
 
 4.  The assumption that labor and management have comparable bargaining power when
     negotiating is wrong. Digital technologies exacerbate the existing power imbalance
-    (Chapter [6](chap6.qmd#ch6)).
+    (Chapter [6](ch6.qmd#ch6)).
 
 5.  Labor is beginning to recognize that *'this time is different.'* That technology is
     being included in bargaining agreements and education on digital technologies is
-    being prioritized is encouraging (Chapter [7](chap7.qmd#ch7)).
+    being prioritized is encouraging (Chapter [7](ch7.qmd#ch7)).
 
 ## Summary {#ch8-summary}
 

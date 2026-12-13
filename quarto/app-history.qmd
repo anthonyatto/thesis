@@ -182,7 +182,7 @@ create interchangeable gun components, was made possible by advances in technolo
 [^1]: This historical narrative -- conflict, coordination, and cooperation -- is better
     at explaining the evolution of markets than the simple and ahistorical 'rational
     actors' theory [@benkler_power_2019]. It also is a prelude to Ronald Coase's Theory
-    of the Firm (Section [6.2.2](chap6.qmd#ch6-existing_firm))
+    of the Firm (Section [6.2.2](ch6.qmd#ch6-existing_firm))
 
 [^2]: see <https://www.lmpartnership.org/>
 

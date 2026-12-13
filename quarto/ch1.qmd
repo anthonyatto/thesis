@@ -50,7 +50,7 @@ transforming not just where the workplace can be, but the definition of workers
 
 While there may be contributing factors besides digital technologies, the fact that the
 [labor share](glossary.qmd#gls-labor_share) is declining and the wage gap is growing is
-worrisome for workers (Figure [1.1](chap1.qmd#fig-context)). @giandrea_estimating_2017
+worrisome for workers (Figure [1.1](ch1.qmd#fig-context)). @giandrea_estimating_2017
 explain why these metrics are important to workers and how they are related:
 
 []{#fig-context}
@@ -145,23 +145,23 @@ perspective' on technology bargaining as it is perceived today.
 
 ## Structure {#ch1-structure}
 
-Chapter [2](chap2.qmd#ch2) provides background on a number of topics relevant to this
-thesis. Chapter [3](chap3.qmd#ch3) defines digital technologies and makes the case that
+Chapter [2](ch2.qmd#ch2) provides background on a number of topics relevant to this
+thesis. Chapter [3](ch3.qmd#ch3) defines digital technologies and makes the case that
 they have influenced the production process, which is becoming 'taskified' and
 'digitized.'
 
-Chapters [4](chap4.qmd#ch4), [5](chap5.qmd#ch5), & [6](chap6.qmd#ch6) highlight the
+Chapters [4](ch4.qmd#ch4), [5](ch5.qmd#ch5), & [6](ch6.qmd#ch6) highlight the
 effects of a taskifed and digitized production process on labor demand and the
-labor-management relationship. Chapter [4](chap4.qmd#ch4) revolves around the negative
+labor-management relationship. Chapter [4](ch4.qmd#ch4) revolves around the negative
 effects of substitution and suggests that it will remain a dominant aspect in collective
-bargaining. Chapter [5](chap5.qmd#ch5) is centered on the potential positive effects of
+bargaining. Chapter [5](ch5.qmd#ch5) is centered on the potential positive effects of
 substitution. A focus on complementary skills and tasks may strengthen the positive
 effects of substitution. How digital technologies exacerbate the existing imbalance of
-power in the labor-management relationship is the topic of Chapter [6](chap6.qmd#ch6).
+power in the labor-management relationship is the topic of Chapter [6](ch6.qmd#ch6).
 
 Labor's perspective and response to bargaining in the [information
-age](glossary.qmd#gls-information_age) is covered in Chapter [7](chap7.qmd#ch7). Chapter
-[8](chap8.qmd#ch8) concludes.
+age](glossary.qmd#gls-information_age) is covered in Chapter [7](ch7.qmd#ch7). Chapter
+[8](ch8.qmd#ch8) concludes.
 
 [^1]: Besides labor share, changes in the wage gap can be caused by differences between
     the output deflator and [Consumer Price Index (CPI)](glossary.qmd#gls-cpi) deflator.
