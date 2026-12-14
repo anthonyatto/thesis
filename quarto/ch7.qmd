@@ -6,8 +6,8 @@ academic research[^1], limited union advocacy, and a dearth of congressional bil
 the topic (let alone industrial relations in general).
 
 The influence of digital technologies on the production process (Chapter
-[3](chap3.qmd#ch3)) and their effects (Chapters [4](chap4.qmd#ch4), [5](chap5.qmd#ch5),
-& [6](chap6.qmd#ch6)) have not forced a change in *law*, but there has been a change in
+[3](ch3.qmd#ch3)) and their effects (Chapters [4](ch4.qmd#ch4), [5](ch5.qmd#ch5),
+& [6](ch6.qmd#ch6)) have not forced a change in *law*, but there has been a change in
 *practice*.
 
 Recent events demonstrate this. In 2018, Marriott Hotel workers bargained for and won
@@ -19,7 +19,7 @@ that directs, monitors, and even disciplines workers without human manager inter
 technology in their workplace [@rosenfeld_future_2018].
 
 It then seems appropriate and timely to address the [second research
-question](chap1.qmd#Q2): What is labor's current perspective on technology bargaining in
+question](ch1.qmd#Q2): What is labor's current perspective on technology bargaining in
 the information age? Perspectives from various labor organizations and informants were
 generally aligned and can be summarised as follows:
 
@@ -38,7 +38,7 @@ generally aligned and can be summarised as follows:
     - Unions are prioritizing technology as a topic for bargaining, despite their
       relatively weaker legal position afforded by effects bargaining. Just because
       management is not required to bargain over the decision to adopt new technology
-      does not mean that the decisions can not be brought into collective bargaining in
+      does not mean that the decisions cannot be brought into collective bargaining in
       practice.
 
 4.  **Data** is a source of power. Access to various forms of production process data
@@ -77,7 +77,7 @@ When asked about ways to use digital technology to strengthen labor, the
 [US](glossary.qmd#gls-us) [Department of Labor (DOL)](glossary.qmd#gls-dol) Deputy
 Secretary, Julie Su, made no mention of changes to policy. Rather, she highlighted that
 digital technologies could be used to enhance organizing and reiterated that it is
-mandatory to bargain over technology with regards to health and safety.
+mandatory to bargain over technology with regard to health and safety.
 
 Only relatively dated legal journal articles mention how Federal Courts and the
 [NLRB](glossary.qmd#gls-nlrb) could be used to strengthen technology bargaining
@@ -124,7 +124,7 @@ Three informants believe that unions, more so than workers and managers, would b
 from education on digital technologies. Unions could benefit in two ways. First, they
 could leverage digital technologies as a means to organize workers. Second, union
 representatives responsible for contract negotiations could garner a superior bargaining
-position with a better understanding of digital technologies than their counter party
+position with a better understanding of digital technologies than their counterparty
 (which is discussed further in the next section).
 
 Dr. Christina J. Colclough, founder of [The Why Not Lab](https://www.thewhynotlab.com),
@@ -175,7 +175,7 @@ representatives. Before any new technology can be introduced, a 165 day notice m
 provided, allowing the union time to review and assess the technology
 [@winslow_marriott_2018].
 
-A bargaining strategy document written for the Teamster's by an '[offensive,
+A bargaining strategy document written for the Teamsters by an '[offensive,
 aggressive](http://www.unioncounsel.net/attorneys/D_Rosenfeld.html)' labor lawyer, cites
 a number of ways that effects bargaining can be enhanced. One notable example was
 exploiting events such as data breaches as a means to decision bargain over technology
@@ -184,7 +184,7 @@ used in the workplace [@rosenfeld_future_2018].
 ## Data {#ch7-data}
 
 The topic of data was raised in all informant discussions and can primarily be described
-along two axis.
+along two axes.
 
 ### Worker Detriment {#ch7-data_detriment}
 
@@ -209,7 +209,7 @@ reduction in revenue), the hotel operator opted to instead institute a new techn
 (panic buttons, which increased operational costs) as a means to increase worker safety.
 
 In another discussion, an informant advocated that equal access to certain data may be
-used as an 'equalizer.' For example, schedule data (clock in and clock out times for
+used as an 'equalizer.' For example, schedule data (clock-in and clock-out times for
 employees) might be run through an algorithm to determine compliance with contract terms
 and employment laws. A [recent
 interview](https://www.levernews.com/chris-smalls-is-having-a-hotlaborsummer/) with the
@@ -227,7 +227,7 @@ have the ability to analyze or use data in beneficial ways.
     [IT](glossary.qmd#gls-it) workers developed an action tracker:
     <https://collectiveaction.tech/>
 
-[^3]: The [The American Federation of Labor and Congress of Industrial Organizations
+[^3]: The [American Federation of Labor and Congress of Industrial Organizations
     (AFL-CIO)](glossary.qmd#gls-aflcio), despite setting up a [Technology
     Institute](https://aflcio.org/press/releases/afl-cio-launches-technology-institute)
     in 2021, have no documented stance on technology bargaining.

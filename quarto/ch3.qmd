@@ -8,7 +8,7 @@ previous [industrial revolutions](glossary.qmd#gls-industrial_revolution); the
 [information age](glossary.qmd#gls-information_age) favors 'mind over matter, brains
 over brawn, and ideas over things.'
 
-This first section of this chapter defines digital technologies and the emergent
+The first section of this chapter defines digital technologies and the emergent
 properties that differentiate them from physical or analog technologies. The next
 section will assert that the emergent properties of digital technologies have influenced
 the production process in two ways:
@@ -22,23 +22,23 @@ digitized
 : -- tasks, whether done by labor or technology, have been digitized.
 
 This assertion lays the foundation to answer the [first research
-question](chap1.qmd#Q1): Why are digital technologies *more* relevant to the
+question](ch1.qmd#Q1): Why are digital technologies *more* relevant to the
 labor-management relationship than other technologies?
 
 ## Digital Technologies {#ch3-digital}
 
 Digital technologies, as defined for the purposes of this thesis, encompass a broad
 suite of interrelated and interdependent technologies. They are independently defined in
-Table [3.1](chap3.qmd#tbl-technology)[^1].
+Table [3.1](ch3.qmd#tbl-technology)[^1].
 
 []{#tbl-technology}
 
 | technology | definition | primary function |
 |---|---|---|
 | **computer** | hardware that runs software. | *executes software* |
-| **software** | instructions that tells a computer what to do. | *defines instructions* |
+| **software** | instructions that tell a computer what to do. | *defines instructions* |
 | **internet** | electronic communication network that connects computers and transmits data. | *connects computers* |
-| **data**[^data] | information in a computer readable form. | *stores information* |
+| **data**[^data] | information in a computer-readable form. | *stores information* |
 
 : Table 3.1: Digital Technologies.
 
@@ -60,11 +60,11 @@ general
 : -- the 'general purpose' nature of computers and data has been profound. The number of
   personal computers, remote servers, and the 'computerization' of everything from
   telephones to toothbrushes is proof that computers truly are 'general purpose
-  machines' (Figure [3.1a](chap3.qmd#fig-connected_devices)). Similarly, single data
+  machines' (Figure [3.1a](ch3.qmd#fig-connected_devices)). Similarly, single data
   sets are being used in a variety of contexts. Weather data are reported for
-  individuals to plan their day, used in commodity training, incorporated into
+  individuals to plan their day, used in commodity trading, incorporated into
   agricultural operation decisions, and leveraged in climate change models (Figure
-  [3.1b](chap3.qmd#fig-data_growth)).
+  [3.1b](ch3.qmd#fig-data_growth)).
 
 abstract
 
@@ -88,7 +88,7 @@ replicable
 reusable
 
 : -- the ability to easily reuse software and data makes them extremely valuable.
-  Neither is a consumable, depletable, or rivalrous. While software is often developed
+  Neither is consumable, depletable, or rivalrous. While software is often developed
   using the [Single Responsibility Principle (SRP)](glossary.qmd#gls-srp), data are more
   general purpose and can be used in a 'wide variety of contexts,' making it
   exceptionally valuable [@laney_infonomics_2018].
@@ -121,7 +121,7 @@ from @statista_internet_2021."}
 
 The production process required modification in order to take advantage of the desirable
 properties of digital technologies. Two emergent properties in particular --
-reusablility and modularity -- influenced the nature of the production process in two
+reusability and modularity -- influenced the nature of the production process in two
 ways:
 
 taskified
@@ -163,11 +163,11 @@ In the context of the production process, the 'active choice' of how to decompos
 process into tasks is often made by management[^7] and has major implications for value
 capture (who captures rents), evolution (how the firm and production process evolve),
 and performance (how it is defined and measured). Ominously, the authors summarize their
-principle with a roman quote: *Divide et Impera*; 'Divide and Conquer.'
+principle with a Roman quote: *Divide et Impera*; 'Divide and Conquer.'
 
 #### Systems Influence on Digital Technologies
 
-The field of System Design was born during World War II in the 1940's
+The field of System Design was born during World War II in the 1940s
 [@leveson_safeware_nodate]. The size, complexity, and interaction between elements of
 technology overwhelmed traditional analytical methods. A means of designing and
 analyzing elements *together as a whole* necessitated the field of Systems Design. The
@@ -206,7 +206,7 @@ Titles (DOT)](glossary.qmd#gls-dot) in 1938. It provided useful occupational inf
 (e.g., job titles, job descriptions) for many jobs within the [US](glossary.qmd#gls-us)
 but 'its usefulness waned as the economy shifted toward information and services and
 away from heavy industry' [@mariani_replace_1999]. In 1999, [Occupational Information
-Network (O\*NET)](glossary.qmd#gls-onet) -- a modern, flexible, database of occupational
+Network (O\*NET)](glossary.qmd#gls-onet) -- a modern, flexible database of occupational
 information -- succeeded the [DOT](glossary.qmd#gls-dot). Beyond titles and
 descriptions, [O\*NET](glossary.qmd#gls-onet) includes thousands of tasks and task
 descriptions that are tied to jobs. [O\*NET](glossary.qmd#gls-onet) is often used as the
@@ -223,7 +223,7 @@ propose a new framework for examining the relationship between labor and capital
 production processes. They move away from the simple factor-based production model and
 propose their own task-based production model. Tasks are declared 'the fundamental unit
 of production' [@acemoglu_automation_2019]. Their model and analysis of task-based
-production is introduced in Chapter [4](chap4.qmd#ch4).
+production is introduced in Chapter [4](ch4.qmd#ch4).
 
 Other influential research papers use tasks as the basis for their analysis.
 @frey_future_2017 use a task-based approach to estimate that 47% of
@@ -244,12 +244,12 @@ their [Warehouse Management
 System](https://aws.amazon.com/solutions/case-studies/amazon-fulfillment-aurora)
 [@kantor_amazon_2021].
 [HotSOS](https://www.amadeus-hospitality.com/education-training/hotsos/), a [Work
-Managment System (WMS)](glossary.qmd#gls-wms) used in the hospitality industry, also
+Management System (WMS)](glossary.qmd#gls-wms) used in the hospitality industry, also
 uses tasks as the basis of defining work. In [WMSs](glossary.qmd#gls-wms) such as Scrum
 -- a task is the lowest level of work that can be defined [@schwaber_2020_2020].
 
 Companies are even using the term in their naming and branding (e.g.,
-[taskr](http://www.taskr.in/) and [Task Rabbit](https://www.taskrabbit.com/))
+[taskr](http://www.taskr.in/) and [Task Rabbit](https://www.taskrabbit.com/)).
 
 ##### Technology
 
@@ -260,7 +260,7 @@ tasks are described as the 'building block for defining automation.' In
 they are at the bottom of an activity hierarchy, meaning that there is nothing smaller
 than the task (i.e., they are the fundamental unit of an Ansible Playbook).
 
-No other product exemplifies the tasikification and digitization of the production
+No other product exemplifies the taskification and digitization of the production
 process better than Amazon's [Mechanical Turk Service](https://mturk.com/). It is
 described as a means for firms to 'outsource their processes and jobs to a distributed
 workforce who can perform these tasks virtually.' It enables a task in a production
@@ -283,14 +283,14 @@ process.
 Recording some aspect of a task -- who executed the task, when it was completed, how
 long it took -- does not actually increase the productivity of that task; output and
 inputs remain the same[^8]. This data can be used to enhance productivity of the overall
-production process, among other things (e.g., monitoring. Chapter [6](chap6.qmd#ch6)).
+production process, among other things (e.g., monitoring. See Chapter [6](ch6.qmd#ch6)).
 
 ## Taxi Example {#ch3-taxi_example}
 
 A simplified but familiar example of a production process -- taxi services -- is
 presented in order to show how a production process can be taskified and digitized. In
 this section, just the decomposition is presented. A more detailed outline of Figure
-[3.2](chap3.qmd#fig-taxi_1), showing how tasks could continue to be further decomposed,
+[3.2](ch3.qmd#fig-taxi_1), showing how tasks could continue to be further decomposed,
 modularized, and digitized is available in Appendix [E](app-taxi.qmd#app-taxi).
 
 []{#fig-taxi_1}
@@ -300,15 +300,15 @@ decomposition."}
 
 *Figure 3.2: A simplified view of taxi service decomposition.*
 
-This examples begins with no digital technologies involved in the production process.
+This example begins with no digital technologies involved in the production process.
 Passengers still use telephones to request a ride from dispatchers. Dispatchers still
 use radio to communicate with drivers.
 
 In subsequent chapters, additional aspects will be introduced to this example. How the
 changed nature of the production process affects labor demand, the labor-management
-relationship, and collective bargaining is examined in Chapter [4](chap4.qmd#ch4)
-(Substitution), Chapter [5](chap5.qmd#ch5) (Complementarity), and Chapter
-[6](chap6.qmd#ch6) (Unequal Power).
+relationship, and collective bargaining is examined in Chapter [4](ch4.qmd#ch4)
+(Substitution), Chapter [5](ch5.qmd#ch5) (Complementarity), and Chapter
+[6](ch6.qmd#ch6) (Unequal Power).
 
 [^1]: Digital technologies are juxtaposed with technologies that defined previous
     [industrial revolutions](glossary.qmd#gls-industrial_revolution) in Appendix
@@ -320,7 +320,7 @@ relationship, and collective bargaining is examined in Chapter [4](chap4.qmd#ch4
     where specific forms of technology can compete with labor and simply considers them
     another form of software.
 
-[^3]: Further defined in Section [3.2.1](chap3.qmd#ch3-influence_systems)
+[^3]: Further defined in Section [3.2.1](ch3.qmd#ch3-influence_systems)
 
 [^4]: These properties highlight the potential for greater efficiency and scope in the
     production process, but it must also be noted that the declining cost of computing
@@ -335,14 +335,14 @@ relationship, and collective bargaining is examined in Chapter [4](chap4.qmd#ch4
 
 [^6]: These words reflect the language of Systems Design, which is introduced next. In
     subsequent chapters, these words will reflect the language of economics;
-    substitution (Chapter [4](chap4.qmd#ch4)), complementarity (Chapter
-    [5](chap5.qmd#ch5)), and monitoring (Chapter [6](chap6.qmd#ch6)).
+    substitution (Chapter [4](ch4.qmd#ch4)), complementarity (Chapter
+    [5](ch5.qmd#ch5)), and monitoring (Chapter [6](ch6.qmd#ch6)).
 
-[^7]: Recall from Chapter [2](chap2.qmd#ch2) that unless there are issues involving
+[^7]: Recall from Chapter [2](ch2.qmd#ch2) that unless there are issues involving
     health and safety, management is afforded the decision to change the production
     process. Appendix [D.2](app-history.qmd#app-history_employment) offers A Brief
     History of Employment Law, which is the source of this power, and is further
-    discussed in Chapter [6](chap6.qmd#ch6).
+    discussed in Chapter [6](ch6.qmd#ch6).
 
 [^8]: Some examples of manual labor tasks being digitized would be completing a ride
     (e.g., Uber), picking a package (e.g., Amazon), or writing a line of code (e.g.,

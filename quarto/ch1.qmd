@@ -4,7 +4,7 @@
 
 There has always been a tension between labor and technology. The tension is caused by a
 threat: the threat of labor being replaced or devalued by technology and thus labor
-losing the necessary for survival.
+losing the means necessary for survival.
 
 The story of this tension usually starts with the Luddites. A simple recounting sounds
 like this: in the early nineteenth century, a group of textile workers known as the
@@ -26,7 +26,7 @@ paid decent wages.'
 The Luddites did not oppose *technology*. Rather, they opposed *how technology was used
 in their workplace.*
 
-The parable of Luddites pits labor against technology. This is because the Luddite
+The parable of the Luddites pits labor against technology. This is because the Luddite
 movement occurred before Karl Marx more astutely characterized the real target of
 Luddite ire: Management [@anderson_private_2019].
 
@@ -39,7 +39,7 @@ has followed Moore's Law for over 50 years (doubling computing capacity roughly 
 months), enabling mathematical analyses that a human alone could never do
 [@mack_fifty_2011]. Mobile devices and video conferencing, further enshrined into our
 workplace by COVID-19, enable us to 'stay connected' from anywhere at any time. Data are
-being collected at a rate of 4.4 zetabyes per day from customers, workers, sensors,
+being collected at a rate of 4.4 zettabyes per day from customers, workers, sensors,
 operations, markets, and websites [@desjardins_how_2019]. Data are easily and cheaply
 stored in the cloud for a variety of purposes. [Artificial Intelligence
 (AI)](glossary.qmd#gls-ai) and [Machine Learning (ML)](glossary.qmd#gls-ml) are
@@ -50,7 +50,7 @@ transforming not just where the workplace can be, but the definition of workers
 
 While there may be contributing factors besides digital technologies, the fact that the
 [labor share](glossary.qmd#gls-labor_share) is declining and the wage gap is growing is
-worrisome for workers (Figure [1.1](chap1.qmd#fig-context)). @giandrea_estimating_2017
+worrisome for workers (Figure [1.1](ch1.qmd#fig-context)). @giandrea_estimating_2017
 explain why these metrics are important to workers and how they are related:
 
 []{#fig-context}
@@ -118,14 +118,14 @@ bargaining may be best suited to match the emergent properties of digital techno
 
 Information used to conduct this thesis was gathered from three primary sources.
 
-First, a literature review was conducted. Basic key word searches were done using a
+First, a literature review was conducted. Basic keyword searches were done using a
 variety of academic databases and legal journals to identify relevant peer-reviewed
 literature. Literature recommended or written by informants was also included. The
 literature review returned a relatively limited set of results concerning the history
 and case law of technology bargaining. There is no shortage of literature on how digital
 technologies will affect workers and shape 'the future of work.'
 
-Next, a list of labor related organizations -- trade unions, governmental labor bodies,
+Next, a list of labor-related organizations -- trade unions, governmental labor bodies,
 non-governmental organizations, and university departments focused on work, labor,
 and/or employment -- was compiled (Appendix
 [A](app-orgs-informants.qmd#app-organizations)). Their websites were explored to
@@ -145,26 +145,26 @@ perspective' on technology bargaining as it is perceived today.
 
 ## Structure {#ch1-structure}
 
-Chapter [2](chap2.qmd#ch2) provides background on a number of topics relevant to this
-thesis. Chapter [3](chap3.qmd#ch3) defines digital technologies and makes the case that
+Chapter [2](ch2.qmd#ch2) provides background on a number of topics relevant to this
+thesis. Chapter [3](ch3.qmd#ch3) defines digital technologies and makes the case that
 they have influenced the production process, which is becoming 'taskified' and
 'digitized.'
 
-Chapters [4](chap4.qmd#ch4), [5](chap5.qmd#ch5), & [6](chap6.qmd#ch6) highlight the
-effects of a taskifed and digitized production process on labor demand and the
-labor-management relationship. Chapter [4](chap4.qmd#ch4) revolves around the negative
+Chapters [4](ch4.qmd#ch4), [5](ch5.qmd#ch5), & [6](ch6.qmd#ch6) highlight the
+effects of a taskified and digitized production process on labor demand and the
+labor-management relationship. Chapter [4](ch4.qmd#ch4) revolves around the negative
 effects of substitution and suggests that it will remain a dominant aspect in collective
-bargaining. Chapter [5](chap5.qmd#ch5) is centered on the potential positive effects of
+bargaining. Chapter [5](ch5.qmd#ch5) is centered on the potential positive effects of
 substitution. A focus on complementary skills and tasks may strengthen the positive
 effects of substitution. How digital technologies exacerbate the existing imbalance of
-power in the labor-management relationship is the topic of Chapter [6](chap6.qmd#ch6).
+power in the labor-management relationship is the topic of Chapter [6](ch6.qmd#ch6).
 
 Labor's perspective and response to bargaining in the [information
-age](glossary.qmd#gls-information_age) is covered in Chapter [7](chap7.qmd#ch7). Chapter
-[8](chap8.qmd#ch8) concludes.
+age](glossary.qmd#gls-information_age) are covered in Chapter [7](ch7.qmd#ch7). Chapter
+[8](ch8.qmd#ch8) concludes.
 
 [^1]: Besides labor share, changes in the wage gap can be caused by differences between
     the output deflator and [Consumer Price Index (CPI)](glossary.qmd#gls-cpi) deflator.
     Figure 5 in @giandrea_estimating_2017 shows that differences in price deflators
     accounted for nearly all of the wage gap differences from 1973--2000. From
-    2000--2015, majority of the wage gap is driven by a decline in labor share.
+    2000--2015, the majority of the wage gap is driven by a decline in labor share.

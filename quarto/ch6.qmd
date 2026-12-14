@@ -10,20 +10,20 @@ Project](https://www.epi.org/unequalpower/) is unequivocal:
 > the workplace. It generates wage stagnation and inequality. And it undercuts civic
 > engagement and representative democracy.
 
-This chapter will first define power ([6.1](chap6.qmd#ch6-power_definition)) and
+This chapter will first define power ([6.1](ch6.qmd#ch6-power_definition)) and
 highlight the existing power imbalances between labor and management
-([6.2](chap6.qmd#ch6-existing)). Then, two ways in which digital technologies exacerbate
-this imbalance are examined ([6.3](chap6.qmd#ch6-exacerbate)):
+([6.2](ch6.qmd#ch6-existing)). Then, two ways in which digital technologies exacerbate
+this imbalance are examined ([6.3](ch6.qmd#ch6-exacerbate)):
 
-1.  Digital technologies centralize previously-distributed institutional knowledge about
+1.  Digital technologies centralize previously distributed institutional knowledge about
     the production process. This centralized knowledge strengthens management's ability
     to **direct and control** the production process.
 
 2.  Digital technologies enhance the ability to **monitor and discipline** workers.
 
-Chapter [7](chap7.qmd#ch7) explores how labor is responding to these imbalances as well
+Chapter [7](ch7.qmd#ch7) explores how labor is responding to these imbalances as well
 as to the negative and positive effects of substitution outlined in Chapters
-[4](chap4.qmd#ch4) and [5](chap5.qmd#ch5).
+[4](ch4.qmd#ch4) and [5](ch5.qmd#ch5).
 
 ## Defining Power {#ch6-power_definition}
 
@@ -76,7 +76,7 @@ In common law countries like the [US](glossary.qmd#gls-us), longstanding legal s
 and norms enshrine these powers through the assumption of managerial prerogative
 [@de_stefano_negotiating_2018; @deakin_labour_2005].
 
-With regards to Section 8(d) in the [NLRA](glossary.qmd#gls-nlra),
+With regard to Section 8(d) in the [NLRA](glossary.qmd#gls-nlra),
 @tomasetti_powerful_2022 explains that
 
 > if the employer refuses to bargain over these subjects, or makes a unilateral change
@@ -101,7 +101,7 @@ managerial prerogative.
 intent of the [NLRA](glossary.qmd#gls-nlra), other Supreme Court decisions, and
 [NLRB](glossary.qmd#gls-nlrb) decisions. Recent research from
 @jager_codetermination_2022 [@jager_what_2021] on
-[codetermination](glossary.qmd#gls-codetermination) suggests that i) there is zero to
+[codetermination](glossary.qmd#gls-codetermination) suggests that i) there are zero to
 modest positive impacts in firms that \[share decision rights\] and ii) the main benefit
 is \[not shared decision rights, but\] enhanced trust and information flows between
 labor and management.
@@ -127,7 +127,7 @@ than the expected benefits (profit or power) of noncompliance.
 
 Recall the function of management defined by the [International Labor Organisation
 (ILO)](glossary.qmd#gls-ilo) -- to direct, monitor, and discipline workers. More and
-more, managerial tasks are also being substituted and complemented with digital
+more, managerial tasks are being substituted and complemented with digital
 technologies, too. Building on qualitative research of Uber from
 @rosenblat_algorithmic_2016, all three functions can be described with a real embodiment
 of the Taxi Example:
@@ -168,13 +168,13 @@ the Foundation for Socialism](references.qmd#ref-phillips_peoples_2019),
 @phillips_peoples_2019 make a compelling case that companies like Amazon and Walmart are
 successful in part because they know *so much* about their production and distribution
 processes. Their market share is often cited as a form of power over their suppliers,
-but their superior information about their suppliers (and their supplier's competition)
-enhance their bargaining and purchasing power.
+but their superior information about their suppliers (and their suppliers' competition)
+enhances their bargaining and purchasing power.
 
 To summarize, centralized knowledge:
 
 1.  strengthens management's ability to make all of the substitution and subsequent
-    decisions highlighted in Chapters [4](chap4.qmd#ch4) and [5](chap5.qmd#ch5) (e.g.,
+    decisions highlighted in Chapters [4](ch4.qmd#ch4) and [5](ch5.qmd#ch5) (e.g.,
     change nature, sequence, or assignment of tasks).
 
 2.  devalues labor's institutional knowledge on the production process that was once a
@@ -184,7 +184,7 @@ To summarize, centralized knowledge:
 
 The need and desire to monitor workers predates digital technologies, but capturing and
 recording data about production process activity was infeasible or economically
-prohibitive. With a taskified and digitized production process, task data is available,
+prohibitive. With a taskified and digitized production process, task data are available,
 if not abundant, with negligible marginal costs.
 
 #### Monitoring Productivity
@@ -204,7 +204,7 @@ always transparently shared with labor.
 Digital technologies can offer other means of monitoring workers that have nothing to do
 with productivity[^4]. A plethora of software tools to record and/or report keystrokes,
 phone conversations, browser history, webcam footage, and other worker information have
-been adopted, spurned by COVID-19 [@berhnhardt_data_2021; @rosenfeld_future_2018]. If it
+been adopted, spurred by COVID-19 [@berhnhardt_data_2021; @rosenfeld_future_2018]. If it
 is not directly measuring or even improving productivity, why is it collected?
 
 In large firms where tasks do not directly impact output, it is difficult to calculate
@@ -216,7 +216,7 @@ away from workers towards employers.' This claim uses insight from the then
 groundbreaking paper [Equilibrium unemployment as a worker discipline
 device](references.qmd#ref-stiglitz_equilibrium_1984), which further reinforces that
 full employment is not a reasonable assumption (Section
-[6.2.1](chap6.qmd#ch6-existing_full)) [@stiglitz_equilibrium_1984].
+[6.2.1](ch6.qmd#ch6-existing_full)) [@stiglitz_equilibrium_1984].
 
 #### Algorithmic Discipline
 
@@ -236,7 +236,7 @@ article, workers feel like robots because they are being managed by robots
 [^1]: See Appendix [D.1](app-history.qmd#app-history_managment) for A Brief History of
     Management and the Modern Firm.
 
-[^2]: see Appendix [D.2](app-history.qmd#app-history_employment) for A Brief History of
+[^2]: See Appendix [D.2](app-history.qmd#app-history_employment) for A Brief History of
     Employment Law.
 
 [^3]: See Appendix [D.1](app-history.qmd#app-history_managment) for A Brief History of
