@@ -25,14 +25,14 @@ thesis.
 
     2.  Drop off Passenger
 
-### Level 3 -- High Level Tasks
+### Level 3 -- High-Level Tasks
 
 1.  Dispatcher
 
     1.  Accept Passenger Request
 
-        1.  Record time of request, passenger name, passenger pick up location, and
-            passenger pick up time.
+        1.  Record time of request, passenger name, passenger pickup location, and
+            passenger pickup time.
 
         2.  Add Ride Request to Passenger Queue.
 
@@ -60,7 +60,7 @@ thesis.
 
         2.  Drive to Destination
 
-### Level 4 -- Lower Level Tasks
+### Level 4 -- Lower-Level Tasks
 
 Only a subset of Level 3 tasks are decomposed further. In reality, decomposition can
 continue.

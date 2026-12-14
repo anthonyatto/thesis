@@ -13,12 +13,12 @@ follows:
 3.  Section [4.3](ch4.qmd#ch4-bias) explains why there are more opportunities for and
     bias towards labor task substitution.
 
-4.  Sections [4.4](ch4.qmd#ch4-negative_effects) describes the main negative effect of
+4.  Section [4.4](ch4.qmd#ch4-negative_effects) describes the main negative effect of
     substitution -- displacement. Subsequent decisions and positive effects are
-    described in the Chapter [5](ch5.qmd#ch5).
+    described in Chapter [5](ch5.qmd#ch5).
 
 5.  Section [4.5](ch4.qmd#ch4-taxi_example) demonstrates the displacement effect by
-    continuing to build on the Taxi Example introduced in the Chapter
+    continuing to build on the Taxi Example introduced in Chapter
     [3](ch3.qmd#ch3).
 
 6.  Section [4.6](ch4.qmd#ch4-implications) concludes with a discussion on the
@@ -44,7 +44,7 @@ complement or substitute labor [@autor_skill_2003].
   Adapted from @autor_skill_2003. The impacts of digital technologies may be different
   today. Advances in [ML](glossary.qmd#gls-ml) and [AI](glossary.qmd#gls-ai) have made
   many non-routine tasks ripe for automation. A number of widely used
-  commercially-available tools that make automation feasible for non-routine cognitive
+  commercially available tools that make automation feasible for non-routine cognitive
   tasks demonstrate this. For medical diagnosis, see: @esteva_dermatologist-level_2017.
   For legal writing, see Bloomberg's [Brief
   Analyzer](https://pro.bloomberglaw.com/brief-analyzer/). For persuading/selling, see
@@ -157,7 +157,7 @@ Adapted from @acemoglu_automation_2019."}
 ## Bias Towards Substitution {#ch4-bias}
 
 The arithmetic is simple. By breaking the production process into smaller tasks, the
-number of tasks increases. Every new task presents management another *opportunity to*
+number of tasks increases. Every new task presents management with another *opportunity to*
 decide to substitute. While the decision may not always be taken, a number of factors
 bias management towards the decision.
 
@@ -192,7 +192,7 @@ labor market imperfections
 
 business models
 
-: -- many firm's business models are centered around automation.
+: -- many firms' business models are centered around automation.
 
 managerial preference
 
@@ -212,7 +212,7 @@ academic research
 ### Other Input Factors {#ch4-bias_other}
 
 Technology is not the only factor that can substitute labor. The digitization and
-taskification of the production process has also enabled management to substitute labor
+taskification of the production process have also enabled management to substitute labor
 tasks with *customers and contractors*.
 
 customers
@@ -228,13 +228,13 @@ contractors
   @rogers_law_2020). While this strategy is legitimate and can benefit workers
   (flexibility is most often cited), it can also be used to undermine employment
   standards and avoid labor law [@rosenblat_algorithmic_2016]. Fissuring occurs in two
-  ways: tasks are outsourced to independent contractors or subcontracted to third party
+  ways: tasks are outsourced to independent contractors or subcontracted to thirdiparty
   agents. The Theory of the Firm[^3] states that 'firms have greater incentive to
   produce goods in-house and to control production tightly when it is difficult to
   specify outputs with precision or to monitor outside parties' performance'
   [@rogers_law_2020; @coase_nature_1937]. Taskification leads to precise definitions
   while digitization affords them the opportunity to monitor. The result is that firms
-  can avoid paying some of the cost of employment (e.g., health benefits, workers
+  can avoid paying some of the cost of employment (e.g., health benefits, workers'
   compensation insurance, etc.) and sometimes avoid the costs associated with owning and
   maintaining physical capital (e.g., cars, tools, etc.).
 
@@ -272,7 +272,7 @@ introduced in the Chapter [5](ch5.qmd#ch5)), the Taxi Example from Chapter
 
 ## Taxi Example {#ch4-taxi_example}
 
-Figure [4.2](ch4.qmd#fig-taxi_2) depicts the cost of each task in the sequence which
+Figure [4.2](ch4.qmd#fig-taxi_2) depicts the cost of each task in the sequence in which
 they occur. The cost per task is calculated as the labor rate *for each task* times the
 duration of the task.
 
@@ -283,7 +283,7 @@ duration of the task.
 *Figure 4.2: Labor Costs per Task and per Job.*
 
 Task 2 requires valuable skills. A Dispatcher must know a great deal of information --
-the area and it's relevant attributes (e.g., traffic patterns, weather conditions,
+the area and its relevant attributes (e.g., traffic patterns, weather conditions,
 ongoing construction, accidents, etc.), the location and operating status of Drivers,
 and the location and time of Passenger Requests -- in order to efficiently match a
 Driver with a Passenger. Likewise, the Driver must have similar information in order to
@@ -403,7 +403,7 @@ differ in the information age[^11]:
     [6](ch6.qmd#ch6).
 
 [^7]: Although extremely tightly coupled, this thesis distinguishes the *decision* to
-    substitute from it's direct *effect*: displacement.
+    substitute from its direct *effect*: displacement.
 
 [^8]: The wage rates were arbitrarily chosen. They are a function of the labor market
     for those skills.

@@ -153,7 +153,7 @@ technology [@brynjolfsson_artificial_2018][^2].
 
 ## Complementarity {#ch5-complementarity}
 
-@brynjolfsson_second_2014 do forecast that highly productive new technologies are on the
+@brynjolfsson_second_2014 forecast that highly productive new technologies are on the
 horizon. But earlier work from
 [Brynjolfsson](references.qmd#ref-brynjolfsson_turing_2022) also points to reasons
 beyond technology itself that strengthen productivity effects: complementary skills and
@@ -161,7 +161,7 @@ complementary tasks.
 
 @bresnahan_information_1999 demonstrates that it often requires complementary
 investments (beyond the direct cost of digital technologies) to capture the full
-potential of a technology's productivity effects after it's introduced into the
+potential of a technology's productivity effects after it is introduced into the
 production process. These investments are often needed in the form of new skills for
 labor (reskilling) and new tasks in the production process (subsequent changes to tasks
 that interact with and complement the task being automated).
@@ -232,12 +232,12 @@ The implications for bargaining in this chapter are summarized as follows:
 1.  New technology has both displaced and reinstated labor throughout history. A focus
     on complementary skills and tasks may strengthen positive reinstatement effects.
 
-2.  Apportioning value created to a factor in the production process is not objective
+2.  Apportioning value created to a factor in the production process is neither objective
     nor directly proportional to factor or task costs. While this is not a new insight,
     it will be especially complicated, relevant, and debatable when bargaining in the
     information age.
 
-Taken together, the implications of complementarity and substitution for workers is
+Taken together, the implications of complementarity and substitution for workers are
 captured by a passage from [The Turing Trap: The Promise & Peril of Human-Like
 Artificial Intelligence](references.qmd#ref-brynjolfsson_turing_2022)
 [@brynjolfsson_turing_2022]:

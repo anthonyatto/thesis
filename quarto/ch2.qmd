@@ -9,7 +9,7 @@ produce quality goods and services and the function of management is to direct, 
 and discipline labor in the production process
 [@international_labour_office_employment_2006]. Implicit is also a management function
 to dictate what the process looks like. A simplified version of the production process
-is shown in figure [2.1](ch2.qmd#fig-production_process).
+is shown in Figure [2.1](ch2.qmd#fig-production_process).
 
 []{#fig-production_process}
 
@@ -18,7 +18,7 @@ process."}
 
 *Figure 2.1: A simplified view of the production process.*
 
-Historically, the dynamics between labor and technology in production are examined
+Historically, the dynamics between labor and technology in production have been examined
 through factor aggregation[^1]. Labor inputs ($jobs \times wage\ rate$) and technology
 inputs ($utilization \times cost\ rate$) are aggregated and compared to total output.
 This method of analysis is formalized in the [Cobb-Douglas Production
@@ -176,7 +176,7 @@ timing
   decision? A shorthand for these questions is captured in the concept of decision
   vs. effects bargaining.
 
-@ashford_changes_1987 show that the technology is a permissive subject and that most
+@ashford_changes_1987 show that technology is a permissive subject and that most
 times, excluding instances involving the health and safety of workers, only effects
 bargaining is required.
 

@@ -14,7 +14,7 @@
 
 Labor Center
 
-: -- [University of California (UC)](glossary.qmd#gls-uc) Berkeley\
+: -- [University of California (UC)](glossary.qmd#gls-uc), Berkeley\
   <https://laborcenter.berkeley.edu/>
 
 Data Justice Lab
@@ -22,7 +22,7 @@ Data Justice Lab
 : -- Cardiff University\
   <https://datajusticelab.org/>
 
-## Non Governmental Organizations {#app-ngo}
+## Nongovernmental Organizations {#app-ngo}
 
 [American Enterprise Institute (AEI)](glossary.qmd#gls-aei)
 

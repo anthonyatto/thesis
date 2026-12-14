@@ -33,11 +33,11 @@ $general\ purpose\ machine + customization = special\ purpose\ machine$
 
 The steam engine was augmented with train tracks and carriages to make locomotives.
 Workshop looms and mills were augmented with coal powered steam engines, precursors to
-the modern factory. Likewise, computers are complimented with software to make a variety
+the modern factory. Likewise, computers are complemented with software to make a variety
 of special purpose machines -- such as games, business applications, or websites with
 myriad functions. What differentiates these customizations is their *form*. The steam
-engine is associated with physical work. As such, it's customizations -- train tracks
-and looms -- are also physical. Software -- a set of instruction -- is *abstract*. It's
+engine is associated with physical work. As such, its customizations -- train tracks
+and looms -- are also physical. Software -- a set of instructions -- is *abstract*. It's
 form fits the mathematical and logical nature of it's complementary general purpose
 machine. @leveson_safeware_nodate explains:
 
@@ -53,7 +53,7 @@ machine. @leveson_safeware_nodate explains:
 
 Whereas the customizations in the physical world are governed by the laws of physics,
 the abstract nature of software has no such governing principles. This nearly limitless
-scope of applications offered by the abstract nature of software has spurned much
+scope of applications offered by the abstract nature of software has spurred much
 research and development in software.
 [Crafts](references.qmd#ref-crafts_artificial_2021) argues that algorithmic advances --
 such as [ML](glossary.qmd#gls-ml) and [AI](glossary.qmd#gls-ai) -- will turn software
@@ -97,7 +97,7 @@ further when the things they distribute -- electricity and data -- are compared.
 
 ### Data
 
-Signals are a means of conveying information from one place to another . Generally,
+Signals are a means of conveying information from one place to another. Generally,
 signals can be analog or digital[^1].
 
 ::: center
@@ -179,7 +179,7 @@ equation [C.3.1](app-digital.qmd#eq-adoption_simple).
 :::
 
 Capital Deepening can be viewed as a proxy for investment in the
-[GPT](glossary.qmd#gls-gpt) and is used as here as a measure of adoption. [Total Factor
+[GPT](glossary.qmd#gls-gpt) and is used here as a measure of adoption. [Total Factor
 Productivity (TFP)](glossary.qmd#gls-tfp) Growth can be seen as the efficiency of that
 investment.
 
@@ -244,20 +244,20 @@ of digital technologies will continue to grow.
   generated \$395B in revenue and will nearly double to \$776B by 2026.
 
 - There are roughly 10 billion active internet connected computers (phones, tablets,
-  PC's, laptops, and fixed line phones) today. This is expected to remain constant
+  PCs, laptops, and fixed line phones) today. This is expected to remain constant
   through 2025. But the number of other devices, referred to as the [Internet of Things
   (IoT)](glossary.qmd#gls-iot) devices, is expected to grow rapidly from 13.8 to 30.9
   billion in 2025 (see Figure [3.1a](ch3.qmd#fig-connected_devices)).
 
 - A different report from [Statista](references.qmd#ref-statista_big_2021) forecasts
   that volume of data created, captured, copied, and consumed worldwide will also
-  continue to grow at an increasing rate, from 97 zetabytes today to 181 zetabytes in
+  continue to grow at an increasing rate, from 97 zettabytes today to 181 zetabytes in
   2025 (see Figure [3.1b](ch3.qmd#fig-data_growth)).
 
 [^1]: Up until this point, the term 'digital' has been used as a familiar,
     business-friendly shorthand for the more verbose and academic [Information &
     Communication Technologies (ICTs)](glossary.qmd#gls-ict). Only in this section is
-    'digital' used in it's proper technical context.
+    'digital' used in its proper technical context.
 
 [^2]: Total costs of computation in 2006 dollars per million units of computer power
     fell from 25.7 in 1940--9, to 0.000592 in 1970--9, and 0.000000000137 in 2000--6

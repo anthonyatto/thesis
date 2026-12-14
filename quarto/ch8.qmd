@@ -7,7 +7,7 @@
 
 2.  The negative effect of substitution -- displacement -- has been and will continue to
     be a prominent aspect of production process decisions and labor-management
-    relations. The opportunity to, and bias towards, substitution in increasing in the
+    relations. The opportunity to, and bias towards, substitution is increasing in the
     [information age](glossary.qmd#gls-information_age) (Chapter [4](ch4.qmd#ch4)).
 
 3.  There can be positive effects of substitution, namely through productivity and
@@ -33,7 +33,7 @@ Taken together, the continued drive towards substitution and increased bargainin
 afforded to management by digital technologies may outweigh any positive effects seen in
 the labor market.
 
-In order to achieve Wagner's original vision of the [NLRA](glossary.qmd#gls-nlra) --
+To achieve Wagner's original vision of the [NLRA](glossary.qmd#gls-nlra) --
 *'an equal and cooperative partnership, shouldering alike the responsibilities of
 management, and sharing alike in the rewards of increasing production'* -- it may be
 appropriate to consider making technology subject to decision bargaining.

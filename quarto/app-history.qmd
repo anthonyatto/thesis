@@ -12,7 +12,7 @@ salaried manager; nearly all managers were owners. Essentially, there was just a
 level of management co-located with, and often working alongside, their workers.
 
 [Chandler](references.qmd#ref-chandler_jr_visible_1977) goes on to highlight how the
-development of railroads from the 1850's to 1880's revolutionized transportation and
+development of railroads from the 1850s to 1880s revolutionized transportation and
 with it brought communication via the postal service, telegraph, and telephone. The
 geographic expansion of transportation and communication networks both necessitated and
 enabled coordination. The problem that necessitated coordination was rail traffic. To
@@ -25,7 +25,7 @@ Modern firms needed people to coordinate within the firm (production) and beyond
 firm (distribution). Thus, *management headcount grew*. It is this growth that led to
 today's hierarchical management structure. Rather than operate by '[The Invisible
 Hand](https://en.wikipedia.org/wiki/Invisible_hand)' of the market, modern firms operate
-by the '[The Visible Hand: The Managerial Revolution in American
+by '[The Visible Hand: The Managerial Revolution in American
 Business](references.qmd#ref-chandler_jr_visible_1977)' of management
 [@chandler_jr_visible_1977].
 
@@ -53,10 +53,10 @@ Stefano](references.qmd#ref-de_stefano_negotiating_2018) explains:
 > the employees' obligation of fidelity and obedience, 'which can be traced back in many
 > cases to the master and servant legislation of the nineteenth century and before.'
 
-The foundations of employer power in early British America is enshrined through case law
-that was heavily influenced by statutory law such as the Britain's Master and Servant
+The foundations of employer power in early British America are enshrined through case law
+that was heavily influenced by statutory law such as Britain's Master and Servant
 Acts and imported to America in the nineteenth century [@naidu_coercive_2013]. As H.G.
-Woods so succinctly puts it in 1877, a decade after the [US](glossary.qmd#gls-us) Civil
+Woods so succinctly put it in 1877, a decade after the [US](glossary.qmd#gls-us) Civil
 War ended, 'all who are in the employ of another, in whatever capacity, are regarded in
 law as servants' [@tomlins_early_2004].
 
@@ -83,7 +83,7 @@ Treaty of Detroit
   decisions and instead extracted large pay and benefit packages for members. This
   landmark agreement became known as the 'Treaty of Detroit' for bringing stability to
   production and labor-management relations, but is also seen as the first (major and
-  failed) attempt to develop a [LMP](glossary.qmd#gls-lmp) [@loomis_this_2018].
+  failed) attempt to develop an [LMP](glossary.qmd#gls-lmp) [@loomis_this_2018].
 
 Saturn
 
@@ -123,7 +123,7 @@ Kaiser Permanente
 The Saturn Experiment and the Kaiser Permanente [LMP](glossary.qmd#gls-lmp) demonstrate
 that there are (at least two) examples of firms deliberately choosing to partner (rather
 than fight, in the case of The Treaty of Detroit) with unionized workers to run
-successful businesses. Despite their success, the orthodoxy position in the private
+successful businesses. Despite their success, the orthodox position in the private
 sector is resistance to sharing decision authority with labor.
 
 ## Deskilling {#app-history_deskilling}
@@ -163,9 +163,9 @@ In the Ford example, management simply chose to decompose the responsibilities o
 single artisan into smaller tasks done by multiple workers. This increased labor
 [productiveness](glossary.qmd#gls-productiveness) (no new technology) yet reduced the
 need for skilled artisans. The development of the factory line was influenced by
-Fredrick Taylor.
+Frederick Taylor.
 
-Fredrick Taylor ceded nothing to workers. Taylor, who published *The Principles of* [The
+Frederick Taylor ceded nothing to workers. Taylor, who published [The
 Principles of Scientific Management](references.qmd#ref-taylor_principles_1911) in 1911,
 believed that there was 'one best way' to organize work and that it was the function of
 management, not workers, to determine how work would be done. In many ways, Taylorism
@@ -177,16 +177,16 @@ T. Ford's assembly line.
 In the Whitney example, the modularization of interchangeable gun components reduced the
 need for artisans to complete the task of component repair. The new task (replace the
 broken component with a new component) could be done by any soldier. The ability to
-create interchangeable gun components, was made possible by advances in technology.
+create interchangeable gun components was made possible by advances in technology.
 
 [^1]: This historical narrative -- conflict, coordination, and cooperation -- is better
     at explaining the evolution of markets than the simple and ahistorical 'rational
     actors' theory [@benkler_power_2019]. It also is a prelude to Ronald Coase's Theory
     of the Firm (Section [6.2.2](ch6.qmd#ch6-existing_firm))
 
-[^2]: see <https://www.lmpartnership.org/>
+[^2]: See <https://www.lmpartnership.org/>
 
-[^3]: see
+[^3]: See
     <https://www.lmpartnership.org/tools/kp-alliance-labor-management-partnership-agreement>
 
-[^4]: see <https://www.lmpartnership.org/path-to-performance/ubt-basics>
+[^4]: See <https://www.lmpartnership.org/path-to-performance/ubt-basics>
