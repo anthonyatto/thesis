@@ -3,8 +3,9 @@
 // CSV in assets/data (parsed with typed columns) and returns a DOM node.
 import * as Plot from "https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6.17/+esm";
 
-const SERIF = '"Times New Roman", Times, serif';
-const SANS = "Helvetica, Arial, sans-serif";
+// Inherit the book's body font so the charts match the rest of the site.
+const SERIF = "inherit";
+const SANS = "inherit";
 const PANEL = "#EBEBEB";
 const RED = "#F8766D";
 const TEAL = "#00BFC4";
@@ -101,9 +102,10 @@ export function laborShare(data) {
   const at = (year) => data.find((d) => d.year === year);
   const points = [at(1947), at(2000), at(2016.25)];
   const [first, mid, last] = points;
+  const arrowX = 2018;
   const arrows = [
-    { x: 2017.3, y1: first.labor_share, y2: mid.labor_share },
-    { x: 2017.3, y1: mid.labor_share, y2: last.labor_share },
+    { x: arrowX, y1: first.labor_share, y2: mid.labor_share },
+    { x: arrowX, y1: mid.labor_share, y2: last.labor_share },
   ];
   const text = { fontFamily: SANS };
 
@@ -112,10 +114,10 @@ export function laborShare(data) {
     yTitle: "Labor Share (%)",
     marks: [
       Plot.line(data, { x: "year", y: "labor_share", stroke: "#000", strokeWidth: 1.2 }),
-      Plot.ruleY(points, { y: "labor_share", x1: 2016.8, x2: 2022.8, stroke: "#000" }),
+      Plot.ruleY(points, { y: "labor_share", x1: arrowX, x2: xDomain[1], stroke: "#000" }),
       Plot.text(points, {
-        x: 2023.4, y: "labor_share", text: (d) => String(Math.floor(d.year)),
-        textAnchor: "start", fontStyle: "italic", fontSize: 15, ...text,
+        x: xDomain[1], y: "labor_share", text: (d) => String(Math.floor(d.year)), dx: -4, dy: -9,
+        textAnchor: "end", fontStyle: "italic", fontSize: 15, ...text,
       }),
       Plot.arrow(arrows, {
         x1: "x", x2: "x", y1: "y1", y2: "y2", stroke: "#000", strokeWidth: 3,
@@ -124,11 +126,15 @@ export function laborShare(data) {
       Plot.text(
         [{ y: (first.labor_share + mid.labor_share) / 2, t: "-25%" },
          { y: (mid.labor_share + last.labor_share) / 2, t: "-75%" }],
-        { x: 2018.1, y: "y", text: "t", textAnchor: "start", fontWeight: "bold", fontSize: 23, ...text },
+        { x: arrowX + 0.9, y: "y", text: "t", textAnchor: "start", fontWeight: "bold", fontSize: 23, ...text },
       ),
       Plot.dot(points, { x: "year", y: "labor_share", r: 6.5, stroke: RED, strokeWidth: 3 }),
-      Plot.text(points, {
+      Plot.text([first, mid], {
         x: "year", y: "labor_share", text: (d) => d.labor_share, dx: -8, dy: -17, fontSize: 14, ...text,
+      }),
+      Plot.text([last], {
+        x: "year", y: "labor_share", text: (d) => d.labor_share, dx: -12, textAnchor: "end",
+        fontSize: 14, ...text,
       }),
       hoverGuide(data),
       Plot.dot(data, Plot.pointerX({ x: "year", y: "labor_share", r: 4.5, fill: "#000", stroke: "white" })),
@@ -152,7 +158,7 @@ export function wageGap(data) {
   const growth = (name, key, from, to) => `${name}:+${fixed((to[key] / from[key] - 1) * 100, 1)}%`;
   const block = (x, years, from, to) =>
     [years, ...series.map(({ key, name }) => growth(name, key, from, to))]
-      .map((t, i) => ({ x, y: [199, 184, 170][i], t }));
+      .map((t, i) => ({ x, y: [191, 176, 161][i], t }));
   const text = { text: "t", fontFamily: SANS, fontSize: 17 };
 
   const plot = chart({
