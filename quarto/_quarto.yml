@@ -14,7 +14,7 @@ book:
       orcid: 0000-0002-2683-9205
       affiliations:
         - name: Massachusetts Institute of Technology
-  date: "2022-08-05"
+  date: "2022-09-05"
   description: >-
     Digital edition of an MIT master's thesis on how digital technologies are changing
     the production process and what that means for collective bargaining.
@@ -22,6 +22,7 @@ book:
   open-graph: true
   twitter-card: true
   cover-image: assets/cover.png
+  favicon: assets/favicon.svg
   repo-url: https://github.com/anthonyatto/thesis
   repo-branch: main
   repo-subdir: quarto
@@ -53,7 +54,7 @@ citation:
   type: thesis
   genre: Master's thesis
   publisher: Massachusetts Institute of Technology
-  issued: 2022-08-05
+  issued: 2022-09-05
   url: https://hdl.handle.net/1721.1/147381
 bibliography: references.bib
 csl: harvard-cite-them-right.csl
