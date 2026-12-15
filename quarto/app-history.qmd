@@ -72,7 +72,7 @@ decision rights between labor and management.
 
 Treaty of Detroit
 
-: -- In 1949, the president of the [United Auto Workers (UAW)](glossary.qmd#gls-uaw)
+: In 1949, the president of the [United Auto Workers (UAW)](glossary.qmd#gls-uaw)
   Walter Reuther was dubbed 'The Most Dangerous Man in Detroit.' He was given this title
   because of his belief that the [UAW](glossary.qmd#gls-uaw) should be part of
   production decisions and that the big three auto manufacturers ([General Motors
@@ -87,7 +87,7 @@ Treaty of Detroit
 
 Saturn
 
-: -- In 1983, the [UAW](glossary.qmd#gls-uaw) and [GM](glossary.qmd#gls-gm) embarked on
+: In 1983, the [UAW](glossary.qmd#gls-uaw) and [GM](glossary.qmd#gls-gm) embarked on
   a radical and innovative experiment to co-develop a car company from scratch. In their
   book [Learning From Saturn: Possibilities for Corporate Governance and Employee
   Relations](references.qmd#ref-rubinstein_learning_2018), @rubinstein_learning_2018
@@ -101,7 +101,7 @@ Saturn
 
 Kaiser Permanente
 
-: -- In 1995, ten different unions joined together to create the [Coalition of Kaiser
+: In 1995, ten different unions joined together to create the [Coalition of Kaiser
   Permanente Unions (CKPU)](glossary.qmd#gls-ckpu) with the intent to collectively
   negotiate a labor contract with [Kaiser Permanente (KP)](glossary.qmd#gls-kp), the
   leading provider of private health care in the [US](glossary.qmd#gls-us). Rather than

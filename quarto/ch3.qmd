@@ -15,11 +15,11 @@ the production process in two ways:
 
 taskified
 
-: -- factors in the production process have been decomposed and modularized into tasks.
+: factors in the production process have been decomposed and modularized into tasks.
 
 digitized
 
-: -- tasks, whether done by labor or technology, have been digitized.
+: tasks, whether done by labor or technology, have been digitized.
 
 This assertion lays the foundation to answer the [first research
 question](ch1.qmd#Q1): Why are digital technologies *more* relevant to the
@@ -57,7 +57,7 @@ their validity[^4].
 
 general
 
-: -- the 'general purpose' nature of computers and data has been profound. The number of
+: the 'general purpose' nature of computers and data has been profound. The number of
   personal computers, remote servers, and the 'computerization' of everything from
   telephones to toothbrushes is proof that computers truly are 'general purpose
   machines' (Figure [3.1a](ch3.qmd#fig-connected_devices)). Similarly, single data
@@ -68,7 +68,7 @@ general
 
 abstract
 
-: -- the abstract nature of software has led to an expansion of the scope of what
+: the abstract nature of software has led to an expansion of the scope of what
   technology has traditionally been able to do. Technology was previously only used as a
   means to augment human muscle. Software is now expanding into the realm of human
   cognition, and taking over tasks such as decision making, forecasting,
@@ -76,18 +76,18 @@ abstract
 
 modular
 
-: -- the deliberate modular design and interface standardization between digital
+: the deliberate modular design and interface standardization between digital
   technologies has enabled an explosion of hardware and software innovation, further
   supercharged by the next three emergent properties [@schwab_fourth_2017][^5].
 
 replicable
 
-: -- the ability to easily replicate software and data makes the marginal cost of
+: the ability to easily replicate software and data makes the marginal cost of
   reproduction (what @leveson_safeware_nodate calls 'manufacturing') essentially zero.
 
 reusable
 
-: -- the ability to easily reuse software and data makes them extremely valuable.
+: the ability to easily reuse software and data makes them extremely valuable.
   Neither is consumable, depletable, or rivalrous. While software is often developed
   using the [Single Responsibility Principle (SRP)](glossary.qmd#gls-srp), data are more
   general purpose and can be used in a 'wide variety of contexts,' making it
@@ -95,23 +95,32 @@ reusable
 
 instantaneous
 
-: -- atomic mass can move far faster than Newtonian mass. This simple physical property
+: atomic mass can move far faster than Newtonian mass. This simple physical property
   has enabled data and software to proliferate (via the internet) at tremendous speeds.
 
 []{#fig-digital_growth}
 
 []{#fig-connected_devices}
 
-![](assets/images/devices_gg.png){fig-alt="Active internet connected devices. Reproduced
-from @statista_internet_2021."}
+```{ojs}
+//| echo: false
+import {devices, dataGrowth} from "./assets/js/plots.js"
+```
+
+```{ojs}
+//| echo: false
+devices(await FileAttachment("assets/data/devices.csv").csv({typed: true}))
+```
 
 *Figure 3.1a: Active internet connected devices. Reproduced from
 @statista_internet_2021.*
 
 []{#fig-data_growth}
 
-![](assets/images/data_gg.png){fig-alt="Volume of worldwide data. Reproduced from
-@statista_big_2021."}
+```{ojs}
+//| echo: false
+dataGrowth(await FileAttachment("assets/data/data.csv").csv({typed: true}))
+```
 
 *Figure 3.1b: Volume of worldwide data. Reproduced from @statista_big_2021.*
 
@@ -126,11 +135,11 @@ ways:
 
 taskified
 
-: -- factors in the production process have been decomposed and modularized into tasks.
+: factors in the production process have been decomposed and modularized into tasks.
 
 digitized
 
-: -- tasks, whether done by labor or technology, have been 'digitized.'
+: tasks, whether done by labor or technology, have been 'digitized.'
 
 The intuition is simple: an element that is small, well defined, and compatible with
 adjacent elements is easier to trade, incorporate, and/or assess[^6]. The subsequent
@@ -182,16 +191,16 @@ the two concepts. Some examples:
 
 [Don't Repeat Yourself (DRY)](glossary.qmd#gls-dry)
 
-: -- extols consistency and reusability (promotes modularity).
+: extols consistency and reusability (promotes modularity).
 
 [Single Responsibility Principle (SRP)](glossary.qmd#gls-srp)
 
-: -- every function, class, module, or service should have a single, clearly defined
+: every function, class, module, or service should have a single, clearly defined
   responsibility (promotes both modularity and decomposition).
 
 [Interface Segregation Principle (ISP)](glossary.qmd#gls-isp)
 
-: -- software modules should be designed such that interfaces don't require unnecessary
+: software modules should be designed such that interfaces don't require unnecessary
   software modules (promotes decomposition).
 
 ### Novel Evidence {#ch3-influence_novel}

@@ -1,3 +1,12 @@
 #refs .csl-entry + .csl-entry {
   margin-top: 0.75em;
 }
+
+/* Variable-definition tables: no rules above, below or between rows. */
+table.table-borderless,
+table.table-borderless > :not(caption),
+table.table-borderless > :not(caption) > *,
+table.table-borderless > :not(caption) > * > * {
+  border-top: none !important;
+  border-bottom: none !important;
+}

@@ -1,3 +1,18 @@
+---
+keywords:
+  - Complementarity
+  - Decision bargaining
+  - Effects bargaining
+  - Industrial relations
+  - Labor education
+  - Labor substitution
+  - Power
+  - Production process
+  - Taskification
+  - Technology bargaining
+  - Worker monitoring
+---
+
 # Abstract {.unnumbered}
 
 This is the digital edition of *The Future of Technology Bargaining in the Information
@@ -32,7 +47,3 @@ organizations and informant discussions suggest that labor recognizes this and i
 responding accordingly. Bargaining agreements have data and technology clauses, 'digital
 union representatives' are being hired, and education on digital technologies is being
 prioritized.
-
-Keywords: Complementarity, Decision bargaining, Effects bargaining, Industrial
-relations, Labor education, Labor substitution, Power, Production process,
-Taskification, Technology bargaining, Worker monitoring

@@ -33,29 +33,16 @@ $$\begin{equation}
 
 where
 
-$Y$
+|           |                                                                              |
+|:----------|:-----------------------------------------------------------------------------|
+| $Y$       | Total Output (Goods & Services)                                              |
+| $A$       | [Total factor productivity](glossary.qmd#gls-total_factor_productivity)      |
+| $L$       | Labor Input                                                                  |
+| $K$       | Technology Input                                                             |
+| $\alpha$  | Output elasticity of labor                                                   |
+| $\beta$   | Output elasticity of technology                                              |
 
-: Total Output (Goods & Services)
-
-$A$
-
-: [Total factor productivity](glossary.qmd#gls-total_factor_productivity)
-
-$L$
-
-: Labor Input
-
-$K$
-
-: Technology Input
-
-$\alpha$
-
-: output elasticity of labor
-
-$\beta$
-
-: output elasticity of technology
+: {.borderless tbl-colwidths="[6,94]"}
 
 Factor-based production processes are presented as a reference, but this thesis aims to
 demonstrate that the influence of digital technologies on the production process
@@ -165,13 +152,13 @@ partnership' envisioned by Wagner.
 
 subject matter
 
-: -- what subjects *may* employers and employees bargain over? What subjects *must*
+: what subjects *may* employers and employees bargain over? What subjects *must*
   employers and employees bargain over? These questions may be distilled into the
   concept of mandatory vs. permissive subjects of bargaining.
 
 timing
 
-: -- when do employers and employees bargain over a subject? Must employers engage
+: when do employers and employees bargain over a subject? Must employers engage
   employees on a subject before making a decision or before implementation of the
   decision? A shorthand for these questions is captured in the concept of decision
   vs. effects bargaining.
