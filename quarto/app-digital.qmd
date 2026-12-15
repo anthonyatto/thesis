@@ -251,7 +251,7 @@ of digital technologies will continue to grow.
 
 - A different report from [Statista](references.qmd#ref-statista_big_2021) forecasts
   that volume of data created, captured, copied, and consumed worldwide will also
-  continue to grow at an increasing rate, from 97 zettabytes today to 181 zetabytes in
+  continue to grow at an increasing rate, from 97 zettabytes today to 181 zettabytes in
   2025 (see Figure [3.1b](ch3.qmd#fig-data_growth)).
 
 [^1]: Up until this point, the term 'digital' has been used as a familiar,

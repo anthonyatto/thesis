@@ -57,16 +57,25 @@ explain why these metrics are important to workers and how they are related:
 
 []{#fig-labor_share}
 
-![](assets/images/labor_share_gg.png){fig-alt="Labor share of gross value added. Adapted
-from @giandrea_estimating_2017."}
+```{ojs}
+//| echo: false
+import {laborShare, wageGap} from "./assets/js/plots.js"
+```
+
+```{ojs}
+//| echo: false
+laborShare(await FileAttachment("assets/data/labor-share.csv").csv({typed: true}))
+```
 
 *Figure 1.1a: [Labor share](glossary.qmd#gls-labor_share) of gross value added. Adapted
 from @giandrea_estimating_2017.*
 
 []{#fig-wage_gap}
 
-![](assets/images/wage_gap_gg.png){fig-alt="Labor productivity & wage growth. Reproduced
-from @economic_policy_institute_productivitypay_2021."}
+```{ojs}
+//| echo: false
+wageGap(await FileAttachment("assets/data/wage-gap.csv").csv({typed: true}))
+```
 
 *Figure 1.1b: Labor productivity & wage growth. Reproduced from
 @economic_policy_institute_productivitypay_2021.*

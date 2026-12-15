@@ -3,6 +3,9 @@ project:
   output-dir: _book
   post-render: cp -R _book ../
 
+execute:
+  echo: false
+
 book:
   title: "The Future of Technology Bargaining in the Information Age"
   author: "Anthony R. Atto"

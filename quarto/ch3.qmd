@@ -102,16 +102,25 @@ instantaneous
 
 []{#fig-connected_devices}
 
-![](assets/images/devices_gg.png){fig-alt="Active internet connected devices. Reproduced
-from @statista_internet_2021."}
+```{ojs}
+//| echo: false
+import {devices, dataGrowth} from "./assets/js/plots.js"
+```
+
+```{ojs}
+//| echo: false
+devices(await FileAttachment("assets/data/devices.csv").csv({typed: true}))
+```
 
 *Figure 3.1a: Active internet connected devices. Reproduced from
 @statista_internet_2021.*
 
 []{#fig-data_growth}
 
-![](assets/images/data_gg.png){fig-alt="Volume of worldwide data. Reproduced from
-@statista_big_2021."}
+```{ojs}
+//| echo: false
+dataGrowth(await FileAttachment("assets/data/data.csv").csv({typed: true}))
+```
 
 *Figure 3.1b: Volume of worldwide data. Reproduced from @statista_big_2021.*
 
