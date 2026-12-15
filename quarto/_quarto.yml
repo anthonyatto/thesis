@@ -8,8 +8,19 @@ execute:
 
 book:
   title: "The Future of Technology Bargaining in the Information Age"
-  author: "Anthony R. Atto"
+  author:
+    - name: Anthony R. Atto
+      email: atto@alum.mit.edu
+      orcid: 0000-0002-2683-9205
+      affiliations:
+        - name: Massachusetts Institute of Technology
   date: "2022-08-05"
+  description: >-
+    Digital edition of an MIT master's thesis on how digital technologies are changing
+    the production process and what that means for collective bargaining.
+  site-url: https://thesis.anthonyatto.com
+  open-graph: true
+  twitter-card: true
   cover-image: assets/cover.png
   repo-url: https://github.com/anthonyatto/thesis
   repo-branch: main
@@ -36,6 +47,14 @@ book:
     - app-taxi.qmd
     
 
+lang: en-US
+google-scholar: true
+citation:
+  type: thesis
+  genre: Master's thesis
+  publisher: Massachusetts Institute of Technology
+  issued: 2022-08-05
+  url: https://hdl.handle.net/1721.1/147381
 bibliography: references.bib
 csl: harvard-cite-them-right.csl
 link-citations: true

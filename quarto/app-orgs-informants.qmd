@@ -4,22 +4,22 @@
 
 [School of Industrial and Labor Relations (ILR)](glossary.qmd#gls-ilr)
 
-: -- Cornell University\
+: Cornell University\
   <https://www.ilr.cornell.edu/about-ilr>
 
 [Institute for Work and Employment Research (IWER)](glossary.qmd#gls-iwer)
 
-: -- [Massachusetts Institute of Technology (MIT)](glossary.qmd#gls-mit)\
+: [Massachusetts Institute of Technology (MIT)](glossary.qmd#gls-mit)\
   <https://iwer.mit.edu/>
 
 Labor Center
 
-: -- [University of California (UC)](glossary.qmd#gls-uc), Berkeley\
+: [University of California (UC)](glossary.qmd#gls-uc), Berkeley\
   <https://laborcenter.berkeley.edu/>
 
 Data Justice Lab
 
-: -- Cardiff University\
+: Cardiff University\
   <https://datajusticelab.org/>
 
 ## Nongovernmental Organizations {#app-ngo}
@@ -48,12 +48,12 @@ Ada Lovelace Institute
 
 [Department of Labor (DOL)](glossary.qmd#gls-dol)
 
-: -- [United States (US)](glossary.qmd#gls-us)\
+: [United States (US)](glossary.qmd#gls-us)\
   <https://www.dol.gov/>
 
 [International Labor Organisation (ILO)](glossary.qmd#gls-ilo)
 
-: -- [United Nations (UN)](glossary.qmd#gls-un)\
+: [United Nations (UN)](glossary.qmd#gls-un)\
   <https://www.ilo.org/global/lang--en/index.htm>
 
 ## Trade Unions {#app-unions}

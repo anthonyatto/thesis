@@ -32,23 +32,23 @@ effect of displacement:
 
 productivity effect
 
-: -- as the cost of automation decreases, the economy will expand and increase the
+: as the cost of automation decreases, the economy will expand and increase the
   demand for labor in non-automated tasks.
 
 capital accumulation
 
-: -- automation requires capital. As the cost of capital increases, this may also
+: automation requires capital. As the cost of capital increases, this may also
   increase the demand for labor.
 
 deepening of automation
 
-: -- automation does not just replace labor. It can replace existing capital in use,
+: automation does not just replace labor. It can replace existing capital in use,
   too. This creates a productivity effect but does not displace workers. This would thus
   increase the demand for labor.
 
 reinstatement effect
 
-: -- the creation of new tasks in which labor has a comparative advantage relative to
+: the creation of new tasks in which labor has a comparative advantage relative to
   machines would increase labor demand.
 
 ### Net Effects {#ch5-sources_net}
@@ -142,20 +142,20 @@ optimistic and pessimistic views. Four explanations are proposed:
 
 false hopes
 
-: -- the optimists are wrong.
+: the optimists are wrong.
 
 mismeasurement
 
-: -- the past data is wrong.
+: the past data is wrong.
 
 concentrated distribution
 
-: -- strong productivity growth occurred, but only for a select few. Both optimists and
+: strong productivity growth occurred, but only for a select few. Both optimists and
   pessimists are right and wrong to some degree.
 
 implementation and restructuring lags
 
-: -- the time it takes to implement new technology and restructure the production
+: the time it takes to implement new technology and restructure the production
   process delays productivity growth. Both optimists and pessimists are right and wrong
   in a sense.
 

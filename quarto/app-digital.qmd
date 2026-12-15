@@ -81,13 +81,13 @@ things that it connects. Two aspects, though, differentiate these two networks.
 
 machine-machine connections
 
-: -- whereas the electrical grid connects a general purpose machine with a customization
+: whereas the electrical grid connects a general purpose machine with a customization
   to make a single special purpose machine, the internet connects a special purpose
   machines with one or more special purpose machines.
 
 bi-directional connections
 
-: -- the transmission of electricity is uni-directional in the electricity grid.
+: the transmission of electricity is uni-directional in the electricity grid.
   Electricity flows from the general purpose machine to the customization. The
   transmission of data is bi-directional via the internet. Data can be transmitted from
   any machine to any machine and vice versa.
@@ -122,29 +122,29 @@ identifies a number of desirable properties of data.
 
 storage
 
-: -- data is easily stored without error or degradation.
+: data is easily stored without error or degradation.
 
 replication
 
-: -- data is easily replicated without error or degradation.
+: data is easily replicated without error or degradation.
 
 reusable
 
-: -- when used, data is 'non-depletable.'
+: when used, data is 'non-depletable.'
 
 processing
 
-: -- the binary nature of data complements the mathematical and logical 'work' of
+: the binary nature of data complements the mathematical and logical 'work' of
   computers.
 
 context
 
-: -- data alone has no context. Software can be flexibly designed to complement data in
+: data alone has no context. Software can be flexibly designed to complement data in
   a variety of contexts.
 
 transferable
 
-: -- via the internet, data can be transferred easily, instantly, securely, and without
+: via the internet, data can be transferred easily, instantly, securely, and without
   error or degradation.
 
 Contrast data with electricity. Electricity can be used by a growing number of products

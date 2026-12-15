@@ -88,34 +88,17 @@ $$\begin{equation}
     Y(z)= \begin{cases}A^{L} \gamma^{L}(z) l(z)+A^{K} \gamma^{K}(z) k(z) & \text { if } z \in[N-1, I] \\ A^{L} \gamma^{L}(z) l(z) & \text { if } z \in(I, N]\end{cases}
 \end{equation}$$
 
-$Y$
+|                   |          |
+|:------------------|:---|
+| $Y$               | Total Output (Goods & Services) |
+| $N$               | Number of Tasks, normalised between $N-1$ and $N$, indexed by $z$ |
+| $\sigma$          | Elasticity of substitution between tasks, where $\sigma \geq 0$ |
+| $A^{L,K}$         | Factor-augmenting terms, which increase productivity of the factor uniformly in all tasks |
+| $\gamma^{L,K}(z)$ | Increase in productivity of a factor in a single task $z$ |
+| $l,k(z)$          | Total factor (labor and capital) allocated to producing task $z$ |
+| $I$               | Threshold of tasks that are feasible to automate, given current level of technology |
 
-: Total Output (Goods & Services)
-
-$N$
-
-: Number of Tasks, normalised between $N-1$ and $N$, indexed by $z$
-
-$\sigma$
-
-: Elasticity of substitution between tasks, where $\sigma \geq 0$
-
-$A^{L,K}$
-
-: Factor-augmenting terms, which increase productivity of the factor uniformly in all
-  tasks
-
-$\gamma^{L,K}(z)$
-
-: Increase in productivity of a factor in a single task $z$
-
-$l,k(z)$
-
-: Total factor (labor and capital) allocated to producing task $z$
-
-$I$
-
-: Threshold of tasks that are feasible to automate, given current level of technology
+: {.borderless tbl-colwidths="[14,86]"}
 
 Finally, the model assumes that $\frac{\gamma^{L}(z)}{\gamma^{K}(z)}$ is increasing with
 $z$, such that labor has a comparative advantage in higher-indexed tasks.
@@ -169,13 +152,13 @@ decision to substitute:
 
 cost stability
 
-: -- the marginal costs of labor and technology are variable. Management may choose to
+: the marginal costs of labor and technology are variable. Management may choose to
   substitute technology for labor even at a higher marginal cost to have more
   predictable costs.
 
 factor ownership
 
-: -- management prefers to own the factor of production doing the task (see [binary
+: management prefers to own the factor of production doing the task (see [binary
   economics](glossary.qmd#gls-binary_economics)) and consequently may pay more to employ
   technology, despite higher marginal costs.
 
@@ -185,28 +168,28 @@ factor ownership
 
 labor market imperfections
 
-: -- firms make decisions based on the wage rate. A firm will substitute labor for
+: firms make decisions based on the wage rate. A firm will substitute labor for
   technology even if that does not increase outputs or reduce input costs. A utilitarian
   social planner maximizing net surplus would recognize that the marginal cost of labor
   is zero and would retain workers.
 
 business models
 
-: -- many firms' business models are centered around automation.
+: many firms' business models are centered around automation.
 
 managerial preference
 
-: -- managers have a preference for reducing input costs over increasing quantity or
+: managers have a preference for reducing input costs over increasing quantity or
   quality of output.
 
 tax code
 
-: -- the [US](glossary.qmd#gls-us) tax code gives preferential treatment to capital over
+: the [US](glossary.qmd#gls-us) tax code gives preferential treatment to capital over
   labor.
 
 academic research
 
-: -- present academic research focuses on 'human parity' in 'narrow tasks' (a sentiment
+: present academic research focuses on 'human parity' in 'narrow tasks' (a sentiment
   echoed in @brynjolfsson_turing_2022).
 
 ### Other Input Factors {#ch4-bias_other}
@@ -217,14 +200,14 @@ tasks with *customers and contractors*.
 
 customers
 
-: -- a prime example of this would be self-checkout kiosks at retail and grocery stores.
+: a prime example of this would be self-checkout kiosks at retail and grocery stores.
   The marginal cost of a customer doing a task is zero. If tasks are small,
   well-defined, and can be done with little or no training[^2], digital technologies can
   enable additional substitutes for certain labor tasks in the production process.
 
 contractors
 
-: -- 'fissuring' is used to separate work from employment (@weil_fissured_2017 via
+: 'fissuring' is used to separate work from employment (@weil_fissured_2017 via
   @rogers_law_2020). While this strategy is legitimate and can benefit workers
   (flexibility is most often cited), it can also be used to undermine employment
   standards and avoid labor law [@rosenblat_algorithmic_2016]. Fissuring occurs in two
